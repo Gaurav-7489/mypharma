@@ -1,0 +1,1390 @@
+{
+ "products": [
+  {
+   "id": "gt-mine-500",
+   "key": "GT MINE 500",
+   "name": "GT-MINE 500",
+   "description": "GT-Mine is a skin lightening tablet. The major ingredient is L-Glutathione. It is a natural compound found in human body. It is a very powerful antioxidant, detoxifier and has mucolytic properties. Gtmine helps in skin whitening and meabolises the carbohydrates. Ascorbic Acid is Vitamin C which is another antioxidant. It helps to keep L-Glutathione in absorbable or reduced form. The reception for GTmine among customers in Kerala has helped Mypharma to become the best pharmaceutical company in kerala.",
+   "image": "/img/products/gt-mine-500.webp",
+   "ratio": 1.571,
+   "contents": [
+    [
+     "L-Glutathione",
+     "500mg"
+    ],
+    [
+     "Vitamin E",
+     "10mg"
+    ],
+    [
+     "Ascorbic acid",
+     "50mg"
+    ],
+    [
+     "Grape seed extract",
+     "50mg"
+    ],
+    [
+     "Alpha lipoic acid",
+     "50mg"
+    ]
+   ],
+   "similar": [
+    "gt-mine-1000",
+    "gt-mine-plus",
+    "gt-mine-cream"
+   ]
+  },
+  {
+   "id": "gt-mine-1000",
+   "key": "GT MINE 1000",
+   "name": "GT-MINE 1000",
+   "description": "GT-Mine is a skin lightening tablet. The major ingredient is L-Glutathione. It is a natural compound found in human body. It is a very powerful antioxidant, detoxifier and has mucolytic properties. Gtmine helps in skin whitening and meabolises the carbohydrates. Ascorbic Acid is Vitamin C which is another antioxidant. It helps to keep L-Glutathione in absorbable or reduced form. The reception for GTmine among customers in Kerala has helped Mypharma to become the best pharmaceutical company in kerala.",
+   "image": "/img/products/gt-mine-1000.webp",
+   "ratio": 1.571,
+   "contents": [
+    [
+     "L-Glutathione",
+     "1000mg"
+    ],
+    [
+     "Vitamin E",
+     "10mg"
+    ],
+    [
+     "Ascorbic acid",
+     "50mg"
+    ],
+    [
+     "Grape seed extract",
+     "50mg"
+    ],
+    [
+     "Alpha lipoic acid",
+     "50mg"
+    ]
+   ],
+   "similar": [
+    "gt-mine-500",
+    "gt-mine-plus",
+    "gt-mine-cream"
+   ]
+  },
+  {
+   "id": "gt-mine-plus",
+   "key": "GT MINE PLUS",
+   "name": "GT-MINE PLUS",
+   "description": "GT-mine plus is a combo pack of GT-mine 1000 and VC-mine 1000. This combo pack is ideal for someone who is looking for a skin lightening tablet. L-Glutathione 1000mg helps in skin lightening while VCmine 1000 helps in keeping Glutahione in reduced absorbable form. With availability all over Kerala, GT-mine Plus is the Number 1 glutathione brand in Kerala for skin whitening. It is marketed by Mypharma -the top pharma company in Kerala especially in Dermatology. GTmine Plus is the best brand for skin whitening.",
+   "image": "/img/products/gt-mine-plus.webp",
+   "ratio": 1.571,
+   "contents": [
+    [
+     "GT mine",
+     "1000mg"
+    ],
+    [
+     "VC mine",
+     "1000mg"
+    ]
+   ],
+   "similar": [
+    "gt-mine-1000",
+    "gt-mine-500",
+    "gt-mine-cream"
+   ]
+  },
+  {
+   "id": "gt-mine-cream",
+   "key": "GT MINE CREAM",
+   "name": "GT-MINE CREAM",
+   "description": "Today GTMine is the No.1 doctor prescribed brand for skin lightening. Glutathione is internationally well acclaimed for its skin lightening properties. Today we have complete range for skin lightening from tablet to cream. We brought this brand only because of the continuous demand from doctors. GTMine cream contains I-glutathione with added advantages of Alpha Arbutin, Glabridin and Vitamin E.",
+   "image": "/img/products/gt-mine-cream.webp",
+   "ratio": 1.333,
+   "contents": [
+    [
+     "L-Glutathione",
+     "1%"
+    ],
+    [
+     "Bearberry extract",
+     "0.25%"
+    ],
+    [
+     "Licorice extract",
+     "0.25%"
+    ],
+    [
+     "Vitamin E",
+     "0.25%"
+    ],
+    [
+     "Glycolic acid",
+     "2%"
+    ],
+    [
+     "Niacinamide",
+     "2%"
+    ],
+    [
+     "Kojic acid",
+     "2%"
+    ],
+    [
+     "Arbutin",
+     "2%"
+    ]
+   ],
+   "similar": [
+    "gt-mine-1000",
+    "gt-mine-500",
+    "gt-mine-plus"
+   ]
+  },
+  {
+   "id": "vc-mine-serum",
+   "key": "VC MINE SERUM",
+   "name": "VC MINE SERUM",
+   "description": "",
+   "image": "/img/products/vc-mine-serum.webp",
+   "ratio": 0.617,
+   "contents": [],
+   "similar": []
+  },
+  {
+   "id": "ue-mine",
+   "key": "UE MINE",
+   "name": "UE-MINE",
+   "description": "UEMINE is an under eye cream which is ideal to be used in sensitive an ultra sensitive areas of skin. It contains Alpha Arbutin and Glabridin which are the most potent brightening agents. Along with these UEMINE also contains Vitamin C and E. Can be applied to reduce pigmentation as a follow up therapy also.",
+   "image": "/img/products/ue-mine.webp",
+   "ratio": 4.891,
+   "contents": [
+    [
+     "Contents",
+     "Bearberry Extract,Licorice Extract,Vitamin C,Vitamin E"
+    ]
+   ],
+   "similar": []
+  },
+  {
+   "id": "kojic-art",
+   "key": "KOJIC ART",
+   "name": "Kojic Art",
+   "description": "Kojic Art contains Kojic acid 2% along with Alpha Arbutin 2%. This cream can be used to treat melasma. The advantage of this cream is that it has very minimised side effects compared to the triple drug combinations available now a days. Kojic Acid is a molecule that is widely used in the treatment of Melasma. Alpha arbutin is one of the best brightening agent.",
+   "image": "/img/products/kojic-art.webp",
+   "ratio": 4.891,
+   "contents": [
+    [
+     "Kojic Acid",
+     "2%"
+    ],
+    [
+     "Alpha Arbutin",
+     "2%"
+    ]
+   ],
+   "similar": []
+  },
+  {
+   "id": "hf-tab",
+   "key": "HF-TAB",
+   "name": "HF-TAB",
+   "description": "HF Tab is the number one doctor prescribed biotin brand in Kerala. It is very useful to prevent hairfall. HF Tab contains Biotin as the major ingredient along with calcium pantothenate, n-acetyl cysteine and minerals. This combination proves to be the best right now in market to combat hairloss. Biotin (vitamin b7) helps to strengthen the hair cortex. also it helps to avoid hair thinning and helps to improve the thickness of hair. HF tab is the best brand to prevent hairfall from the Number 1 dermatology company in kerala.",
+   "image": "/img/products/hf-tab.webp",
+   "ratio": 1.069,
+   "contents": [
+    [
+     "Biotin",
+     "10mg"
+    ],
+    [
+     "Calcium Pantothenate",
+     "10mg"
+    ],
+    [
+     "N-Acetyl Cysteine",
+     "50mg"
+    ],
+    [
+     "Zinc",
+     "22.5mg"
+    ],
+    [
+     "Copper",
+     "3mg"
+    ],
+    [
+     "Selenium",
+     "65mcg"
+    ]
+   ],
+   "similar": [
+    "hf-xl-women",
+    "hf-xl-men",
+    "hf-xl-serum"
+   ]
+  },
+  {
+   "id": "hf-xl-women",
+   "key": "HF XL WOMEN",
+   "name": "HF-TAB WOMEN",
+   "description": "HF XI for women is a biotin tablet for treating the hairfall problems. This tablet is designed specifically for women as the ingredients are meant to control the hairfall problems among them. The major ingredient in this tablet is Biotin and calcium pantothenate. Along with that it provides you with Green tea powder, folic acid and iron whose deficiency causes hairfall in women. It also contains sufficient minerals.",
+   "image": "/img/products/hf-xl-women.webp",
+   "ratio": 1.604,
+   "contents": [
+    [
+     "Biotin",
+     "10mg"
+    ],
+    [
+     "Calcium pantothenate",
+     "100g"
+    ],
+    [
+     "Folic acid",
+     "1.5mg"
+    ],
+    [
+     "Glycine",
+     "50mg"
+    ],
+    [
+     "Green tea powder",
+     "100mg"
+    ],
+    [
+     "L-Arginine",
+     "50mg"
+    ],
+    [
+     "L-Lysine",
+     "50mg"
+    ],
+    [
+     "Ferrous Ascorbate",
+     "10mg"
+    ]
+   ],
+   "similar": [
+    "hf-xl-men",
+    "hf-xl-serum",
+    "hf-tab"
+   ]
+  },
+  {
+   "id": "hf-xl-men",
+   "key": "HF XL MEN",
+   "name": "HF-TAB MEN",
+   "description": "HF XL for men is a biotin tablet for treating the hairfall problems. This tablet is designed specifically for men as the ingredients are meant to control the hairfall problems among them. The major ingredient in this tablet is Biotin and calcium pantothenate. Along with that it provides you withBorage seed oil, Choline and Inositol whose deficiency causes hairfall in men.It also contains sufficient minerals.",
+   "image": "/img/products/hf-xl-men.webp",
+   "ratio": 1.582,
+   "contents": [
+    [
+     "Biotin",
+     "10mg"
+    ],
+    [
+     "Calcium pantothenate",
+     "100mg"
+    ],
+    [
+     "Borage seed oil",
+     "50mg"
+    ],
+    [
+     "Choline",
+     "10mg"
+    ],
+    [
+     "Grape seed extract",
+     "10mg"
+    ],
+    [
+     "Green tea powder",
+     "10mg"
+    ],
+    [
+     "Inositol",
+     "2.5mg"
+    ],
+    [
+     "N-acetyl cysteine",
+     "50mg"
+    ],
+    [
+     "Niacin",
+     "15mg"
+    ]
+   ],
+   "similar": [
+    "hf-xl-women",
+    "hf-xl-serum",
+    "hf-tab"
+   ]
+  },
+  {
+   "id": "hf-xl-serum",
+   "key": "HF XL SERUM",
+   "name": "HF-XL SERUM",
+   "description": "Hair loss is one of the main concerns regarding personal appearance. HF-XL serum is used to treat hairfall and certain kinds of alopecia cases. It contains Baicapil as the major ingredient which is a trio of wheat,soy and sunflower sprouts. It acts visibly to combat hairloss, stimulate hair growth and increase its density.",
+   "image": "/img/products/hf-xl-serum.webp",
+   "ratio": 0.75,
+   "contents": [
+    [
+     "Baicapil",
+     "2%"
+    ],
+    [
+     "Other Ingredients",
+     "Niacinamide Rosemary Extract, Aloe Vera Extract, Salicylic acid, Propylene glycol, Glycerin"
+    ]
+   ],
+   "similar": [
+    "hf-xl-women",
+    "hf-xl-men",
+    "hf-tab"
+   ]
+  },
+  {
+   "id": "xmine",
+   "key": "XMINE",
+   "name": "Xmine",
+   "description": "",
+   "image": "/img/products/xmine.webp",
+   "ratio": 0.667,
+   "contents": [],
+   "similar": [
+    "xmine-f"
+   ]
+  },
+  {
+   "id": "xmine-f",
+   "key": "XMINE-F",
+   "name": "Xmine-F",
+   "description": "",
+   "image": "/img/products/xmine-f.webp",
+   "ratio": 0.667,
+   "contents": [],
+   "similar": [
+    "xmine"
+   ]
+  },
+  {
+   "id": "cuteis-art",
+   "key": "CUTEIS ART",
+   "name": "Cuteis Art",
+   "description": "Cuteis Art is a daily use facewash. This facewash provides you with a triple action - arbutin helps to make your skin shine more, Glycolic acid helpd to peel off your facial dead skin cells and D-panthenol gives a moisturising effect.",
+   "image": "/img/products/cuteis-art.webp",
+   "ratio": 0.431,
+   "contents": [
+    [
+     "Contents",
+     "Artbutin,Glcolic acid,D-Panthenol"
+    ]
+   ],
+   "similar": []
+  },
+  {
+   "id": "clindamine-a-gel",
+   "key": "CLINDAMINE-A GEL",
+   "name": "Clindamine-A Gel",
+   "description": "",
+   "image": "/img/products/clindamine-a-gel.webp",
+   "ratio": 2.571,
+   "contents": [],
+   "similar": [
+    "clindamine-n-gel"
+   ]
+  },
+  {
+   "id": "clindamine-n-gel",
+   "key": "CLINDAMINE-N GEL",
+   "name": "Clindamine-N Gel",
+   "description": "",
+   "image": "/img/products/clindamine-n-gel.webp",
+   "ratio": 4.857,
+   "contents": [],
+   "similar": [
+    "clindamine-a-gel"
+   ]
+  },
+  {
+   "id": "tacromine",
+   "key": "TACROMINE",
+   "name": "Tacromine",
+   "description": "",
+   "image": "/img/products/tacromine.webp",
+   "ratio": 4.307,
+   "contents": [],
+   "similar": [
+    "tacromine-forte"
+   ]
+  },
+  {
+   "id": "tacromine-forte",
+   "key": "TACROMINE FORTE",
+   "name": "Tacromine Forte",
+   "description": "",
+   "image": "/img/products/tacromine-forte.webp",
+   "ratio": 3.333,
+   "contents": [],
+   "similar": [
+    "tacromine"
+   ]
+  },
+  {
+   "id": "mysunguard",
+   "key": "MYSUNGUARD",
+   "name": "Mysunguard",
+   "description": "For the protection of skin from uva/uvb rays irritation related to sun. Complete protection from harmful Salt Information uva/uvb rays....",
+   "image": "/img/products/mysunguard.webp",
+   "ratio": 0.442,
+   "contents": [
+    [
+     "Octyl Methoxy Cinnamate u2013",
+     "7.5%"
+    ],
+    [
+     "Avobenzone",
+     "2%"
+    ],
+    [
+     "Sulisobenzone",
+     "1.5%"
+    ],
+    [
+     "Titanium Dioxide",
+     "0.5%"
+    ],
+    [
+     "Vitamine E",
+     "0.2%"
+    ]
+   ],
+   "similar": [
+    "mysunguard-uv-gold"
+   ]
+  },
+  {
+   "id": "mysunguard-uv-gold",
+   "key": "MYSUNGUARD UV GOLD",
+   "name": "Mysunguard UV Gold",
+   "description": "Mysunguard UV Gold is a sunsreen lotion. It comes with 50spf. It contains the advanced formula of Octinoxate, oxybenzone, octocrylene, avobenzone and zinc oxide. The higher the SPF value the higher is the protection it offers to your skin from the harmful UVA and UVB radiations. The best sunscreen for use in India.",
+   "image": "/img/products/mysunguard-uv-gold.webp",
+   "ratio": 0.249,
+   "contents": [
+    [
+     "Contents",
+     "Octinoxate, Oxybenzone, Avobenzone, Octocrylene, Zinc oxide"
+    ]
+   ],
+   "similar": [
+    "mysunguard"
+   ]
+  },
+  {
+   "id": "mymomentz",
+   "key": "MYMOMENTZ",
+   "name": "Mymomentz",
+   "description": "Mymomentz cream is a potent steroid preparation that is used for a wide range of skin conditions. It must be used with caution, since it may cause adverse effects. Mymomentz cream is a skin treatment product that contains mometasone, a corticosteroid of medium-strength...",
+   "image": "/img/products/mymomentz.webp",
+   "ratio": 4.712,
+   "contents": [
+    [
+     "Mymomentz",
+     "20 GM"
+    ],
+    [
+     "Contents",
+     "Mometasone Furoate IP u2013 0.1% w/w, Methyl Paraben IP u2013 0.20% w/w,Propyl Paraben IP u2013 0.20% w/w, Cream Base u2013 Q. S."
+    ]
+   ],
+   "similar": []
+  },
+  {
+   "id": "halomine",
+   "key": "HALOMINE",
+   "name": "Halomine",
+   "description": "",
+   "image": "/img/products/halomine.webp",
+   "ratio": 4.783,
+   "contents": [],
+   "similar": []
+  },
+  {
+   "id": "hc-mine",
+   "key": "HC MINE",
+   "name": "HC MINE",
+   "description": "",
+   "image": "/img/products/hc-mine.webp",
+   "ratio": 4.208,
+   "contents": [],
+   "similar": []
+  },
+  {
+   "id": "mydew-ultra-soap",
+   "key": "MYDEW ULTRA SOAP",
+   "name": "Mydew Ultra Soap",
+   "description": "",
+   "image": "/img/products/mydew-ultra-soap.webp",
+   "ratio": 1.675,
+   "contents": [],
+   "similar": [
+    "mydew-soap",
+    "mydew-cream",
+    "mydew-lotion",
+    "mydew-soft",
+    "mydew-ultra-cream"
+   ]
+  },
+  {
+   "id": "myketo-soap",
+   "key": "MYKETO SOAP",
+   "name": "Myketo Soap",
+   "description": "Myketo Soap has an elegant antifungal & antibacterial property. Its contents like Ketoconazole & Zinc Pyrithione is an antibacterial and antifungal agent. It is effective in reducing and controlling bacterial contamination. Ketoconazole is an antifungal drug used to prevent and treat skin and fungal infections.",
+   "image": "/img/products/myketo-soap.webp",
+   "ratio": 1.533,
+   "contents": [
+    [
+     "Myketo Soap",
+     "75 GM"
+    ],
+    [
+     "Contents",
+     "Ketoconazole I.P. u2013 2.0% w/w Zinc Pyrithione u2013 1.0%w/w Aloevera u2013 2.0% w/w Glycerin IP u2013 3.0% w/w Soap noodles u2013 Q.S."
+    ],
+    [
+     "Perfume & Colour",
+     "Brilliant Blue FCF."
+    ]
+   ],
+   "similar": [
+    "myketo-cream",
+    "myketo-lotion"
+   ]
+  },
+  {
+   "id": "mydew-soap",
+   "key": "MYDEW SOAP",
+   "name": "Mydew Soap",
+   "description": "Mydew Soap has the ability to moisturize and retain the elasticity of the skin and help to protect the skin against the damaging effects of the sun while repairing cellular degeneration. It also acts as a natural barrier to protect against aging as well as elements such as smoke, smog...",
+   "image": "/img/products/mydew-soap.webp",
+   "ratio": 1.552,
+   "contents": [
+    [
+     "Mydew Soap",
+     "75 GM"
+    ],
+    [
+     "Contents",
+     "Olive oil, Aloevera extracts, Glycerin, Shea Butter, Cocoa Butter, Vitamin-E, Dimethiconol, BHT, Titanium Dioxide,EDTA, Soap noodles, Colour and Perfume"
+    ]
+   ],
+   "similar": [
+    "mydew-cream",
+    "mydew-lotion",
+    "mydew-soft",
+    "mydew-ultra-cream",
+    "mydew-ultra-soap"
+   ]
+  },
+  {
+   "id": "mydew-cream",
+   "key": "MYDEW CREAM",
+   "name": "Mydew Cream",
+   "description": "Mydew cream contains light liquid paraffin and white soft paraffin. These work by providing a layer of oil on the surface of the skin to prevent water evaporating from the skin surface. Dry skin results from lack of water in the outer layer of skin cells known as the stratum corneum....",
+   "image": "/img/products/mydew-cream.webp",
+   "ratio": 0.478,
+   "contents": [
+    [
+     "MYDEW CREAM",
+     "50mg"
+    ],
+    [
+     "Contents",
+     "Light Liquid Paraffin-6% w/w,White Soft Paraffin -15% w/w, Caprylic Capric Tryglyceride -5% w/w"
+    ]
+   ],
+   "similar": [
+    "mydew-soap",
+    "mydew-lotion",
+    "mydew-soft",
+    "mydew-ultra-cream",
+    "mydew-ultra-soap"
+   ]
+  },
+  {
+   "id": "mydew-lotion",
+   "key": "MYDEW LOTION",
+   "name": "Mydew Lotion",
+   "description": "Salt Information:WHITE SOFT PARAFFIN LIGHT LIQUID PARAFFIN. Therapeutic Segment: Dermatology. Usage: Xerosis, dry eczema, senile dry skin, ichthyosis, neurodermatitis, pruritis. Contraindication: May cause photosensitivity. Safety and efficacy have not been established in children...",
+   "image": "/img/products/mydew-lotion.webp",
+   "ratio": 0.336,
+   "contents": [
+    [
+     "MYDEW LOTION",
+     "100ml"
+    ],
+    [
+     "Contents",
+     "Light Liquid Paraffin- 6% w/w, White Soft Paraffin-15% w/w, Caprylic Capric Tryglyceride -5% w/v"
+    ]
+   ],
+   "similar": [
+    "mydew-soap",
+    "mydew-cream",
+    "mydew-soft",
+    "mydew-ultra-cream",
+    "mydew-ultra-soap"
+   ]
+  },
+  {
+   "id": "mydew-soft",
+   "key": "MYDEW SOFT",
+   "name": "Mydew Soft",
+   "description": "Mydew Softlotion is a calamine lotion with added advantages of Light liquid paraffin and Aloe vera. The micronized calamine spreads evenly on the skin without leaving white patches.",
+   "image": "/img/products/mydew-soft.webp",
+   "ratio": 0.429,
+   "contents": [
+    [
+     "Contents",
+     "Calamine, Light liquid paraffin, Aloe vera"
+    ]
+   ],
+   "similar": [
+    "mydew-soap",
+    "mydew-cream",
+    "mydew-lotion",
+    "mydew-ultra-cream",
+    "mydew-ultra-soap"
+   ]
+  },
+  {
+   "id": "mydew-ultra-cream",
+   "key": "MYDEW ULTRA CREAM",
+   "name": "Mydew Ultra Cream",
+   "description": "",
+   "image": "/img/products/mydew-ultra-cream.webp",
+   "ratio": 0.452,
+   "contents": [],
+   "similar": [
+    "mydew-soap",
+    "mydew-cream",
+    "mydew-lotion",
+    "mydew-soft",
+    "mydew-ultra-soap"
+   ]
+  },
+  {
+   "id": "hairfaire",
+   "key": "HAIRFAIRE",
+   "name": "HF Tab",
+   "description": "Hairfaire is the number one doctor prescribed biotin brand in Kerala. It is very useful to prevent hairfall. Hairfaire contains Biotin as the major ingredient along with calcium pantothenate, n-acetyl cysteine and minerals. This combination proves to be the best right now in market to combat hairloss. Biotin (vitamin 67) helps to strengthen the hair cortex. also it helps to avoid hair thinning and helps to improve the thickness of hair. Hairfaire is the best brand to prevent hairloss or hairfall.",
+   "image": "/img/products/hairfaire.webp",
+   "ratio": 1.737,
+   "contents": [
+    [
+     "Biotin",
+     "10mg"
+    ],
+    [
+     "Calcium Pantothenate",
+     "100mg"
+    ],
+    [
+     "N Acetyl cysteine",
+     "50mg"
+    ],
+    [
+     "Zinc",
+     "22.5mg"
+    ],
+    [
+     "Copper",
+     "3mg"
+    ],
+    [
+     "Selinium",
+     "65mcg"
+    ]
+   ],
+   "similar": [
+    "hairfaire-xl-serum"
+   ]
+  },
+  {
+   "id": "hairfaire-xl-serum",
+   "key": "HAIRFAIRE XL SERUM",
+   "name": "Hairfaire XL Serum",
+   "description": "Hair loss is one of the main concerns regarding personal appearance. Hairfaire xl serum is used to treat hairfall and certain kinds of alopecia cases.Hairfaire xl serum is the number 1 brand to prevent hairloss. It contains Baicapil as the major ingredient which is a trio of wheat,soy and sunflower sprouts. It acts visibly to combat hairloss, stimulate hair growth and increase its density. Hairfaire is available in 100ml pack and is promoted by the best pharma company in Kerala.",
+   "image": "/img/products/hairfaire-xl-serum.webp",
+   "ratio": 0.32,
+   "contents": [
+    [
+     "Hairfaire xl serum",
+     "100ml"
+    ],
+    [
+     "Baicapil",
+     "2%"
+    ],
+    [
+     "Other Ingredients",
+     "Niacinamide Salicylic acid, Rosemary extract, Aloe Vera extract, Propylene glycol, Glycerine"
+    ]
+   ],
+   "similar": [
+    "hairfaire"
+   ]
+  },
+  {
+   "id": "myvermecetin-6",
+   "key": "MYVERMECETIN-6",
+   "name": "Myvermectin 6",
+   "description": "Myvermectin is used in treating Scabies, pediculosis, nematode infestation and even filariasis. 200mcg/kg body weight is the ideal dosage of ivermectin. It is very effective in treating different types of worms like round worm, thread worm, pin worm and whip worm",
+   "image": "/img/products/myvermecetin-6.webp",
+   "ratio": 0.746,
+   "contents": [
+    [
+     "Ivermectin",
+     "6mg"
+    ]
+   ],
+   "similar": [
+    "myvermecetin-12"
+   ]
+  },
+  {
+   "id": "myvermecetin-12",
+   "key": "MYVERMECETIN-12",
+   "name": "Myvermectin 12",
+   "description": "Myvermectin is used in treating Scabies, pediculosis, nematode infestation and even filariasis. 200mcg/kg body weight is the ideal dosage of ivermectin. It is very effective in treating different types of worms like round worm, thread worm, pin worm and whip worm",
+   "image": "/img/products/myvermecetin-12.webp",
+   "ratio": 0.746,
+   "contents": [
+    [
+     "Ivermectin",
+     "12mg"
+    ]
+   ],
+   "similar": [
+    "myvermecetin-6"
+   ]
+  },
+  {
+   "id": "alergifre",
+   "key": "ALERGIFRE",
+   "name": "Alergifre",
+   "description": "Alergifre is to Prevent Recurrence Of Neural Tube Defect. Levocetirizine Is The Active R Enantiomer Of Cetirizine. It Has An Affinity For H1 Receptors Approximately 2-fold Higher Than Racemic Cetirizine And Therefore Strongly Inhibits Allergic..",
+   "image": "/img/products/alergifre.webp",
+   "ratio": 1.748,
+   "contents": [],
+   "similar": []
+  },
+  {
+   "id": "myzithro-250",
+   "key": "MYZITHRO-250",
+   "name": "Myzithro 250",
+   "description": "Myzithro (azithromycin) is an antibiotic that fights bacteria.Myzithro is used to treat many different types of infections caused by bacteria, such as respiratory infections, etc. Myzithro can be taken with or without food. Use this medicine for the full prescribed length...",
+   "image": "/img/products/myzithro-250.webp",
+   "ratio": 1.064,
+   "contents": [
+    [
+     "MYZITHRO",
+     "250 MG"
+    ],
+    [
+     "CONTENT",
+     "Azithromycin Dihydrate I.P."
+    ],
+    [
+     "Excipients",
+     "Q.S"
+    ],
+    [
+     "Color",
+     "Titanium Dioxide I.P"
+    ]
+   ],
+   "similar": [
+    "myzithro-500"
+   ]
+  },
+  {
+   "id": "myzithro-500",
+   "key": "MYZITHRO-500",
+   "name": "Myzithro 500",
+   "description": "Take Myzithro exactly as prescribed by your doctor. Follow all directions on your prescription label. Do not take this medicine in larger or smaller amounts or for longer than recommended. Myzithro will not treat a viral infection such as the flu or a common cold...",
+   "image": "/img/products/myzithro-500.webp",
+   "ratio": 1.08,
+   "contents": [
+    [
+     "MYZITHRO",
+     "500 MG"
+    ],
+    [
+     "CONTENT",
+     "Azithromycin Dihydrate I.P."
+    ],
+    [
+     "Excipients",
+     "Q.S"
+    ],
+    [
+     "Color",
+     "Titanium Dioxide I.P"
+    ]
+   ],
+   "similar": [
+    "myzithro-250"
+   ]
+  },
+  {
+   "id": "fusimine-c",
+   "key": "FUSIMINE C",
+   "name": "Fusimine",
+   "description": "",
+   "image": "/img/products/fusimine-c.webp",
+   "ratio": 4.103,
+   "contents": [],
+   "similar": [
+    "fusimine-b"
+   ]
+  },
+  {
+   "id": "fusimine-b",
+   "key": "FUSIMINE B",
+   "name": "Fusimine B",
+   "description": "",
+   "image": "/img/products/fusimine-b.webp",
+   "ratio": 4.145,
+   "contents": [],
+   "similar": [
+    "fusimine-c"
+   ]
+  },
+  {
+   "id": "mycan-tab",
+   "key": "MYCAN-TAB",
+   "name": "MYCAN-TAB",
+   "description": "Mycan (fluconazole) is an antifungal medicine. Mycan is used to treat infections caused by fungus, which can invade any part of the body including the mouth, throat, esophagus, lungs, bladder, genital area, and the blood.",
+   "image": "/img/products/mycan-tab.webp",
+   "ratio": 1.633,
+   "contents": [
+    [
+     "CONTENT",
+     "FLUCONAZOLE I.Pu2013 150 mg"
+    ],
+    [
+     "MYCAN-TAB",
+     "150MG"
+    ],
+    [
+     "Excipients",
+     "QS"
+    ],
+    [
+     "Colour",
+     "Tartrazine"
+    ]
+   ],
+   "similar": []
+  },
+  {
+   "id": "myketo-cream",
+   "key": "MYKETO-CREAM",
+   "name": "Myketo Cream",
+   "description": "Myketo Cream is used to treat skin infections such as athlete's foot, jock itch, ringworm, and certain kinds of dandruff. This medication is also used to treat a skin condition known as pityriasis (tinea versicolor). Pityriasis is a fungal infection that causes a lightening or darkening of the skin of the neck, chest, arms...",
+   "image": "/img/products/myketo-cream.webp",
+   "ratio": 4.737,
+   "contents": [
+    [
+     "MYKETO-CREAM",
+     "20mg"
+    ],
+    [
+     "CONTENT",
+     "Ketoconazole I.P. u2013 2.0% w/w"
+    ],
+    [
+     "Cream base",
+     "QS"
+    ]
+   ],
+   "similar": [
+    "myketo-lotion",
+    "myketo-soap"
+   ]
+  },
+  {
+   "id": "myketo-lotion",
+   "key": "MYKETO-LOTION",
+   "name": "Myketo Lotion",
+   "description": "Myketo Cream is used to treat skin infections such as athlete's foot, jock itch, ringworm, and certain kinds of dandruff. This medication is also used to treat a skin condition known as pityriasis (tinea versicolor). Pityriasis is a fungal infection that causes a lightening or darkening of the skin of the neck, chest, arms...",
+   "image": "/img/products/myketo-lotion.webp",
+   "ratio": 0.437,
+   "contents": [
+    [
+     "MYKETO-CREAM",
+     "20mg"
+    ],
+    [
+     "CONTENT",
+     "Ketoconazole I.P. u2013 2.0% w/w"
+    ],
+    [
+     "Cream base",
+     "QS"
+    ]
+   ],
+   "similar": [
+    "myketo-cream",
+    "myketo-soap"
+   ]
+  },
+  {
+   "id": "myketo-soap",
+   "key": "MYKETO-SOAP",
+   "name": "Myketo Soap",
+   "description": "Myketo Cream is used to treat skin infections such as athlete's foot, jock itch, ringworm, and certain kinds of dandruff. This medication is also used to treat a skin condition known as pityriasis (tinea versicolor). Pityriasis is a fungal infection that causes a lightening or darkening of the skin of the neck, chest, arms...",
+   "image": "/img/products/myketo-soap.webp",
+   "ratio": 1.533,
+   "contents": [
+    [
+     "MYKETO-CREAM",
+     "20mg"
+    ],
+    [
+     "CONTENT",
+     "Ketoconazole I.P. u2013 2.0% w/w"
+    ],
+    [
+     "Cream base",
+     "QS"
+    ]
+   ],
+   "similar": [
+    "myketo-cream",
+    "myketo-lotion"
+   ]
+  },
+  {
+   "id": "lulimine-15",
+   "key": "LULIMINE-15",
+   "name": "Lulimine 15mg",
+   "description": "Myketo Cream is used to treat skin infections such as athlete's foot jock itch, ringworm, and certain kinds of dandruff. This medication is also used to treat a skin condition known as pityriasis (tinea versicolor). Pityriasis is a fungal infection that causes a lightening or darkening of the skin of the neck, chest, arms...",
+   "image": "/img/products/lulimine-15.webp",
+   "ratio": 4.762,
+   "contents": [
+    [
+     "MYKETO CREAM",
+     "20mg"
+    ],
+    [
+     "CONTENT",
+     "Ketoconazole I.P. u2013 2.0% w/w"
+    ],
+    [
+     "Cream base",
+     "Q.S"
+    ]
+   ],
+   "similar": []
+  },
+  {
+   "id": "itramine-100",
+   "key": "ITRAMINE-100",
+   "name": "Itramine 100",
+   "description": "Itraconazole is used to treat a variety of fungal infections. It belongs to a class of drugs known as azole antifungals. It works by stopping the growth of fungi. The dosage and length of treatment are based on your medical condition and response to treatment. Take this medication exactly as prescribed by your doctor. Some conditions may require you to take this medication in cycles",
+   "image": "/img/products/itramine-100.webp",
+   "ratio": 1.032,
+   "contents": [
+    [
+     "Itraconazole",
+     "100mg"
+    ]
+   ],
+   "similar": []
+  },
+  {
+   "id": "gt-mine-et",
+   "key": "GT MINE ET",
+   "name": "GT-Mine ET",
+   "description": "",
+   "image": null,
+   "ratio": 1,
+   "contents": [],
+   "similar": [
+    "gt-mine-1000",
+    "gt-mine-500",
+    "gt-mine-plus"
+   ]
+  },
+  {
+   "id": "gtmine-superior",
+   "key": "GTMINE SUPERIOR",
+   "name": "GT-Mine Superior",
+   "description": "",
+   "image": null,
+   "ratio": 1,
+   "contents": [],
+   "similar": [
+    "gt-mine-1000",
+    "gt-mine-500",
+    "gt-mine-plus"
+   ]
+  },
+  {
+   "id": "hf-xl-plus-for-men",
+   "key": "HF XL PLUS FOR MEN",
+   "name": "HF-XL Plus For Men",
+   "description": "",
+   "image": null,
+   "ratio": 1,
+   "contents": [],
+   "similar": [
+    "hf-xl-plus-for-women",
+    "hf-xl-men"
+   ]
+  },
+  {
+   "id": "hf-xl-plus-for-women",
+   "key": "HF XL PLUS FOR WOMEN",
+   "name": "HF-XL Plus For Women",
+   "description": "",
+   "image": null,
+   "ratio": 1,
+   "contents": [],
+   "similar": [
+    "hf-xl-plus-for-men",
+    "hf-xl-women"
+   ]
+  },
+  {
+   "id": "hf-xl-repairing-shampoo",
+   "key": "HF XL REPAIRING SHAMPOO",
+   "name": "HF-XL Repairing Shampoo",
+   "description": "",
+   "image": "/img/products/hf-xl-repairing-shampoo.webp",
+   "ratio": 0.688,
+   "contents": [],
+   "similar": [
+    "hf-xl-men",
+    "hf-xl-women",
+    "hf-xl-serum"
+   ]
+  },
+  {
+   "id": "nilacmine-facewash",
+   "key": "NILACMINE FACEWASH",
+   "name": "Nilacmine Facewash",
+   "description": "",
+   "image": "/img/products/nilacmine-facewash.webp",
+   "ratio": 0.336,
+   "contents": [],
+   "similar": [
+    "cuteis-art"
+   ]
+  },
+  {
+   "id": "mysunguard-spf-55-gel",
+   "key": "MYSUNGUARD SPF 55 GEL",
+   "name": "Mysunguard SPF 55 Gel",
+   "description": "",
+   "image": null,
+   "ratio": 1,
+   "contents": [],
+   "similar": [
+    "mysunguard",
+    "mysunguard-uv-gold",
+    "mysunguard-invisible"
+   ]
+  },
+  {
+   "id": "mysunguard-invisible",
+   "key": "MYSUNGUARD INVISIBLE",
+   "name": "Mysunguard Invisible",
+   "description": "",
+   "image": null,
+   "ratio": 1,
+   "contents": [],
+   "similar": [
+    "mysunguard",
+    "mysunguard-uv-gold",
+    "mysunguard-spf-55-gel"
+   ]
+  },
+  {
+   "id": "mydew-max-serum",
+   "key": "MYDEW MAX SERUM",
+   "name": "Mydew Max Serum",
+   "description": "",
+   "image": "/img/products/mydew-max-serum.webp",
+   "ratio": 0.42,
+   "contents": [],
+   "similar": [
+    "mydew-cream",
+    "mydew-lotion"
+   ]
+  },
+  {
+   "id": "fexomine-180",
+   "key": "FEXOMINE-180",
+   "name": "Fexomine 180",
+   "description": "",
+   "image": "/img/products/fexomine-180.webp",
+   "ratio": 1.582,
+   "contents": [
+    [
+     "Fexofenadine",
+     "180mg"
+    ]
+   ],
+   "similar": [
+    "fexomine-120",
+    "alergifre"
+   ]
+  },
+  {
+   "id": "fexomine-120",
+   "key": "FEXOMINE-120",
+   "name": "Fexomine 120",
+   "description": "",
+   "image": "/img/products/fexomine-120.webp",
+   "ratio": 2.278,
+   "contents": [
+    [
+     "Fexofenadine",
+     "120mg"
+    ]
+   ],
+   "similar": [
+    "fexomine-180",
+    "alergifre"
+   ]
+  },
+  {
+   "id": "deslomine",
+   "key": "DESLOMINE",
+   "name": "Deslomine",
+   "description": "",
+   "image": "/img/products/deslomine.webp",
+   "ratio": 1.915,
+   "contents": [],
+   "similar": [
+    "alergifre"
+   ]
+  },
+  {
+   "id": "ct-mine-s",
+   "key": "CT MINE-S",
+   "name": "CT-Mine S",
+   "description": "",
+   "image": "/img/products/ct-mine-s.webp",
+   "ratio": 0.533,
+   "contents": [],
+   "similar": [
+    "myketo-lotion",
+    "myketo-soap"
+   ]
+  },
+  {
+   "id": "03-tacromine",
+   "key": ".03 TACROMINE",
+   "name": "0.03% Tacromine",
+   "description": "",
+   "image": "/img/products/03-tacromine.webp",
+   "ratio": 4.639,
+   "contents": [],
+   "similar": [
+    "tacromine-forte"
+   ]
+  },
+  {
+   "id": "zivic",
+   "key": "ZIVIC",
+   "name": "Zivic",
+   "description": "",
+   "image": "/img/products/zivic.webp",
+   "ratio": 1.596,
+   "contents": [],
+   "similar": [
+    "d3-mine"
+   ]
+  },
+  {
+   "id": "d3-mine",
+   "key": "D3 MINE",
+   "name": "D3-Mine",
+   "description": "",
+   "image": "/img/products/d3-mine.webp",
+   "ratio": 1.596,
+   "contents": [],
+   "similar": [
+    "zivic"
+   ]
+  },
+  {
+   "id": "hf-blak",
+   "key": "HF BLAK",
+   "name": "HF Blak",
+   "description": "",
+   "image": "/img/products/hf-blak.webp",
+   "ratio": 0.509,
+   "contents": [],
+   "similar": [
+    "hf-blak-gel",
+    "hairfaire"
+   ]
+  },
+  {
+   "id": "hf-blak-gel",
+   "key": "HF BLAK GEL",
+   "name": "HF Blak Gel",
+   "description": "",
+   "image": null,
+   "ratio": 1,
+   "contents": [],
+   "similar": [
+    "hf-blak",
+    "hairfaire"
+   ]
+  },
+  {
+   "id": "myketo-body-wash",
+   "key": "MYKETO BODY WASH",
+   "name": "Myketo Body Wash",
+   "description": "",
+   "image": "/img/products/myketo-body-wash.webp",
+   "ratio": 0.302,
+   "contents": [],
+   "similar": [
+    "myketo-soap",
+    "mydew-soap"
+   ]
+  },
+  {
+   "id": "doxymine",
+   "key": "DOXYMINE",
+   "name": "Doxymine",
+   "description": "",
+   "image": null,
+   "ratio": 1,
+   "contents": [
+    [
+     "Doxycycline",
+     ""
+    ]
+   ],
+   "similar": [
+    "myzithro-250",
+    "myzithro-500"
+   ]
+  }
+ ],
+ "ranges": {
+  "dermis": {
+   "ANTIFUNGAL": [
+    "mycan-tab",
+    "myketo-cream",
+    "myketo-soap",
+    "lulimine-15",
+    "itramine-100"
+   ],
+   "ANTIBACTERIAL": [
+    "myzithro-250",
+    "myzithro-500",
+    "fusimine-b",
+    "fusimine-c",
+    "doxymine"
+   ],
+   "ANTIHISTAMINES": [
+    "alergifre",
+    "fexomine-180",
+    "fexomine-120",
+    "deslomine"
+   ],
+   "ANTIHELMINTICS": [
+    "myvermecetin-6",
+    "myvermecetin-12"
+   ],
+   "ANTIDANDRUFF": [
+    "myketo-lotion",
+    "myketo-soap",
+    "ct-mine-s"
+   ],
+   "HAIRCARE": [
+    "hairfaire",
+    "hairfaire-xl-serum",
+    "hf-blak",
+    "hf-blak-gel"
+   ],
+   "MOISTURISING": [
+    "mydew-cream",
+    "mydew-lotion",
+    "mydew-soft",
+    "mydew-ultra-cream"
+   ],
+   "MEDICATEDSOAP": [
+    "mydew-ultra-soap",
+    "myketo-soap",
+    "mydew-soap",
+    "myketo-body-wash"
+   ],
+   "PSORIASIS": [
+    "mymomentz",
+    "halomine",
+    "hc-mine"
+   ],
+   "SUNSCREEN": [
+    "mysunguard",
+    "mysunguard-uv-gold",
+    "mysunguard-spf-55-gel",
+    "mysunguard-invisible"
+   ],
+   "VITILIGO": [
+    "tacromine",
+    "tacromine-forte",
+    "03-tacromine"
+   ],
+   "ESSENTIALVITAMINS": [
+    "zivic",
+    "d3-mine"
+   ]
+  },
+  "cuteis": {
+   "MELASMA": [
+    "gt-mine-500",
+    "gt-mine-1000",
+    "gt-mine-plus",
+    "gt-mine-cream",
+    "vc-mine-serum",
+    "ue-mine",
+    "kojic-art",
+    "gt-mine-et",
+    "gtmine-superior"
+   ],
+   "HAIRCAREC": [
+    "hf-tab",
+    "hf-xl-women",
+    "hf-xl-men",
+    "hf-xl-serum",
+    "xmine",
+    "xmine-f",
+    "hf-xl-plus-for-men",
+    "hf-xl-plus-for-women",
+    "hf-xl-repairing-shampoo"
+   ],
+   "FACEWASH": [
+    "cuteis-art",
+    "nilacmine-facewash"
+   ],
+   "ANTIACNE": [
+    "clindamine-a-gel",
+    "clindamine-n-gel"
+   ],
+   "MOISTURISING": [
+    "mydew-max-serum"
+   ]
+  }
+ }
+}
