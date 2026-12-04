@@ -60,7 +60,7 @@ export function Nav() {
               <Logo className="h-9 w-9 md:h-10 md:w-10" dark={onDark} />
               <span className="leading-none">
                 <span className="block text-[15px] font-extrabold tracking-tight">MYPHARMA</span>
-                <span className={`eyebrow block text-[9px] ${onDark ? 'text-bone/60' : 'text-ink/50'}`}>Laboratories</span>
+                <span className={`eyebrow block text-[9px] ${onDark ? 'text-bone/60' : 'text-ink/70'}`}>Laboratories</span>
               </span>
             </Link>
             <nav className="hidden items-center gap-1 lg:flex" aria-label="Primary">
@@ -131,7 +131,7 @@ export function Nav() {
                             <Link to={`/products/${line}?range=${r.slug}`} className="group flex items-center gap-2 text-sm text-ink/70 hover:text-ink">
                               <span className="h-px w-3 bg-ink/30 transition-all group-hover:w-5 group-hover:bg-cyan" />
                               {r.label}
-                              <span className="font-mono text-[10px] text-ink/35">{r.products.length}</span>
+                              <span className="font-mono text-[10px] text-ink/55">{r.products.length}</span>
                             </Link>
                           </li>
                         ))}
@@ -171,7 +171,7 @@ export function Nav() {
                 >
                   <NavLink to={l.to} end={l.to === '/'} className={({ isActive }) => `display flex items-baseline justify-between py-4 text-5xl ${isActive ? 'text-cyan' : ''}`}>
                     {l.label}
-                    <span className="font-mono text-xs text-bone/40">0{i + 1}</span>
+                    <span className="font-mono text-xs text-bone/60">0{i + 1}</span>
                   </NavLink>
                 </motion.div>
               ))}

@@ -56,7 +56,7 @@ export function Statement() {
   return (
     <section className="bg-bone py-28 md:py-44">
       <div className="container-x grid gap-10 md:grid-cols-[220px_1fr]">
-        <p className="eyebrow text-ink/50">(01) Who we are</p>
+        <p className="eyebrow text-ink/70">(01) Who we are</p>
         <div>
           <p ref={ref} className="display text-[clamp(2.2rem,4.8vw,4.6rem)] leading-[1.02]">
             {words.map((w, i) => (
@@ -101,7 +101,7 @@ export function LinesStack() {
           <br />
           <em>one discipline.</em>
         </h2>
-        <p className="eyebrow hidden text-ink/50 md:block">(02) Our portfolio</p>
+        <p className="eyebrow hidden text-ink/70 md:block">(02) Our portfolio</p>
       </div>
       <div className="container-x">
         {items.map((it, i) => (
@@ -204,7 +204,7 @@ export function Flagships() {
             Mega brands, <em>trusted daily.</em>
           </h2>
           <div className="hidden w-48 md:block">
-            <p className="eyebrow mb-2 text-ink/50">(03) Flagships</p>
+            <p className="eyebrow mb-2 text-ink/70">(03) Flagships</p>
             <div className="h-px w-full bg-ink/15">
               <motion.div className="h-px bg-ink" style={{ width: bar }} />
             </div>
@@ -218,7 +218,7 @@ export function Flagships() {
               className="group relative flex h-[62svh] w-[78vw] max-w-[440px] shrink-0 flex-col overflow-hidden rounded-[1.75rem] bg-white ring-1 ring-ink/10 sm:w-[46vw] lg:w-[30vw]"
             >
               <div className="flex items-center justify-between p-5">
-                <span className="font-mono text-xs text-ink/40">{String(i + 1).padStart(2, '0')}</span>
+                <span className="font-mono text-xs text-ink/60">{String(i + 1).padStart(2, '0')}</span>
                 <span className="eyebrow rounded-full bg-mist px-2.5 py-1 text-[10px] text-cyan-deep">{rangesOf(p)[0]?.label}</span>
               </div>
               <div className="relative flex-1">
@@ -271,7 +271,7 @@ export function Stats() {
           <h2 className="display text-[clamp(2.8rem,6vw,5.5rem)]">
             By the <em className="text-cyan">numbers.</em>
           </h2>
-          <p className="eyebrow hidden text-bone/50 md:block">(05) Since 2012</p>
+          <p className="eyebrow hidden text-bone/75 md:block">(05) Since 2012</p>
         </div>
         <div className="grid auto-rows-[minmax(190px,auto)] grid-cols-2 gap-3 md:grid-cols-4 md:gap-4">
           <Tile className="col-span-2 row-span-2 bg-cyan text-ink">
@@ -282,19 +282,19 @@ export function Stats() {
             <p className="max-w-xs opacity-75">Prescription and cosmeceutical products across Dermis and Cuteis.</p>
           </Tile>
           <Tile>
-            <p className="eyebrow text-bone/50">Therapeutic ranges</p>
+            <p className="eyebrow text-bone/75">Therapeutic ranges</p>
             <p className="display mt-auto text-7xl">
               <Counter to={17} />
             </p>
           </Tile>
           <Tile>
-            <p className="eyebrow text-bone/50">Founded</p>
+            <p className="eyebrow text-bone/75">Founded</p>
             <p className="display mt-auto text-7xl">
               <Counter from={1990} to={2012} />
             </p>
           </Tile>
           <Tile className="col-span-2">
-            <p className="eyebrow text-bone/50">Top-10 ORG brands in segment</p>
+            <p className="eyebrow text-bone/75">Top-10 ORG brands in segment</p>
             <div className="mt-auto flex items-end justify-between gap-4">
               <p className="display text-7xl">
                 <Counter to={2} />
@@ -303,14 +303,14 @@ export function Stats() {
             </div>
           </Tile>
           <Tile className="col-span-2 md:col-span-1">
-            <p className="eyebrow text-bone/50">GMP partners</p>
+            <p className="eyebrow text-bone/75">GMP partners</p>
             <p className="display mt-auto text-7xl">
               <Counter to={3} />
             </p>
-            <p className="text-xs text-bone/50">Sunrise Remedies · Lyra Laboratories · Elegant International</p>
+            <p className="text-xs text-bone/75">Sunrise Remedies · Lyra Laboratories · Elegant International</p>
           </Tile>
           <Tile className="col-span-2 md:col-span-3">
-            <p className="eyebrow text-bone/50">Reach</p>
+            <p className="eyebrow text-bone/75">Reach</p>
             <p className="display mt-auto text-[clamp(2.4rem,5vw,4.5rem)]">
               Pan-Kerala, <em className="text-cyan">every district.</em>
             </p>
@@ -395,7 +395,7 @@ export function ContactBlock() {
           }}
         >
           <fieldset>
-            <legend className="eyebrow mb-4 text-ink/50">I'm reaching out about</legend>
+            <legend className="eyebrow mb-4 text-ink/70">I'm reaching out about</legend>
             <div className="flex flex-wrap gap-2">
               {topics.map((t) => (
                 <button
@@ -412,15 +412,15 @@ export function ContactBlock() {
             </div>
           </fieldset>
           <label className="mt-8 block">
-            <span className="eyebrow text-ink/50">Your name</span>
+            <span className="eyebrow text-ink/70">Your name</span>
             <input value={name} onChange={(e) => setName(e.target.value)} className="mt-2 w-full border-b border-ink/20 bg-transparent py-3 text-xl outline-none transition focus:border-cyan" placeholder="Dr. / Mr. / Ms." />
           </label>
           <label className="mt-8 block">
-            <span className="eyebrow text-ink/50">Message</span>
+            <span className="eyebrow text-ink/70">Message</span>
             <textarea value={msg} onChange={(e) => setMsg(e.target.value)} rows={4} className="mt-2 w-full resize-none border-b border-ink/20 bg-transparent py-3 text-lg outline-none transition focus:border-cyan" placeholder="How can we help?" />
           </label>
           <div className="mt-10 flex items-center justify-between gap-4">
-            <p className="text-xs text-ink/50">This opens your email app with the message filled in.</p>
+            <p className="text-xs text-ink/70">This opens your email app with the message filled in.</p>
             <MagneticButton type="submit" variant="dark">
               Send email
             </MagneticButton>

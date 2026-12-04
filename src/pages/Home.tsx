@@ -1,4 +1,4 @@
-import { GlassHero } from '../components/GlassHero'
+import { Hero } from '../components/Hero'
 import { PourSection } from '../components/PourSection'
 import { ImageTrail } from '../components/ImageTrail'
 import { FlipBook } from '../components/FlipBook'
@@ -7,7 +7,7 @@ import { CareersTeaser, ContactBlock, Flagships, LinesStack, Marquee, Stats, Sta
 export default function Home() {
   return (
     <>
-      <GlassHero />
+      <Hero />
       <Marquee />
       <Statement />
       <LinesStack />

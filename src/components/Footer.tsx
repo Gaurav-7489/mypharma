@@ -17,7 +17,7 @@ export function Footer() {
             <Logo className="h-12 w-12" dark />
             <div className="leading-none">
               <p className="text-lg font-extrabold">MYPHARMA</p>
-              <p className="eyebrow text-[10px] text-bone/50">Laboratories</p>
+              <p className="eyebrow text-[10px] text-bone/75">Laboratories</p>
             </div>
           </div>
           <p className="mt-6 max-w-xs text-sm text-bone/60">Pharmaceutical and cosmetic products, delivered all over Kerala since 2012.</p>
@@ -56,7 +56,7 @@ export function Footer() {
           ))}
         </motion.div>
       </div>
-      <div className="container-x flex flex-col justify-between gap-2 border-t border-bone/10 py-6 text-xs text-bone/40 md:flex-row">
+      <div className="container-x flex flex-col justify-between gap-2 border-t border-bone/10 py-6 text-xs text-bone/60 md:flex-row">
         <p>© {new Date().getFullYear()} Mypharma Laboratories. All rights reserved.</p>
         <p>Product information is for healthcare professionals. Use only as directed by a physician.</p>
       </div>

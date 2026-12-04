@@ -34,7 +34,7 @@ export default function Products() {
       <PageHeader
         eyebrow={range ? `${lines[range.line].name} · ${range.label} range` : line !== 'all' ? lines[line].tagline : 'The full formulary'}
         title={range ? [range.label, <em key="r">range.</em>] : line !== 'all' ? [lines[line].name, <em key="l">collection.</em>] : ['Every', <em key="p">formulation.</em>]}
-        aside={<p className="font-mono text-sm text-ink/50">{String(list.length).padStart(2, '0')} products</p>}
+        aside={<p className="font-mono text-sm text-ink/70">{String(list.length).padStart(2, '0')} products</p>}
       >
         {range ? range.blurb : line !== 'all' ? lines[line].description : 'Browse 60+ dermatology products across Dermis and Cuteis: filter by line and range, or search by name or ingredient.'}
       </PageHeader>
@@ -56,7 +56,7 @@ export default function Products() {
                 value={q}
                 onChange={(e) => setQ(e.target.value)}
                 placeholder="Search by name or ingredient (e.g. biotin, ketoconazole)"
-                className="w-full rounded-full bg-white/60 px-5 py-2.5 text-sm outline-none ring-1 ring-ink/10 placeholder:text-ink/40 focus:ring-cyan"
+                className="w-full rounded-full bg-white/60 px-5 py-2.5 text-sm outline-none ring-1 ring-ink/10 placeholder:text-ink/60 focus:ring-cyan"
               />
             </label>
           </LiquidGlass>
@@ -142,7 +142,7 @@ function ProductCard({ p, i }: { p: Product; i: number }) {
         <div className="flex flex-1 items-start justify-between gap-3 p-4 md:p-5">
           <div className="min-w-0">
             <h3 className="truncate font-bold tracking-tight md:text-lg">{p.name}</h3>
-            <p className="mt-0.5 line-clamp-1 text-xs text-ink/50">{ingredients(p) || 'Details on request'}</p>
+            <p className="mt-0.5 line-clamp-1 text-xs text-ink/70">{ingredients(p) || 'Details on request'}</p>
           </div>
           <span className="grid h-8 w-8 shrink-0 place-items-center rounded-full bg-ink/5 text-sm transition group-hover:rotate-45 group-hover:bg-cyan">↗</span>
         </div>

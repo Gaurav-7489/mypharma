@@ -109,11 +109,11 @@ export default function Careers() {
             }}
           >
             <label className="block">
-              <span className="eyebrow text-bone/50">Full name</span>
+              <span className="eyebrow text-bone/75">Full name</span>
               <input value={name} onChange={(e) => setName(e.target.value)} required className="mt-2 w-full border-b border-bone/20 bg-transparent py-3 text-xl outline-none focus:border-cyan" />
             </label>
             <fieldset className="mt-8">
-              <legend className="eyebrow mb-3 text-bone/50">Area of interest</legend>
+              <legend className="eyebrow mb-3 text-bone/75">Area of interest</legend>
               <div className="flex flex-wrap gap-2">
                 {interests.map((t) => (
                   <button type="button" key={t} aria-pressed={interest === t} onClick={() => setInterest(t)} className="relative rounded-full px-4 py-2 text-sm ring-1 ring-inset ring-bone/20">
@@ -124,11 +124,11 @@ export default function Careers() {
               </div>
             </fieldset>
             <label className="mt-8 block">
-              <span className="eyebrow text-bone/50">About you</span>
+              <span className="eyebrow text-bone/75">About you</span>
               <textarea value={note} onChange={(e) => setNote(e.target.value)} rows={3} className="mt-2 w-full resize-none border-b border-bone/20 bg-transparent py-3 outline-none focus:border-cyan" placeholder="Experience, location, what drives you…" />
             </label>
             <div className="mt-10 flex items-center justify-between gap-4">
-              <p className="text-xs text-bone/50">Opens your email app. Remember to attach your CV.</p>
+              <p className="text-xs text-bone/75">Opens your email app. Remember to attach your CV.</p>
               <MagneticButton type="submit" variant="cyan">
                 Apply
               </MagneticButton>

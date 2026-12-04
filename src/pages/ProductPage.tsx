@@ -23,7 +23,7 @@ export default function ProductPage() {
       <section className="relative overflow-hidden bg-bone pb-20 pt-32 md:pt-40">
         <div aria-hidden className="pointer-events-none absolute left-1/4 top-20 h-[40rem] w-[40rem] rounded-full bg-cyan/15 blur-[140px]" />
         <div className="container-x relative">
-          <nav className="eyebrow mb-10 flex flex-wrap items-center gap-2 text-ink/50" aria-label="Breadcrumb">
+          <nav className="eyebrow mb-10 flex flex-wrap items-center gap-2 text-ink/70" aria-label="Breadcrumb">
             <Link to="/products" className="hover:text-ink">Products</Link>
             {rs[0] && (
               <>
@@ -57,7 +57,7 @@ export default function ProductPage() {
               </motion.p>
               {p.contents.length > 0 && (
                 <motion.div initial={{ opacity: 0, y: 20 }} animate={{ opacity: 1, y: 0 }} transition={{ delay: 0.75 }} className="mt-10">
-                  <p className="eyebrow mb-3 text-ink/50">Composition</p>
+                  <p className="eyebrow mb-3 text-ink/70">Composition</p>
                   <dl className="divide-y divide-ink/10 overflow-hidden rounded-2xl bg-white ring-1 ring-ink/10">
                     {p.contents.map(([k, v]) => (
                       <div key={k} className="grid grid-cols-[1fr_auto] gap-4 px-5 py-3 text-sm">
@@ -73,7 +73,7 @@ export default function ProductPage() {
                   Enquire about {p.name}
                 </MagneticButton>
               </div>
-              <p className="mt-6 text-xs text-ink/45">Use only under the direction of a registered medical practitioner.</p>
+              <p className="mt-6 text-xs text-ink/70">Use only under the direction of a registered medical practitioner.</p>
             </div>
           </div>
         </div>

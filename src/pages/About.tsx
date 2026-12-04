@@ -34,7 +34,7 @@ function Story() {
   return (
     <section className="bg-bone pb-24 md:pb-36">
       <div className="container-x grid gap-12 md:grid-cols-[220px_1fr_1fr] md:gap-16">
-        <p className="eyebrow text-ink/50">(01) Our story</p>
+        <p className="eyebrow text-ink/70">(01) Our story</p>
         <Reveal>
           <p className="text-lg leading-relaxed text-ink/75 first-letter:float-left first-letter:mr-3 first-letter:font-display first-letter:text-[5.5rem] first-letter:leading-[0.8] first-letter:text-cyan-deep">
             Mypharma Laboratories came into existence with just a few products on 12-12-2012. In a short span of time we crossed several milestones to emerge as a leading pharma company in the
@@ -73,7 +73,7 @@ function Quality() {
             prices. Every production activity is backed by documentation, including validation protocols and validation reports.
           </p>
           <div className="mt-10">
-            <p className="eyebrow mb-4 text-ink/50">GMP-certified manufacturing partners</p>
+            <p className="eyebrow mb-4 text-ink/70">GMP-certified manufacturing partners</p>
             <ul className="space-y-2">
               {partners.map((p, i) => (
                 <Reveal as="li" key={p} delay={i * 0.08} className="flex items-center justify-between border-b border-ink/10 py-3 text-lg">
@@ -104,7 +104,7 @@ function Leadership() {
           <h2 className="display text-[clamp(2.8rem,6vw,5.5rem)]">
             Our <em className="text-cyan">leadership.</em>
           </h2>
-          <p className="eyebrow hidden text-bone/50 md:block">(03) People</p>
+          <p className="eyebrow hidden text-bone/75 md:block">(03) People</p>
         </div>
         <ul className="grid gap-4 md:grid-cols-3">
           {leaders.map((l, i) => (
@@ -122,7 +122,7 @@ function Leadership() {
                     <p className="text-lg font-bold">{l.name}</p>
                     <p className="eyebrow text-cyan-soft/80">{l.role}</p>
                   </div>
-                  <span className="font-mono text-xs text-bone/50">0{i + 1}</span>
+                  <span className="font-mono text-xs text-bone/75">0{i + 1}</span>
                 </LiquidGlass>
             </Reveal>
           ))}
