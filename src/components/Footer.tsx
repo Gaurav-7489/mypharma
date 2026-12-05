@@ -13,13 +13,7 @@ export function Footer() {
     <footer ref={ref} className="relative overflow-hidden bg-ink text-bone">
       <div className="container-x grid gap-12 pb-10 pt-20 md:grid-cols-[1.4fr_1fr_1fr_1fr] md:pt-28">
         <div>
-          <div className="flex items-center gap-3">
-            <Logo className="h-12 w-12" dark />
-            <div className="leading-none">
-              <p className="text-lg font-extrabold">MYPHARMA</p>
-              <p className="eyebrow text-[10px] text-bone/75">Laboratories</p>
-            </div>
-          </div>
+          <Logo className="h-12" dark />
           <p className="mt-6 max-w-xs text-sm text-bone/60">Pharmaceutical and cosmetic products, delivered all over Kerala since 2012.</p>
           <div className="mt-8 space-y-1 text-sm">
             <a className="block hover:text-cyan" href="mailto:admin@mypharma.org.in">admin@mypharma.org.in</a>

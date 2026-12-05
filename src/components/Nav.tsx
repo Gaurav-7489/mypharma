@@ -56,12 +56,8 @@ export function Nav() {
             bezel={18}
             className={`flex h-14 items-center justify-between pl-3 pr-2 transition-colors duration-500 md:h-16 md:pl-4 ${tone}`}
           >
-            <Link to="/" className="flex items-center gap-2.5" aria-label="Mypharma Laboratories home">
-              <Logo className="h-9 w-9 md:h-10 md:w-10" dark={onDark} />
-              <span className="leading-none">
-                <span className="block text-[15px] font-extrabold tracking-tight">MYPHARMA</span>
-                <span className={`eyebrow block text-[9px] ${onDark ? 'text-bone/60' : 'text-ink/70'}`}>Laboratories</span>
-              </span>
+            <Link to="/" className="flex shrink-0 items-center" aria-label="Mypharma Laboratories home">
+              <Logo className="h-8 md:h-10" dark={onDark} />
             </Link>
             <nav className="hidden items-center gap-1 lg:flex" aria-label="Primary">
               {links.map((l) => (
@@ -201,14 +197,16 @@ export function Nav() {
   )
 }
 
+/** Official Mypharma Laboratories logo. `dark` renders it white for dark surfaces. */
 export function Logo({ className = '', dark = false }: { className?: string; dark?: boolean }) {
-  // Redrawn emblem in the spirit of the original compass-M mark (vector, so it stays crisp)
   return (
-    <svg viewBox="0 0 48 48" className={className} aria-hidden="true">
-      <circle cx="24" cy="24" r="21.5" fill="none" stroke={dark ? '#bfeaf6' : '#0a7fa6'} strokeWidth="1.6" />
-      <circle cx="24" cy="24" r="17.5" fill={dark ? 'rgb(25 182 224 / .18)' : 'rgb(25 182 224 / .12)'} />
-      <path d="M24 5.5 27 21 42.5 24 27 27 24 42.5 21 27 5.5 24 21 21Z" fill="none" stroke="#19b6e0" strokeWidth="1.3" strokeLinejoin="round" />
-      <path d="M17 30V18.5l7 8 7-8V30" fill="none" stroke={dark ? '#f4f2ec' : '#04161d'} strokeWidth="2.4" strokeLinecap="round" strokeLinejoin="round" />
-    </svg>
+    <img
+      src="/img/site/logo.png"
+      alt="Mypharma Laboratories"
+      width={288}
+      height={76}
+      decoding="async"
+      className={`w-auto max-w-none object-contain ${dark ? 'brightness-0 invert' : ''} ${className}`}
+    />
   )
 }

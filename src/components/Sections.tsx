@@ -54,7 +54,8 @@ export function Statement() {
     'Mypharma has evolved into a knowledge-driven company with a multi-product portfolio, and we keep improving every formulation in step with developments in pharmaceutical science.'
   const words = text.split(' ')
   return (
-    <section className="bg-bone py-28 md:py-44">
+    <section className="relative isolate overflow-hidden bg-bone py-28 md:py-44">
+      <div aria-hidden className="plus-field-light pointer-events-none absolute inset-0 -z-10" />
       <div className="container-x grid gap-10 md:grid-cols-[220px_1fr]">
         <p className="eyebrow text-ink/70">(01) Who we are</p>
         <div>
@@ -283,13 +284,13 @@ export function Stats() {
           </Tile>
           <Tile>
             <p className="eyebrow text-bone/75">Therapeutic ranges</p>
-            <p className="display mt-auto text-7xl">
+            <p className="display mt-auto text-[2.75rem] sm:text-6xl lg:text-7xl">
               <Counter to={17} />
             </p>
           </Tile>
           <Tile>
             <p className="eyebrow text-bone/75">Founded</p>
-            <p className="display mt-auto text-7xl">
+            <p className="display mt-auto text-[2.75rem] sm:text-6xl lg:text-7xl">
               <Counter from={1990} to={2012} />
             </p>
           </Tile>
@@ -304,7 +305,7 @@ export function Stats() {
           </Tile>
           <Tile className="col-span-2 md:col-span-1">
             <p className="eyebrow text-bone/75">GMP partners</p>
-            <p className="display mt-auto text-7xl">
+            <p className="display mt-auto text-[2.75rem] sm:text-6xl lg:text-7xl">
               <Counter to={3} />
             </p>
             <p className="text-xs text-bone/75">Sunrise Remedies · Lyra Laboratories · Elegant International</p>
@@ -338,14 +339,14 @@ export function CareersTeaser() {
       <div className="container-x grid items-center gap-12 md:grid-cols-2">
         <div className="relative aspect-[4/5] overflow-hidden rounded-[2rem]">
           <motion.img style={{ y }} src="/img/site/care.webp" alt="A woman applying moisturiser to her shoulder" loading="lazy" className="absolute inset-0 h-[124%] w-full -translate-y-[12%] object-cover" />
-          <LiquidGlass radius={22} strength={30} bezel={16} className="absolute bottom-5 left-5 right-5 p-5 text-bone">
-            <p className="eyebrow text-bone/80">PPF · Patients Pocket Friendly</p>
-            <p className="mt-1 text-sm text-bone/90">Quality medicines at affordable prices, our founding concept.</p>
+          <LiquidGlass tone="dark" radius={22} strength={30} bezel={16} className="absolute bottom-5 left-5 right-5 p-5 text-bone !bg-ink/55">
+            <p className="eyebrow text-cyan-soft">PPF · Patients Pocket Friendly</p>
+            <p className="mt-1 text-sm text-bone">Quality medicines at affordable prices, our founding concept.</p>
           </LiquidGlass>
         </div>
         <div>
           <p className="eyebrow mb-5 text-cyan-deep">(06) Careers</p>
-          <h2 className="display text-[clamp(2.8rem,6vw,5.5rem)]">
+          <h2 className="display text-[clamp(2.6rem,4.6vw,4.6rem)]">
             Crafting beautiful futures through <em>skin & hair</em> pharmaceuticals.
           </h2>
           <p className="mt-6 max-w-md text-ink/65">
@@ -369,7 +370,8 @@ export function ContactBlock() {
   const topics = ['Product enquiry', 'Distribution', 'Medical rep visit', 'Careers', 'Other']
   const href = `mailto:admin@mypharma.org.in?subject=${encodeURIComponent(`${topic}${name ? ` — ${name}` : ''}`)}&body=${encodeURIComponent(msg)}`
   return (
-    <section id="contact" className="relative overflow-hidden bg-mist py-24 md:py-36" aria-label="Contact">
+    <section id="contact" className="relative isolate overflow-hidden bg-mist py-24 md:py-36" aria-label="Contact">
+      <div aria-hidden className="plus-field-light pointer-events-none absolute inset-0 -z-10" />
       <div className="container-x grid gap-14 md:grid-cols-[1fr_1fr]">
         <div>
           <p className="eyebrow mb-5 text-cyan-deep">Connect with us</p>

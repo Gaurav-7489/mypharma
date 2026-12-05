@@ -59,8 +59,7 @@ function buildPages(): Page[] {
     node: (
       <div className="flex h-full flex-col justify-between p-8 text-[#f3e3c3] md:p-12">
         <div className="flex items-center gap-3">
-          <Logo className="h-11 w-11" dark />
-          <span className="eyebrow text-[#f3e3c3]/90">Mypharma Laboratories</span>
+          <Logo className="h-8" dark />
         </div>
         <div className="border-y border-[#d9b872]/60 py-10 text-center">
           <p className="eyebrow text-[#e7c77f]">Formulary · Edition 2026</p>
@@ -199,7 +198,7 @@ export function FlipBook() {
   const pages = useMemo(() => buildPages(), [])
   const sheets = useMemo(() => buildSheets(pages, narrow), [pages, narrow])
   const n = sheets.length
-  const perSheet = narrow ? 36 : 60 // vh of scroll per sheet
+  const perSheet = narrow ? 18 : 60 // vh of scroll per sheet (shorter on phones so the book doesn't feel stuck)
 
   // chapter targets: flip amount at which that range's spread is fully open
   const chapters = [
