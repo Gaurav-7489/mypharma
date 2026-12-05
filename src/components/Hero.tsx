@@ -1,7 +1,6 @@
 import { motion, useReducedMotion } from 'motion/react'
 import { Link } from 'react-router-dom'
 import { MagneticButton } from './MagneticButton'
-import { LiquidGlass } from './LiquidGlass'
 
 const rise = (delay: number) => ({
   initial: { opacity: 0, y: 24 },
@@ -9,24 +8,38 @@ const rise = (delay: number) => ({
   transition: { delay, duration: 0.9, ease: [0.16, 1, 0.3, 1] as const },
 })
 
+/**
+ * Banner-style hero, matching the live site: a light grey field with large soft crosses,
+ * a bold blue headline on the left, and the live banner animation (nurse on a blue sweep)
+ * on the right. The headline is real text, so it stays selectable and readable by screen readers.
+ */
 export function Hero() {
   const reduce = useReducedMotion()
   return (
-    <section
-      className="plus-field-light relative isolate overflow-hidden bg-[linear-gradient(180deg,#f7fafb_0%,#eaf4f7_100%)] pb-0 pt-28 text-ink md:pt-40"
-      aria-label="Introduction"
-    >
-      <div className="container-x relative">
-        <div className="max-w-4xl">
-          <motion.p {...rise(0.1)} className="eyebrow mb-6 text-cyan-deep">
+    <section className="relative isolate overflow-hidden bg-[#efefef] pb-20 pt-28 text-ink md:pt-36" aria-label="Introduction">
+      {/* soft background crosses, as in the banner */}
+      <div aria-hidden className="pointer-events-none absolute inset-0 -z-10">
+        <svg viewBox="0 0 20 20" className="absolute left-[47%] top-[9%] hidden h-10 w-10 text-[#0a9fd0] md:block" aria-hidden>
+          <path d="M10 0v20M0 10h20" stroke="currentColor" strokeWidth="5" />
+        </svg>
+        <svg viewBox="0 0 20 20" className="absolute bottom-[6%] left-[47%] h-7 w-7 text-[#0a9fd0]" aria-hidden>
+          <path d="M10 0v20M0 10h20" stroke="currentColor" strokeWidth="5" />
+        </svg>
+      </div>
+
+      <div className="container-x grid items-center gap-10 lg:grid-cols-[1fr_1fr] lg:gap-6">
+        <div className="relative z-10">
+          <motion.p {...rise(0.1)} className="eyebrow mb-6 text-[#0a7fa6]">
             Mypharma Laboratories · Est. 12.12.2012
           </motion.p>
-          <motion.h1 {...rise(0.2)} className="display text-[clamp(2.6rem,7.6vw,6.8rem)] text-ink">
-            Skin and hair science,{' '}
-            <em className="!bg-[linear-gradient(90deg,#066a8f,#0aa3cc)] bg-clip-text !text-transparent">made in Kerala.</em>
+          <motion.h1
+            {...rise(0.2)}
+            className="font-display text-[clamp(2.8rem,6.6vw,6rem)] font-bold leading-[1.08] tracking-[-0.025em] text-transparent bg-clip-text bg-[linear-gradient(90deg,#066a8f,#0aa3cc)]"
+          >
+            Only Monsoon Covers better than Us
           </motion.h1>
           <motion.p {...rise(0.35)} className="mt-8 max-w-lg text-lg leading-relaxed text-ink/75 md:text-xl">
-            Over 60 dermatology formulations across 17 therapeutic ranges, kept <span className="font-semibold text-cyan-deep">Patients Pocket Friendly</span>.
+            Over 60 dermatology formulations across 17 therapeutic ranges, kept <span className="font-semibold text-[#0a7fa6]">Patients Pocket Friendly</span>.
           </motion.p>
           <motion.div {...rise(0.5)} className="mt-10 flex flex-wrap gap-3">
             <MagneticButton as={Link} to="/products" variant="dark">
@@ -50,56 +63,27 @@ export function Hero() {
             ))}
           </motion.dl>
         </div>
-      </div>
 
-      {/* Full-width video band, edge to edge of the screen */}
-      <motion.div
-        initial={reduce ? false : { opacity: 0, scale: 1.04 }}
-        animate={{ opacity: 1, scale: 1 }}
-        transition={{ delay: 0.3, duration: 1.4, ease: [0.16, 1, 0.3, 1] }}
-        className="relative mt-16 h-[min(80svh,760px)] min-h-[420px] w-full overflow-hidden bg-cyan-deep md:mt-20"
-      >
-        <video
-          className="absolute inset-0 h-full w-full object-cover object-[50%_20%]"
-          src="/img/site/hero-banner.mp4"
-          poster="/img/site/hero-banner-poster.jpg"
-          autoPlay={!reduce}
-          muted
-          loop
-          playsInline
-          preload="auto"
-          aria-label="Animated Mypharma banner featuring a smiling healthcare professional"
-          role="img"
-        />
-        {/* soft fade from the page colour into the video */}
-        <div aria-hidden className="pointer-events-none absolute inset-x-0 top-0 h-24 bg-gradient-to-b from-[#f7fafb] to-transparent" />
-
+        {/* live banner animation: the nurse on the blue sweep; the left edge fades into the grey field */}
         <motion.div
-          initial={reduce ? false : { opacity: 0, scale: 0.6, rotate: -90 }}
-          animate={{ opacity: 1, scale: 1, rotate: 0 }}
-          transition={{ delay: 0.8, duration: 1.1, ease: [0.16, 1, 0.3, 1] }}
-          className="absolute right-[5vw] top-[12%] grid h-24 w-24 place-items-center rounded-full bg-ink text-cyan-soft md:h-28 md:w-28"
-          aria-hidden
+          initial={reduce ? false : { opacity: 0, x: 40 }}
+          animate={{ opacity: 1, x: 0 }}
+          transition={{ delay: 0.3, duration: 1.2, ease: [0.16, 1, 0.3, 1] }}
+          className="relative mx-auto aspect-square w-full max-w-[680px] [mask-image:linear-gradient(90deg,transparent_0%,#000_22%)]"
         >
-          <svg viewBox="0 0 120 120" className="absolute inset-0 h-full w-full animate-[spin_26s_linear_infinite] motion-reduce:animate-none" aria-hidden>
-            <defs>
-              <path id="hero-badge-path" d="M60,60 m-46,0 a46,46 0 1,1 92,0 a46,46 0 1,1 -92,0" />
-            </defs>
-            <text fontSize="10.5" letterSpacing="2.2" fontFamily="JetBrains Mono, monospace" fill="currentColor">
-              <textPath href="#hero-badge-path">PATIENTS POCKET FRIENDLY · PPF ·</textPath>
-            </text>
-          </svg>
-          <svg viewBox="0 0 20 20" className="h-6 w-6 text-cyan" aria-hidden>
-            <path d="M10 0v20M0 10h20" stroke="currentColor" strokeWidth="5" />
-          </svg>
+          <video
+            className="h-full w-full object-cover"
+            src="/img/site/hero-banner.mp4"
+            poster="/img/site/hero-banner-poster.jpg"
+            autoPlay={!reduce}
+            muted
+            loop
+            playsInline
+            preload="auto"
+            aria-hidden
+          />
         </motion.div>
-
-        <LiquidGlass tone="dark" radius={20} strength={26} bezel={14} className="absolute bottom-[8%] left-[5vw] max-w-[260px] p-5 text-bone">
-          <p className="eyebrow text-cyan-soft/80">Flagship</p>
-          <p className="display mt-1 text-3xl">Hairfaire XL</p>
-          <p className="mt-1 text-sm text-bone/80">Baicapil 2% serum for hair fall.</p>
-        </LiquidGlass>
-      </motion.div>
+      </div>
     </section>
   )
 }
