@@ -19,8 +19,8 @@ export function Nav() {
   const [scrolled, setScrolled] = useState(false)
   const [mega, setMega] = useState(false)
   const [open, setOpen] = useState(false)
-  // the home hero is dark; everything else starts on light paper
-  const onDark = pathname === '/' && !scrolled
+  // only pages that open on a dark block (the Careers hero) use the light nav tone
+  const onDark = pathname === '/careers' && !scrolled
 
   useMotionValueEvent(scrollY, 'change', (y) => {
     const prev = scrollY.getPrevious() ?? 0

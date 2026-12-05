@@ -51,7 +51,7 @@
             mask-image: radial-gradient(ellipse 80% 70% at 75% 35%, #000 10%, transparent 75%);
   }
   .plus-field-light {
-    background-image: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='120' height='120'><path d='M60 50v20M50 60h20' stroke='%230a7fa6' stroke-width='5' stroke-linecap='round' opacity='.12'/></svg>");
+    background-image: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='120' height='120'><path d='M60 50v20M50 60h20' stroke='%230a7fa6' stroke-width='5' stroke-linecap='round' opacity='.07'/></svg>");
     background-size: 120px 120px;
   }
   .grain::after {
