@@ -46,7 +46,6 @@ export function ImageTrail() {
           scale: [0.3, 1, 1, 0.6],
           opacity: [0, 1, 1, 0],
           rotate: [rot * 1.6, rot, rot * 0.6],
-          filter: ['blur(8px)', 'blur(0px)', 'blur(0px)', 'blur(6px)'],
         },
         { duration: 1.5, ease: [0.16, 1, 0.3, 1], times: [0, 0.18, 0.7, 1] },
       )

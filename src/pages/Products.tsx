@@ -129,7 +129,7 @@ function ProductCard({ p, i }: { p: Product; i: number }) {
       <Link to={`/product/${p.id}`} className="group relative flex h-full flex-col overflow-hidden rounded-3xl bg-white ring-1 ring-ink/[.08] transition-shadow duration-500 hover:shadow-[0_30px_60px_-30px_rgb(4_22_29/.35)]">
         <div className="relative aspect-square overflow-hidden bg-[radial-gradient(circle_at_50%_60%,#fff,#eef5f6)]">
           {p.image ? (
-            <img src={p.image} alt={p.name} loading="lazy" className="absolute inset-0 h-full w-full object-contain p-6 transition-transform duration-700 ease-[cubic-bezier(.16,1,.3,1)] group-hover:scale-110" />
+            <img src={p.image} alt={p.name} className="absolute inset-0 h-full w-full object-contain p-6 transition-transform duration-700 ease-[cubic-bezier(.16,1,.3,1)] group-hover:scale-110" />
           ) : (
             <div className="absolute inset-0 grid place-items-center">
               <span className="display text-3xl text-ink/30 md:text-4xl">{p.name}</span>

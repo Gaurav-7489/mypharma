@@ -47,7 +47,7 @@ export default function ProductPage() {
               <motion.h1
                 initial={{ opacity: 0, y: 30 }}
                 animate={{ opacity: 1, y: 0 }}
-                transition={{ delay: 0.4, duration: 0.9, ease: [0.16, 1, 0.3, 1] }}
+                transition={{ delay: 0.05, duration: 0.6, ease: [0.16, 1, 0.3, 1] }}
                 className="display mt-6 text-[clamp(3rem,7vw,6.5rem)]"
               >
                 {p.name}
@@ -90,7 +90,7 @@ export default function ProductPage() {
                   <Link to={`/product/${r.id}`} className="group block overflow-hidden rounded-3xl bg-white ring-1 ring-ink/10">
                     <div className="relative aspect-square">
                       {r.image ? (
-                        <img src={r.image} alt={r.name} loading="lazy" className="absolute inset-0 h-full w-full object-contain p-6 transition-transform duration-700 group-hover:scale-110" />
+                        <img src={r.image} alt={r.name} className="absolute inset-0 h-full w-full object-contain p-6 transition-transform duration-700 group-hover:scale-110" />
                       ) : (
                         <span className="display absolute inset-0 grid place-items-center text-3xl text-ink/30">{r.name}</span>
                       )}
@@ -119,7 +119,7 @@ function TiltImage({ p }: { p: Product }) {
     <motion.div
       initial={{ opacity: 0, scale: 0.92, y: 40 }}
       animate={{ opacity: 1, scale: 1, y: 0 }}
-      transition={{ delay: 0.35, duration: 1.1, ease: [0.16, 1, 0.3, 1] }}
+      transition={{ delay: 0.05, duration: 0.7, ease: [0.16, 1, 0.3, 1] }}
       className="[perspective:1200px]"
       onPointerMove={(e) => {
         const r = e.currentTarget.getBoundingClientRect()

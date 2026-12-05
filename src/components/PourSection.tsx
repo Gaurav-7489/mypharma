@@ -60,8 +60,8 @@ export function PourSection() {
                 <motion.div
                   key={c.mark}
                   initial={false}
-                  animate={i === active ? { opacity: 1, y: 0, filter: 'blur(0px)' } : { opacity: 0, y: i < active ? -30 : 30, filter: 'blur(8px)' }}
-                  transition={{ duration: 0.7, ease: [0.16, 1, 0.3, 1] }}
+                  animate={i === active ? { opacity: 1, y: 0 } : { opacity: 0, y: i < active ? -30 : 30 }}
+                  transition={{ duration: 0.5, ease: [0.16, 1, 0.3, 1] }}
                   className="absolute inset-0"
                   aria-hidden={i !== active}
                 >

@@ -42,7 +42,7 @@ export default function Gallery() {
                       key={g.src}
                       layout
                       initial={{ opacity: 0, y: 30 }}
-                      animate={{ opacity: 1, y: 0, transition: { delay: i * 0.05, duration: 0.7, ease: [0.16, 1, 0.3, 1] } }}
+                      animate={{ opacity: 1, y: 0, transition: { delay: Math.min(i, 8) * 0.04, duration: 0.5, ease: [0.16, 1, 0.3, 1] } }}
                       exit={{ opacity: 0, scale: 0.9 }}
                       className="break-inside-avoid"
                     >
@@ -51,7 +51,7 @@ export default function Gallery() {
                           layoutId={`g-${g.src}`}
                           src={g.src}
                           alt={g.alt}
-                          loading="lazy"
+                         
                           style={{ aspectRatio: `${g.w} / ${g.h}` }}
                           className="w-full object-cover transition-transform duration-700 group-hover:scale-105"
                         />

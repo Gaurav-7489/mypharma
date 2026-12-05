@@ -17,7 +17,7 @@ export function PageHeader({ eyebrow, title, children, aside }: { eyebrow: strin
                 className="block"
                 initial={{ y: '110%' }}
                 animate={{ y: 0 }}
-                transition={{ delay: 0.45 + i * 0.09, duration: 1, ease: [0.16, 1, 0.3, 1] }}
+                transition={{ delay: 0.05 + i * 0.06, duration: 0.6, ease: [0.16, 1, 0.3, 1] }}
               >
                 {line}
               </motion.span>
@@ -28,7 +28,7 @@ export function PageHeader({ eyebrow, title, children, aside }: { eyebrow: strin
           <motion.div
             initial={{ opacity: 0, y: 20 }}
             animate={{ opacity: 1, y: 0 }}
-            transition={{ delay: 0.8, duration: 0.8, ease: [0.16, 1, 0.3, 1] }}
+            transition={{ delay: 0.25, duration: 0.5, ease: [0.16, 1, 0.3, 1] }}
             className="mt-10 flex flex-col gap-6 md:flex-row md:items-end md:justify-between"
           >
             <div className="max-w-xl text-lg text-ink/65">{children}</div>

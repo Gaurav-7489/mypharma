@@ -37,7 +37,7 @@ function RangeGrid({ r }: { r: Range }) {
             <Link to={`/product/${p.id}`} className="group flex h-full flex-col overflow-hidden rounded-md bg-[#f7eedd] shadow-[0_2px_0_rgb(43_26_13/.15)] ring-1 ring-[#2b1a0d]/15">
               <div className="relative min-h-0 flex-1">
                 {p.image ? (
-                  <img src={p.image} alt={p.name} loading="lazy" className="absolute inset-0 h-full w-full object-contain p-2 transition-transform duration-500 group-hover:scale-105" />
+                  <img src={p.image} alt={p.name} className="absolute inset-0 h-full w-full object-contain p-2 transition-transform duration-500 group-hover:scale-105" />
                 ) : (
                   <div className="absolute inset-0 grid place-items-center px-1.5 text-center font-display text-xs font-semibold text-ink/70 [overflow-wrap:anywhere] sm:text-sm md:text-base">{p.name}</div>
                 )}

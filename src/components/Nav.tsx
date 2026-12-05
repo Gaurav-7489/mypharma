@@ -108,9 +108,9 @@ export function Nav() {
           <AnimatePresence>
             {mega && (
               <motion.div
-                initial={{ opacity: 0, y: -8, scale: 0.98, filter: 'blur(6px)' }}
-                animate={{ opacity: 1, y: 0, scale: 1, filter: 'blur(0px)' }}
-                exit={{ opacity: 0, y: -8, scale: 0.98, filter: 'blur(6px)' }}
+                initial={{ opacity: 0, y: -8, scale: 0.98 }}
+                animate={{ opacity: 1, y: 0, scale: 1 }}
+                exit={{ opacity: 0, y: -8, scale: 0.98 }}
                 transition={{ duration: 0.35, ease: [0.16, 1, 0.3, 1] }}
                 className="mt-2 hidden origin-top lg:block"
               >
@@ -153,7 +153,7 @@ export function Nav() {
             initial={{ clipPath: 'circle(0% at calc(100% - 3rem) 2.5rem)' }}
             animate={{ clipPath: 'circle(150% at calc(100% - 3rem) 2.5rem)' }}
             exit={{ clipPath: 'circle(0% at calc(100% - 3rem) 2.5rem)' }}
-            transition={{ duration: 0.7, ease: [0.76, 0, 0.24, 1] }}
+            transition={{ duration: 0.45, ease: [0.76, 0, 0.24, 1] }}
             className="fixed inset-0 z-40 flex flex-col overflow-y-auto bg-ink px-6 pb-10 pt-28 text-bone lg:hidden"
           >
             <nav className="flex flex-col" aria-label="Mobile">
@@ -162,7 +162,7 @@ export function Nav() {
                   key={l.to}
                   initial={{ y: 40, opacity: 0 }}
                   animate={{ y: 0, opacity: 1 }}
-                  transition={{ delay: 0.15 + i * 0.06, duration: 0.6, ease: [0.16, 1, 0.3, 1] }}
+                  transition={{ delay: 0.08 + i * 0.04, duration: 0.45, ease: [0.16, 1, 0.3, 1] }}
                   className="border-b border-bone/10"
                 >
                   <NavLink to={l.to} end={l.to === '/'} className={({ isActive }) => `display flex items-baseline justify-between py-4 text-5xl ${isActive ? 'text-cyan' : ''}`}>
@@ -172,7 +172,7 @@ export function Nav() {
                 </motion.div>
               ))}
             </nav>
-            <motion.div initial={{ opacity: 0 }} animate={{ opacity: 1 }} transition={{ delay: 0.5 }} className="mt-8 grid grid-cols-2 gap-6 text-sm">
+            <motion.div initial={{ opacity: 0 }} animate={{ opacity: 1 }} transition={{ delay: 0.25 }} className="mt-8 grid grid-cols-2 gap-6 text-sm">
               {(['dermis', 'cuteis'] as Line[]).map((line) => (
                 <div key={line}>
                   <p className="eyebrow mb-2 text-cyan-soft/60">{lines[line].name}</p>

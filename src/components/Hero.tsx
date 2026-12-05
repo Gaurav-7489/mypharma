@@ -219,8 +219,8 @@ export function Hero() {
               <motion.span
                 key={line}
                 className="block bg-[linear-gradient(90deg,#1366a6_0%,#1188b8_45%,#14a3a3_100%)] bg-clip-text pb-[0.06em] text-transparent"
-                initial={reduce ? false : { opacity: 0, y: 28, filter: 'blur(8px)' }}
-                animate={{ opacity: 1, y: 0, filter: 'blur(0px)' }}
+                initial={reduce ? false : { opacity: 0, y: 24 }}
+                animate={{ opacity: 1, y: 0 }}
                 transition={{ delay: 0.2 + i * 0.14, duration: 0.9, ease: EASE }}
               >
                 {line}

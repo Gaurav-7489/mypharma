@@ -1,4 +1,4 @@
-import { StrictMode, lazy, Suspense } from 'react'
+import { StrictMode } from 'react'
 import { createRoot } from 'react-dom/client'
 import { createBrowserRouter, Navigate, RouterProvider } from 'react-router-dom'
 import '@fontsource-variable/inter'
@@ -7,14 +7,12 @@ import './index.css'
 import { Layout } from './components/Layout'
 import Home from './pages/Home'
 
-const Products = lazy(() => import('./pages/Products'))
-const ProductPage = lazy(() => import('./pages/ProductPage'))
-const About = lazy(() => import('./pages/About'))
-const Gallery = lazy(() => import('./pages/Gallery'))
-const Careers = lazy(() => import('./pages/Careers'))
-const NotFound = lazy(() => import('./pages/NotFound'))
-
-const s = (el: React.ReactNode) => <Suspense fallback={<div className="min-h-screen bg-bone" />}>{el}</Suspense>
+import Products from './pages/Products'
+import ProductPage from './pages/ProductPage'
+import About from './pages/About'
+import Gallery from './pages/Gallery'
+import Careers from './pages/Careers'
+import NotFound from './pages/NotFound'
 
 const router = createBrowserRouter([
   {
@@ -22,14 +20,14 @@ const router = createBrowserRouter([
     children: [
       { path: '/', element: <Home /> },
       { path: '/home', element: <Navigate to="/" replace /> },
-      { path: '/products', element: s(<Products />) },
-      { path: '/products/:line', element: s(<Products />) },
-      { path: '/product/:id', element: s(<ProductPage />) },
-      { path: '/aboutus', element: s(<About />) },
+      { path: '/products', element: <Products /> },
+      { path: '/products/:line', element: <Products /> },
+      { path: '/product/:id', element: <ProductPage /> },
+      { path: '/aboutus', element: <About /> },
       { path: '/about', element: <Navigate to="/aboutus" replace /> },
-      { path: '/gallery', element: s(<Gallery />) },
-      { path: '/careers', element: s(<Careers />) },
-      { path: '*', element: s(<NotFound />) },
+      { path: '/gallery', element: <Gallery /> },
+      { path: '/careers', element: <Careers /> },
+      { path: '*', element: <NotFound /> },
     ],
   },
 ])

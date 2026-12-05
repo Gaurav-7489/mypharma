@@ -44,7 +44,7 @@ export default function Careers() {
                   className={`block ${i === 1 ? 'italic text-cyan-soft' : ''}`}
                   initial={{ y: '110%' }}
                   animate={{ y: 0 }}
-                  transition={{ delay: 0.45 + i * 0.1, duration: 1, ease: [0.16, 1, 0.3, 1] }}
+                  transition={{ delay: 0.05 + i * 0.06, duration: 0.6, ease: [0.16, 1, 0.3, 1] }}
                 >
                   {l}
                 </motion.span>

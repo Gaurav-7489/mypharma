@@ -10,10 +10,10 @@ export function Reveal({ children, delay = 0, y = 28, className = '', as = 'div'
   const C = as === 'li' ? motion.li : motion.div
   return (
     <C
-      initial={{ opacity: 0, y, filter: 'blur(6px)' }}
-      whileInView={{ opacity: 1, y: 0, filter: 'blur(0px)' }}
-      viewport={{ once: true, margin: '-10% 0px' }}
-      transition={{ duration: 0.9, delay, ease: [0.16, 1, 0.3, 1] }}
+      initial={{ opacity: 0, y: Math.min(y, 16) }}
+      whileInView={{ opacity: 1, y: 0 }}
+      viewport={{ once: true, margin: '0px 0px 10% 0px' }}
+      transition={{ duration: 0.5, delay, ease: [0.16, 1, 0.3, 1] }}
       className={className}
     >
       {children}
@@ -136,11 +136,11 @@ export function LinesStack() {
                     key={src}
                     src={src}
                     alt=""
-                    loading="lazy"
+                   
                     initial={{ opacity: 0, y: 60, rotate: 0 }}
                     whileInView={{ opacity: 1, y: 0, rotate: [-8, 4, -3][k] }}
-                    viewport={{ once: true, margin: '-15%' }}
-                    transition={{ duration: 1.1, delay: 0.1 * k, ease: [0.16, 1, 0.3, 1] }}
+                    viewport={{ once: true, margin: '0px 0px 10% 0px' }}
+                    transition={{ duration: 0.7, delay: 0.06 * k, ease: [0.16, 1, 0.3, 1] }}
                     className="absolute w-[46%] rounded-2xl bg-white object-contain p-3 shadow-[0_40px_80px_-30px_rgb(0_0_0/.6)]"
                     style={{ left: ['8%', '42%', '22%'][k], top: ['12%', '22%', '50%'][k], aspectRatio: '4 / 5' }}
                   />
@@ -226,7 +226,7 @@ export function Flagships() {
                 <img
                   src={p.image!}
                   alt={p.name}
-                  loading="lazy"
+                 
                   className="absolute inset-0 m-auto h-[88%] w-[82%] object-contain transition-transform duration-700 ease-[cubic-bezier(.16,1,.3,1)] group-hover:scale-[1.06] group-hover:-rotate-2"
                 />
               </div>
@@ -338,7 +338,7 @@ export function CareersTeaser() {
     <section ref={ref} className="relative overflow-hidden bg-bone py-24 md:py-36">
       <div className="container-x grid items-center gap-12 md:grid-cols-2">
         <div className="relative aspect-[4/5] overflow-hidden rounded-[2rem]">
-          <motion.img style={{ y }} src="/img/site/care.webp" alt="A woman applying moisturiser to her shoulder" loading="lazy" className="absolute inset-0 h-[124%] w-full -translate-y-[12%] object-cover" />
+          <motion.img style={{ y }} src="/img/site/care.webp" alt="A woman applying moisturiser to her shoulder" className="absolute inset-0 h-[124%] w-full -translate-y-[12%] object-cover" />
           <LiquidGlass tone="dark" radius={22} strength={30} bezel={16} className="absolute bottom-5 left-5 right-5 p-5 text-bone !bg-ink/55">
             <p className="eyebrow text-cyan-soft">PPF · Patients Pocket Friendly</p>
             <p className="mt-1 text-sm text-bone">Quality medicines at affordable prices, our founding concept.</p>

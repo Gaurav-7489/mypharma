@@ -85,7 +85,7 @@ function Quality() {
           </div>
         </div>
         <div className="relative aspect-[4/5] overflow-hidden rounded-[2rem] bg-[linear-gradient(160deg,#dff3f8,#a9dfee)]">
-          <motion.img style={{ y }} src="/img/site/doctor.webp" alt="A smiling doctor in a pharmacy" loading="lazy" className="absolute inset-0 h-full w-full scale-125 object-contain" />
+          <motion.img style={{ y }} src="/img/site/doctor.webp" alt="A smiling doctor in a pharmacy" className="absolute inset-0 h-full w-full scale-125 object-contain" />
           <LiquidGlass radius={24} strength={32} bezel={18} className="absolute left-5 top-5 px-5 py-4 text-ink">
             <p className="display text-5xl">PPF</p>
             <p className="eyebrow text-ink/60">Patients Pocket Friendly</p>
@@ -112,7 +112,7 @@ function Leadership() {
                 <img
                   src={l.img}
                   alt={l.name}
-                  loading="lazy"
+                 
                   style={{ objectPosition: l.pos }}
                   className="absolute inset-0 h-full w-full object-cover grayscale transition duration-[1.2s] ease-[cubic-bezier(.16,1,.3,1)] group-hover:scale-105 group-hover:grayscale-0"
                 />
