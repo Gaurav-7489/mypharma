@@ -4,6 +4,7 @@ import { AnimatePresence, motion } from 'motion/react'
 import { ReactLenis, useLenis } from 'lenis/react'
 import { Nav } from './Nav'
 import { Footer } from './Footer'
+import { Intro } from './Intro'
 
 function ScrollToTop() {
   const { pathname } = useLocation()
@@ -24,6 +25,7 @@ export function Layout() {
       <a href="#main" className="sr-only focus:not-sr-only focus:fixed focus:left-4 focus:top-4 focus:z-[100] focus:rounded-full focus:bg-ink focus:px-4 focus:py-2 focus:text-bone">
         Skip to content
       </a>
+      <Intro />
       <Nav />
       <AnimatePresence mode="wait" onExitComplete={() => window.scrollTo(0, 0)}>
         <motion.div key={location.pathname} className="relative">

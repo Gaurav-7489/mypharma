@@ -73,17 +73,22 @@ export function Hero() {
           />
           <div className={`absolute inset-[2%_6%_10%_14%] ${SWEEP} bg-[linear-gradient(200deg,rgb(255_255_255/.22),transparent_45%)]`} />
 
-          {/* tilted white outlines, as in the banner */}
-          <div className="absolute inset-[16%_4%_18%_12%] -rotate-[9deg] rounded-[2.6rem] border-2 border-white/90" />
-          <div className="absolute inset-[20%_2%_15%_10%] -rotate-[6deg] rounded-[2.8rem] border-2 border-white/60" />
-
           <motion.div
             initial={reduce ? false : { opacity: 0, y: 40 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ delay: 0.2, duration: 1.2, ease: [0.16, 1, 0.3, 1] }}
-            className="absolute inset-[18%_7%_20%_15%] -rotate-[8deg] overflow-hidden rounded-[2.4rem] shadow-[0_40px_80px_-30px_rgb(4_40_60/.6)]"
+            className="absolute inset-[6%_4%_8%_8%] overflow-hidden rounded-[2.5rem] shadow-[0_50px_100px_-40px_rgb(4_60_80/.6)]"
           >
-            <img src="/img/site/hero-nurse.webp" alt="" width={909} height={810} fetchPriority="high" className="h-full w-full object-cover object-[60%_30%]" />
+            <video
+              className="h-full w-full object-cover"
+              src="/img/site/hero-banner.mp4"
+              poster="/img/site/hero-banner-poster.jpg"
+              autoPlay={!reduce}
+              muted
+              loop
+              playsInline
+              preload="auto"
+            />
           </motion.div>
 
           <motion.div
