@@ -97,7 +97,7 @@ export function LinesStack() {
   return (
     <section className="relative bg-bone pb-24" aria-label="Product lines">
       <div className="container-x mb-12 flex items-end justify-between gap-6">
-        <h2 className="display text-[clamp(3rem,7vw,6.5rem)]">
+        <h2 className="display text-[clamp(2.6rem,7vw,6.5rem)]">
           Two lines,
           <br />
           <em>one discipline.</em>
@@ -107,13 +107,13 @@ export function LinesStack() {
       <div className="container-x">
         {items.map((it, i) => (
           <StackCard key={it.line} index={i} total={items.length}>
-            <div className={`grid min-h-[78svh] grid-cols-1 overflow-hidden rounded-[2rem] md:grid-cols-[1.1fr_1fr] ${it.tone}`}>
-              <div className="flex flex-col p-8 md:p-14">
+            <div className={`grid grid-cols-1 md:min-h-[78svh] overflow-hidden rounded-[2rem] md:grid-cols-[1.1fr_1fr] ${it.tone}`}>
+              <div className="flex min-w-0 flex-col p-6 sm:p-8 md:p-14">
                 <div className="flex items-center justify-between">
-                  <span className="eyebrow opacity-70">{lines[it.line].tagline}</span>
-                  <span className="font-mono text-xs opacity-60">0{i + 1} / 02</span>
+                  <span className="eyebrow min-w-0 opacity-70">{lines[it.line].tagline}</span>
+                  <span className="shrink-0 whitespace-nowrap font-mono text-xs opacity-60">0{i + 1} / 02</span>
                 </div>
-                <h3 className="display mt-10 text-[clamp(4.5rem,11vw,10rem)]">{lines[it.line].name}</h3>
+                <h3 className="display mt-8 text-[clamp(3.5rem,11vw,10rem)] md:mt-10">{lines[it.line].name}</h3>
                 <p className="mt-4 max-w-md opacity-75 md:text-lg">{lines[it.line].description}</p>
                 <ul className="mt-auto flex flex-wrap gap-2 pt-10">
                   {rangesFor(it.line).map((r) => (
@@ -159,7 +159,7 @@ function StackCard({ children, index, total }: { children: ReactNode; index: num
   const scale = useTransform(scrollYProgress, [0, 1], [1, index === total - 1 ? 1 : 0.9])
   const filter = useTransform(scrollYProgress, [0, 1], ['brightness(1)', index === total - 1 ? 'brightness(1)' : 'brightness(.6)'])
   return (
-    <div ref={ref} className="sticky mb-8" style={{ top: `calc(6rem + ${index * 1.5}rem)` }}>
+    <div ref={ref} className="mb-6 md:sticky md:mb-8" style={{ top: `calc(6rem + ${index * 1.5}rem)` }}>
       <motion.div style={{ scale, filter }} className="origin-top">
         {children}
       </motion.div>
@@ -297,7 +297,7 @@ export function Stats() {
           <Tile className="col-span-2">
             <p className="eyebrow text-bone/75">Top-10 ORG brands in segment</p>
             <div className="mt-auto flex items-end justify-between gap-4">
-              <p className="display text-7xl">
+              <p className="display text-[2.75rem] sm:text-6xl lg:text-7xl">
                 <Counter to={2} />
               </p>
               <p className="text-right text-sm text-bone/60">Hairfaire · Myketo</p>
@@ -323,7 +323,7 @@ export function Stats() {
 }
 function Tile({ children, className = 'bg-ink-2' }: { children: ReactNode; className?: string }) {
   return (
-    <Reveal className={`flex flex-col gap-3 rounded-3xl p-6 ring-1 ring-bone/10 md:p-8 ${className}`}>
+    <Reveal className={`flex min-w-0 flex-col gap-3 rounded-3xl p-5 ring-1 ring-bone/10 sm:p-6 lg:p-8 [&_.eyebrow]:break-words [&_.eyebrow]:text-[0.7rem] sm:[&_.eyebrow]:text-[0.8rem] ${className}`}>
       {children}
     </Reveal>
   )
@@ -346,7 +346,7 @@ export function CareersTeaser() {
         </div>
         <div>
           <p className="eyebrow mb-5 text-cyan-deep">(06) Careers</p>
-          <h2 className="display text-[clamp(2.6rem,4.6vw,4.6rem)]">
+          <h2 className="display text-[clamp(2.2rem,4.6vw,4.6rem)]">
             Crafting beautiful futures through <em>skin & hair</em> pharmaceuticals.
           </h2>
           <p className="mt-6 max-w-md text-ink/65">
@@ -375,10 +375,10 @@ export function ContactBlock() {
       <div className="container-x grid gap-14 md:grid-cols-[1fr_1fr]">
         <div>
           <p className="eyebrow mb-5 text-cyan-deep">Connect with us</p>
-          <h2 className="display text-[clamp(3rem,7vw,6.5rem)]">
+          <h2 className="display text-[clamp(2.4rem,7vw,6.5rem)]">
             Building relationships, <em>one email away.</em>
           </h2>
-          <div className="mt-10 space-y-4 text-lg">
+          <div className="mt-10 space-y-4 break-all text-base sm:break-normal sm:text-lg">
             <a href="mailto:admin@mypharma.org.in" className="group flex items-center gap-4">
               <span className="grid h-11 w-11 place-items-center rounded-full bg-ink text-bone transition group-hover:bg-cyan group-hover:text-ink">@</span>
               admin@mypharma.org.in
@@ -421,7 +421,7 @@ export function ContactBlock() {
             <span className="eyebrow text-ink/70">Message</span>
             <textarea value={msg} onChange={(e) => setMsg(e.target.value)} rows={4} className="mt-2 w-full resize-none border-b border-ink/20 bg-transparent py-3 text-lg outline-none transition focus:border-cyan" placeholder="How can we help?" />
           </label>
-          <div className="mt-10 flex items-center justify-between gap-4">
+          <div className="mt-10 flex flex-col-reverse items-start gap-4 sm:flex-row sm:items-center sm:justify-between">
             <p className="text-xs text-ink/70">This opens your email app with the message filled in.</p>
             <MagneticButton type="submit" variant="dark">
               Send email

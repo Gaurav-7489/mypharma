@@ -44,7 +44,7 @@ export function MagneticButton({ as: Tag = 'button', children, variant = 'dark',
   return (
     <motion.span ref={ref} style={{ x: sx, y: sy }} onPointerMove={move} onPointerLeave={leave} className="inline-block">
       <Tag
-        className={`group relative inline-flex items-center gap-3 overflow-hidden rounded-full px-6 py-3.5 text-sm font-semibold tracking-tight transition-[box-shadow] ${styles[variant]} ${className}`}
+        className={`group relative inline-flex items-center gap-3 overflow-hidden whitespace-nowrap rounded-full px-6 py-3.5 text-sm font-semibold tracking-tight transition-[box-shadow] ${styles[variant]} ${className}`}
         {...rest}
       >
         <span

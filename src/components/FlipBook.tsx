@@ -14,7 +14,7 @@ function RangeIntro({ r }: { r: Range }) {
   return (
     <div className="flex h-full flex-col p-8 md:p-12">
       <span className="eyebrow text-cyan-deep">{lines[r.line].name}</span>
-      <h3 className="display mt-auto text-[clamp(2.6rem,4.6vw,4.8rem)]">{r.label}</h3>
+      <h3 className="display mt-auto text-[clamp(1.75rem,11cqi,4.25rem)] [overflow-wrap:normal] [text-wrap:balance]">{r.label}</h3>
       <p className="mt-4 max-w-sm text-base leading-relaxed text-ink/80">{r.blurb}</p>
       <div className="mt-8 flex items-end justify-between border-t border-ink/20 pt-4">
         <span className="font-mono text-xs text-ink/75">{r.products.length} formulations</span>
@@ -39,7 +39,7 @@ function RangeGrid({ r }: { r: Range }) {
                 {p.image ? (
                   <img src={p.image} alt={p.name} loading="lazy" className="absolute inset-0 h-full w-full object-contain p-2 transition-transform duration-500 group-hover:scale-105" />
                 ) : (
-                  <div className="absolute inset-0 grid place-items-center font-display text-xl text-ink/70">{p.name}</div>
+                  <div className="absolute inset-0 grid place-items-center px-1.5 text-center font-display text-xs font-semibold text-ink/70 [overflow-wrap:anywhere] sm:text-sm md:text-base">{p.name}</div>
                 )}
               </div>
               <span className="truncate border-t border-[#2b1a0d]/15 px-2 py-1.5 text-[11px] font-bold uppercase tracking-wide text-ink">{p.name}</span>
@@ -47,7 +47,7 @@ function RangeGrid({ r }: { r: Range }) {
           </li>
         ))}
       </ul>
-      {r.products.length > 6 && <p className="mt-3 text-right font-mono text-xs text-ink/75">+{r.products.length - 6} more</p>}
+      {r.products.length > 6 && <p className="mt-3 font-mono text-xs text-ink/75">+{r.products.length - 6} more</p>}
     </div>
   )
 }
@@ -63,7 +63,7 @@ function buildPages(): Page[] {
         </div>
         <div className="border-y border-[#d9b872]/60 py-10 text-center">
           <p className="eyebrow text-[#e7c77f]">Formulary · Edition 2026</p>
-          <h3 className="display mt-4 text-[clamp(3rem,5.5vw,5.5rem)] text-[#e7c77f]">The Catalogue</h3>
+          <h3 className="display mt-4 text-[clamp(2.25rem,10cqi,5.5rem)] text-[#e7c77f] [overflow-wrap:normal]">The Catalogue</h3>
         </div>
         <p className="text-center text-sm text-[#f3e3c3]/90">Dermis &amp; Cuteis · 17 ranges · 64 formulations</p>
       </div>
@@ -97,7 +97,7 @@ function buildPages(): Page[] {
           {(['dermis', 'cuteis'] as const).map((l, i) => (
             <div key={l} className="border-t border-ink/25 pt-6">
               <div className="flex items-baseline justify-between">
-                <h3 className="display text-6xl md:text-7xl">{lines[l].name}</h3>
+                <h3 className="display text-[clamp(2.5rem,13cqi,4.5rem)]">{lines[l].name}</h3>
                 <span className="font-mono text-xs text-ink/70">Part {i ? 'II' : 'I'}</span>
               </div>
               <p className="mt-3 max-w-sm text-base text-ink/80">{lines[l].description}</p>
@@ -115,7 +115,7 @@ function buildPages(): Page[] {
     kind: 'cover',
     node: (
       <div className="flex h-full flex-col items-start justify-end p-8 text-[#f3e3c3] md:p-12">
-        <p className="display text-4xl text-[#e7c77f] md:text-5xl">Prescribed with confidence.</p>
+        <p className="display text-[clamp(2rem,9cqi,3rem)] text-[#e7c77f] [overflow-wrap:normal]">Prescribed with confidence.</p>
         <Link to="/products" className="mt-6 rounded-full bg-[#e7c77f] px-5 py-2.5 text-sm font-semibold text-[#2b1a0d]">
           Browse everything →
         </Link>
@@ -140,7 +140,7 @@ function Face({ page, back, narrow }: { page: Page; back: boolean; narrow: boole
   const onLeft = back
   return (
     <div
-      className={`absolute inset-0 overflow-hidden [backface-visibility:hidden] ${leather ? 'leather' : 'kraft'} ${narrow ? 'rounded-md' : back ? 'rounded-l-md' : 'rounded-r-md'}`}
+      className={`@container absolute inset-0 overflow-hidden [backface-visibility:hidden] ${leather ? 'leather' : 'kraft'} ${narrow ? 'rounded-md' : back ? 'rounded-l-md' : 'rounded-r-md'}`}
       style={{
         transform: back ? 'rotateY(180deg)' : undefined,
         boxShadow: !back && !narrow && !leather ? '1px 1px 0 #c9ac7c, 2px 2px 0 #bd9c6c, 3px 3px 0 #a9865a' : undefined,

@@ -42,7 +42,7 @@ export function Footer() {
         </div>
       </div>
       <div className="container-x" aria-hidden>
-        <motion.div style={{ y }} className="flex select-none justify-between font-extrabold leading-[0.78] tracking-tighter text-transparent [-webkit-text-stroke:1px_rgb(191_234_246/.35)] text-[clamp(4rem,17.5vw,17rem)]">
+        <motion.div style={{ y }} className="flex select-none justify-between font-extrabold leading-[0.78] tracking-tighter text-transparent [-webkit-text-stroke:1px_rgb(191_234_246/.35)] text-[clamp(2.5rem,15vw,17rem)]">
           {letter.map((c, i) => (
             <motion.span key={i} whileHover={{ color: '#19b6e0', y: -12 }} transition={{ type: 'spring', stiffness: 300, damping: 15 }}>
               {c}
