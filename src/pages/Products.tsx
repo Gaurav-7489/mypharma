@@ -1,6 +1,6 @@
 import { useMemo, useState } from 'react'
 import { Link, useNavigate, useParams, useSearchParams } from 'react-router-dom'
-import { AnimatePresence, motion } from 'motion/react'
+import { AnimatePresence, motion, useMotionValueEvent, useScroll } from 'motion/react'
 import { allProducts, findRange, lines, rangesFor, rangesOf, type Line, type Product } from '../data/catalog'
 import { PageHeader } from '../components/PageHeader'
 import { LiquidGlass } from '../components/LiquidGlass'
@@ -16,6 +16,16 @@ export default function Products() {
   const rangeSlug = params.get('range') ?? ''
   const range = line !== 'all' ? findRange(line, rangeSlug) : undefined
   const [q, setQ] = useState('')
+  const [focused, setFocused] = useState(false)
+  // tuck the filter bar away with the nav on scroll-down; bring it back on scroll-up
+  const { scrollY } = useScroll()
+  const [barHidden, setBarHidden] = useState(false)
+  useMotionValueEvent(scrollY, 'change', (y) => {
+    const prev = scrollY.getPrevious() ?? 0
+    if (Math.abs(y - prev) < 4) return
+    setBarHidden(y > 300 && y > prev)
+  })
+  const hideBar = barHidden && !focused
 
   const list = useMemo(() => {
     let base: Product[]
@@ -39,7 +49,9 @@ export default function Products() {
         {range ? range.blurb : line !== 'all' ? lines[line].description : 'Browse 60+ dermatology products across Dermis and Cuteis: filter by line and range, or search by name or ingredient.'}
       </PageHeader>
 
-      <div className="sticky top-[5.25rem] z-30 md:top-[6.5rem]">
+      <div
+        className={`sticky top-[5.25rem] z-30 transition-[transform,opacity] duration-500 ease-[cubic-bezier(.16,1,.3,1)] will-change-transform md:top-[6.5rem] ${hideBar ? 'pointer-events-none -translate-y-[calc(100%+7rem)] opacity-0' : ''}`}
+      >
         <div className="container-x">
           <LiquidGlass radius={24} strength={34} bezel={18} className="flex flex-col gap-3 p-2.5 text-ink md:flex-row md:items-center">
             <div className="flex shrink-0 gap-1 rounded-full bg-ink/[.05] p-1" role="tablist" aria-label="Product line">
@@ -55,6 +67,8 @@ export default function Products() {
               <input
                 value={q}
                 onChange={(e) => setQ(e.target.value)}
+                onFocus={() => setFocused(true)}
+                onBlur={() => setFocused(false)}
                 placeholder="Search by name or ingredient (e.g. biotin, ketoconazole)"
                 className="w-full rounded-full bg-white/60 px-5 py-2.5 text-sm outline-none ring-1 ring-ink/10 placeholder:text-ink/60 focus:ring-cyan"
               />

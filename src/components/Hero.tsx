@@ -55,13 +55,13 @@ function Plus({ className = '', style }: { className?: string; style?: React.CSS
 
 /* Plus signs that pop in, hang, and pop out on a loop at staggered times. */
 const POPS: { c: string; d: number; dur: number; tone: string }[] = [
-  { c: 'left-[4%] top-[18%] hidden h-8 w-8 lg:block', d: 0, dur: 6, tone: 'text-[#1497cf]' },
-  { c: 'left-[34%] top-[9%] h-5 w-5 md:h-9 md:w-9', d: 1.2, dur: 7, tone: 'text-[#1497cf]' },
-  { c: 'left-[22%] top-[62%] h-4 w-4 md:h-6 md:w-6', d: 2.4, dur: 6.5, tone: 'text-[#7cc6e6]' },
-  { c: 'left-[40%] top-[48%] h-8 w-8 md:h-14 md:w-14', d: 0.6, dur: 8, tone: 'text-[#8ccbe8]/80' },
-  { c: 'left-[8%] bottom-[10%] h-5 w-5 md:h-7 md:w-7', d: 3.1, dur: 6, tone: 'text-[#1497cf]' },
-  { c: 'left-[30%] bottom-[14%] h-4 w-4 md:h-5 md:w-5', d: 4, dur: 7.5, tone: 'text-[#9fd2ea]' },
-  { c: 'left-[18%] top-[30%] hidden h-4 w-4 lg:block', d: 1.8, dur: 5.5, tone: 'text-[#9fd2ea]' },
+  { c: 'left-[4%] top-[18%] hidden h-8 w-8 lg:block', d: 0, dur: 6, tone: 'text-[#b9dcee]/70' },
+  { c: 'left-[34%] top-[9%] h-4 w-4 md:h-8 md:w-8', d: 1.2, dur: 7, tone: 'text-[#b9dcee]/60' },
+  { c: 'left-[22%] top-[62%] h-3 w-3 md:h-6 md:w-6', d: 2.4, dur: 6.5, tone: 'text-[#cfe6f2]/70' },
+  { c: 'left-[40%] top-[48%] h-6 w-6 md:h-12 md:w-12', d: 0.6, dur: 8, tone: 'text-[#d3e8f3]/60' },
+  { c: 'left-[8%] bottom-[10%] h-4 w-4 md:h-7 md:w-7', d: 3.1, dur: 6, tone: 'text-[#b9dcee]/60' },
+  { c: 'left-[30%] bottom-[14%] h-3 w-3 md:h-5 md:w-5', d: 4, dur: 7.5, tone: 'text-[#cfe6f2]/70' },
+  { c: 'left-[18%] top-[30%] hidden h-4 w-4 lg:block', d: 1.8, dur: 5.5, tone: 'text-[#cfe6f2]/70' },
 ]
 
 /* Points around the ring where the sparkles sit (fractions of the frame box). */

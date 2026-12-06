@@ -25,11 +25,11 @@ export function Reveal({ children, delay = 0, y = 28, className = '', as = 'div'
 export function Marquee({ dark = false }: { dark?: boolean }) {
   const items = ranges.map((r) => r.label).filter((v, i, a) => a.indexOf(v) === i)
   const row = (
-    <div className="flex shrink-0 items-center gap-10 pr-10">
+    <div className="flex shrink-0 items-center gap-6 pr-6 md:gap-8 md:pr-8">
       {items.map((t) => (
-        <span key={t} className="flex items-center gap-10 whitespace-nowrap">
-          <span className="display text-4xl md:text-6xl">{t}</span>
-          <svg viewBox="0 0 20 20" className="h-5 w-5 text-cyan" aria-hidden>
+        <span key={t} className="flex items-center gap-6 whitespace-nowrap md:gap-8">
+          <span className="display text-xl md:text-3xl">{t}</span>
+          <svg viewBox="0 0 20 20" className="h-2.5 w-2.5 text-cyan md:h-3 md:w-3" aria-hidden>
             <path d="M10 0v20M0 10h20" stroke="currentColor" strokeWidth="5" />
           </svg>
         </span>
@@ -37,7 +37,7 @@ export function Marquee({ dark = false }: { dark?: boolean }) {
     </div>
   )
   return (
-    <div className={`relative overflow-hidden border-y py-6 md:py-8 ${dark ? 'border-bone/10 bg-ink text-bone' : 'border-line bg-bone text-ink'}`} aria-hidden>
+    <div className={`relative overflow-hidden border-y py-3 md:py-4 ${dark ? 'border-bone/10 bg-ink text-bone' : 'border-line bg-bone text-ink'}`} aria-hidden>
       <div className="flex w-max animate-[marquee_45s_linear_infinite] hover:[animation-play-state:paused]">
         {row}
         {row}
@@ -55,13 +55,12 @@ export function Statement() {
   const words = text.split(' ')
   return (
     <section className="relative isolate overflow-hidden bg-bone py-28 md:py-44">
-      <div aria-hidden className="plus-field-light pointer-events-none absolute inset-0 -z-10" />
       <div className="container-x grid gap-10 md:grid-cols-[220px_1fr]">
         <p className="eyebrow text-ink/70">(01) Who we are</p>
         <div>
           <p ref={ref} className="display text-[clamp(2.2rem,4.8vw,4.6rem)] leading-[1.02]">
             {words.map((w, i) => (
-              <Word key={i} progress={scrollYProgress} range={[i / words.length, (i + 1) / words.length]}>
+              <Word key={i} progress={scrollYProgress} range={[(i / words.length) * 0.88, (i / words.length) * 0.88 + 0.12]}>
                 {w}
               </Word>
             ))}
@@ -264,68 +263,108 @@ function Counter({ to, from = 0, suffix = '', prefix = '' }: { to: number; from?
     </span>
   )
 }
+/* Styled after the facts panel on the side of a medicine carton: thick rules, dotted leaders,
+   a batch line and a barcode. Rows ink in once when the panel scrolls into view. */
+const facts: { label: string; note?: string; to: number; from?: number }[] = [
+  { label: 'Formulations', note: 'Prescription and cosmeceutical', to: 64 },
+  { label: 'Therapeutic ranges', note: 'From anti-fungals to vitiligo', to: 17 },
+  { label: 'Product lines', note: 'Dermis · Cuteis', to: 2 },
+  { label: 'Top-10 ORG brands', note: 'Hairfaire · Myketo', to: 2 },
+  { label: 'GMP manufacturing partners', note: 'Sunrise Remedies · Lyra Laboratories · Elegant International', to: 3 },
+  { label: 'Kerala districts reached', note: 'Pan-Kerala, every district', to: 14 },
+]
+/* fixed bar widths so the barcode never changes between renders */
+const BARS = [3, 1, 2, 1, 1, 3, 1, 2, 2, 1, 3, 1, 1, 2, 1, 3, 2, 1, 1, 2, 3, 1, 2, 1, 1, 3, 1, 2, 1, 2, 3, 1, 1, 2, 1, 3]
+
 export function Stats() {
+  const reduce = useReducedMotion()
+  const panel = {
+    hide: {},
+    show: { transition: { staggerChildren: reduce ? 0 : 0.09, delayChildren: 0.15 } },
+  }
+  const row = {
+    hide: { opacity: 0, y: reduce ? 0 : 10 },
+    show: { opacity: 1, y: 0, transition: { duration: 0.6, ease: [0.16, 1, 0.3, 1] as const } },
+  }
+  const rule = {
+    hide: { scaleX: reduce ? 1 : 0 },
+    show: { scaleX: 1, transition: { duration: 0.9, ease: [0.16, 1, 0.3, 1] as const } },
+  }
   return (
     <section className="bg-ink py-24 text-bone md:py-36" aria-label="Mypharma in numbers">
-      <div className="container-x">
-        <div className="mb-14 flex items-end justify-between">
+      <div className="container-x grid items-start gap-14 lg:grid-cols-[1fr_minmax(0,600px)] lg:gap-20">
+        <div className="lg:sticky lg:top-32">
+          <p className="eyebrow mb-6 text-bone/75">(05) Since 2012</p>
           <h2 className="display text-[clamp(2.8rem,6vw,5.5rem)]">
             By the <em className="text-cyan">numbers.</em>
           </h2>
-          <p className="eyebrow hidden text-bone/75 md:block">(05) Since 2012</p>
+          <p className="mt-6 max-w-sm text-bone/65 md:text-lg">
+            What goes into Mypharma, listed the way we list what goes into every pack.
+          </p>
         </div>
-        <div className="grid auto-rows-[minmax(190px,auto)] grid-cols-2 gap-3 md:grid-cols-4 md:gap-4">
-          <Tile className="col-span-2 row-span-2 bg-cyan text-ink">
-            <p className="eyebrow opacity-70">Formulations</p>
-            <p className="display mt-auto text-[clamp(6rem,14vw,13rem)] leading-none">
-              <Counter to={64} />
-            </p>
-            <p className="max-w-xs opacity-75">Prescription and cosmeceutical products across Dermis and Cuteis.</p>
-          </Tile>
-          <Tile>
-            <p className="eyebrow text-bone/75">Therapeutic ranges</p>
-            <p className="display mt-auto text-[2.75rem] sm:text-6xl lg:text-7xl">
-              <Counter to={17} />
-            </p>
-          </Tile>
-          <Tile>
-            <p className="eyebrow text-bone/75">Founded</p>
-            <p className="display mt-auto text-[2.75rem] sm:text-6xl lg:text-7xl">
-              <Counter from={1990} to={2012} />
-            </p>
-          </Tile>
-          <Tile className="col-span-2">
-            <p className="eyebrow text-bone/75">Top-10 ORG brands in segment</p>
-            <div className="mt-auto flex items-end justify-between gap-4">
-              <p className="display text-[2.75rem] sm:text-6xl lg:text-7xl">
-                <Counter to={2} />
-              </p>
-              <p className="text-right text-sm text-bone/60">Hairfaire · Myketo</p>
+
+        <motion.div
+          variants={panel}
+          initial="hide"
+          whileInView="show"
+          viewport={{ once: true, margin: '0px 0px -15% 0px' }}
+          className="relative rounded-[6px] bg-paper p-5 text-ink shadow-[0_40px_80px_-40px_rgb(0_0_0/.8)] sm:p-8"
+        >
+          <motion.div variants={row} className="flex items-start justify-between gap-4">
+            <div>
+              <p className="text-[clamp(1.9rem,6vw,2.9rem)] font-extrabold leading-none tracking-[-0.03em]">Company Facts</p>
+              <p className="mt-2 font-mono text-[0.7rem] uppercase tracking-[0.12em] text-ink/60">Mypharma Laboratories · Kerala</p>
             </div>
-          </Tile>
-          <Tile className="col-span-2 md:col-span-1">
-            <p className="eyebrow text-bone/75">GMP partners</p>
-            <p className="display mt-auto text-[2.75rem] sm:text-6xl lg:text-7xl">
-              <Counter to={3} />
-            </p>
-            <p className="text-xs text-bone/75">Sunrise Remedies · Lyra Laboratories · Elegant International</p>
-          </Tile>
-          <Tile className="col-span-2 md:col-span-3">
-            <p className="eyebrow text-bone/75">Reach</p>
-            <p className="display mt-auto text-[clamp(2.4rem,5vw,4.5rem)]">
-              Pan-Kerala, <em className="text-cyan">every district.</em>
-            </p>
-          </Tile>
-        </div>
+            <span className="grid h-11 w-11 shrink-0 place-items-center rounded-full border-2 border-ink font-serif text-lg font-bold italic" aria-hidden>
+              Rx
+            </span>
+          </motion.div>
+          <motion.div variants={rule} className="mt-4 h-[10px] origin-left bg-ink" />
+          <motion.p variants={row} className="mt-3 flex justify-between border-b border-ink pb-2 text-sm font-semibold">
+            <span>Each company contains</span>
+            <span>Qty.</span>
+          </motion.p>
+
+          <dl>
+            {facts.map((f, i) => (
+              <motion.div
+                key={f.label}
+                variants={row}
+                className={`grid grid-cols-[minmax(0,1fr)_auto] items-end gap-x-3 py-3 ${i < facts.length - 1 ? 'border-b border-ink/25' : ''}`}
+              >
+                <dt className="min-w-0">
+                  <span className="flex items-end gap-2">
+                    <span className="text-base font-bold leading-tight sm:text-lg">{f.label}</span>
+                    <span aria-hidden className="mb-[0.35em] hidden h-0 flex-1 border-b-2 border-dotted border-ink/30 sm:block" />
+                  </span>
+                  {f.note && <span className="mt-0.5 block text-xs leading-snug text-ink/60 sm:text-sm">{f.note}</span>}
+                </dt>
+                <dd className="display text-right text-[2.4rem] tabular-nums leading-none text-cyan-deep sm:text-6xl">
+                  <Counter from={f.from} to={f.to} />
+                </dd>
+              </motion.div>
+            ))}
+          </dl>
+
+          <motion.div variants={rule} className="mt-1 h-[6px] origin-left bg-ink" />
+          <motion.div variants={row} className="mt-4 flex items-end justify-between gap-6">
+            <div className="font-mono text-[0.68rem] uppercase leading-relaxed tracking-[0.1em] text-ink/70">
+              <p>Mfd. since: 12.12.2012</p>
+              <p>Concept: Patients Pocket Friendly</p>
+              <p>Store: within reach of every patient</p>
+            </div>
+            <div className="shrink-0 text-center" aria-hidden>
+              <div className="flex h-12 items-stretch gap-[2px]">
+                {BARS.map((w, k) => (
+                  <span key={k} className="bg-ink" style={{ width: w }} />
+                ))}
+              </div>
+              <p className="mt-1 font-mono text-[0.6rem] tracking-[0.2em] text-ink/70">8 901212 2012 64</p>
+            </div>
+          </motion.div>
+        </motion.div>
       </div>
     </section>
-  )
-}
-function Tile({ children, className = 'bg-ink-2' }: { children: ReactNode; className?: string }) {
-  return (
-    <Reveal className={`flex min-w-0 flex-col gap-3 rounded-3xl p-5 ring-1 ring-bone/10 sm:p-6 lg:p-8 [&_.eyebrow]:break-words [&_.eyebrow]:text-[0.7rem] sm:[&_.eyebrow]:text-[0.8rem] ${className}`}>
-      {children}
-    </Reveal>
   )
 }
 

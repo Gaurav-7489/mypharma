@@ -1,7 +1,7 @@
 import { Hero } from '../components/Hero'
 import { PourSection } from '../components/PourSection'
 import { ImageTrail } from '../components/ImageTrail'
-import { FlipBook } from '../components/FlipBook'
+import { RangeIndex } from '../components/RangeIndex'
 import { CareersTeaser, ContactBlock, Flagships, LinesStack, Marquee, Stats, Statement } from '../components/Sections'
 
 export default function Home() {
@@ -14,7 +14,7 @@ export default function Home() {
       <PourSection />
       <Flagships />
       <ImageTrail />
-      <FlipBook />
+      <RangeIndex />
       <Stats />
       <CareersTeaser />
       <ContactBlock />
