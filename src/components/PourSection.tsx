@@ -50,11 +50,11 @@ export function PourSection() {
   return (
     <section ref={ref} className="relative h-[460vh] bg-ink text-bone" aria-label="Our story">
       <div className="sticky top-0 flex h-[100svh] items-center overflow-hidden">
-        <div aria-hidden className="pointer-events-none absolute inset-0 bg-[radial-gradient(60%_50%_at_70%_60%,rgb(236_143_166/.16),transparent_70%)]" />
+        <div aria-hidden className="pointer-events-none absolute inset-0 bg-[radial-gradient(60%_50%_at_70%_60%,rgb(167_227_218/.16),transparent_70%)]" />
         <div className="container-x relative grid h-full grid-cols-1 items-center gap-6 py-20 md:grid-cols-[1fr_1fr] md:gap-16">
           {/* copy */}
           <div className="relative z-10 order-2 md:order-1">
-            <p className="eyebrow mb-6 text-rose-soft/70">Our story · drop by drop</p>
+            <p className="eyebrow mb-6 text-accent-soft/70">Our story · drop by drop</p>
             <div className="relative min-h-[15rem] md:min-h-[19rem]">
               {chapters.map((c, i) => (
                 <motion.div
@@ -65,7 +65,7 @@ export function PourSection() {
                   className="absolute inset-0"
                   aria-hidden={i !== active}
                 >
-                  <p className="display text-[clamp(4rem,9vw,8rem)] text-pink">{c.mark}</p>
+                  <p className="display text-[clamp(4rem,9vw,8rem)] text-accent">{c.mark}</p>
                   <h3 className="mt-2 text-2xl font-semibold tracking-tight md:text-3xl">{c.title}</h3>
                   <p className="mt-4 max-w-md text-bone/65 md:text-lg">{c.body}</p>
                 </motion.div>
@@ -74,7 +74,7 @@ export function PourSection() {
             <ol className="mt-8 flex gap-2" aria-label="Story progress">
               {chapters.map((c, i) => (
                 <li key={c.mark} className="h-1 flex-1 overflow-hidden rounded-full bg-bone/10">
-                  <motion.span className="block h-full bg-pink" initial={false} animate={{ width: i <= active ? '100%' : '0%' }} transition={{ duration: 0.5 }} />
+                  <motion.span className="block h-full bg-accent" initial={false} animate={{ width: i <= active ? '100%' : '0%' }} transition={{ duration: 0.5 }} />
                 </li>
               ))}
             </ol>
@@ -85,9 +85,9 @@ export function PourSection() {
             <svg viewBox="0 0 400 620" className="h-full w-full overflow-visible" aria-hidden="true">
               <defs>
                 <linearGradient id="serum" x1="0" y1="0" x2="0" y2="1">
-                  <stop offset="0" stopColor="#f9c6d2" />
-                  <stop offset=".35" stopColor="#ec8fa6" />
-                  <stop offset="1" stopColor="#8e3550" />
+                  <stop offset="0" stopColor="#dfeceb" />
+                  <stop offset=".35" stopColor="#9cc9c3" />
+                  <stop offset="1" stopColor="#1f3b3a" />
                 </linearGradient>
                 <linearGradient id="glassG" x1="0" x2="1">
                   <stop offset="0" stopColor="#fff" stopOpacity=".22" />
@@ -106,10 +106,10 @@ export function PourSection() {
 
               {/* pipette */}
               <motion.g style={{ rotate: tilt, y: dropperY, transformOrigin: '200px 0px', transformBox: 'view-box' }}>
-                <path d="M178 -30h44v46c0 14-8 24-22 24s-22-10-22-24Z" fill="#4a2c35" stroke="#f8d7de" strokeOpacity=".3" />
+                <path d="M178 -30h44v46c0 14-8 24-22 24s-22-10-22-24Z" fill="#1d2729" stroke="#cfe3e0" strokeOpacity=".3" />
                 <path d="M184 -22c4-4 10-5 14-4" stroke="#fff" strokeOpacity=".3" strokeWidth="3" fill="none" strokeLinecap="round" />
-                <rect x="186" y="38" width="28" height="12" rx="2" fill="#3a222a" stroke="#f8d7de" strokeOpacity=".3" />
-                <path d="M190 50h20l-5 70-5 14-5-14Z" fill="url(#glassG)" stroke="#f8d7de" strokeOpacity=".55" strokeWidth="1.4" />
+                <rect x="186" y="38" width="28" height="12" rx="2" fill="#141b1c" stroke="#cfe3e0" strokeOpacity=".3" />
+                <path d="M190 50h20l-5 70-5 14-5-14Z" fill="url(#glassG)" stroke="#cfe3e0" strokeOpacity=".55" strokeWidth="1.4" />
                 <path d="M192.6 88h14.8l-2.4 32-5 13-5-13Z" fill="url(#serum)" />
               </motion.g>
 
@@ -121,16 +121,16 @@ export function PourSection() {
                 <rect x="0" y="0" width="400" height="620" fill="rgb(255 255 255 / .03)" />
                 <Liquid level={level} reduce={!!reduce} />
               </g>
-              <path d={FLASK} fill="url(#glassG)" stroke="#f8d7de" strokeOpacity=".55" strokeWidth="2" />
-              <path d="M150 150h100" stroke="#f8d7de" strokeOpacity=".55" strokeWidth="6" strokeLinecap="round" />
+              <path d={FLASK} fill="url(#glassG)" stroke="#cfe3e0" strokeOpacity=".55" strokeWidth="2" />
+              <path d="M150 150h100" stroke="#cfe3e0" strokeOpacity=".55" strokeWidth="6" strokeLinecap="round" />
               <path d="M100 430c-10 40 0 90 40 120" stroke="#fff" strokeOpacity=".25" strokeWidth="5" fill="none" strokeLinecap="round" />
               {/* graduations */}
               {chapters.map((c, i) => {
                 const y = BOTTOM_Y - ((i + 1) / chapters.length) * (BOTTOM_Y - TOP_Y) + 12
                 return (
                   <g key={c.mark} opacity={i <= active ? 1 : 0.35} style={{ transition: 'opacity .4s' }}>
-                    <line x1="300" x2="322" y1={y} y2={y} stroke="#f8d7de" strokeWidth="1.5" />
-                    <text x="338" y={y + 4} fill="#f8d7de" fontSize="12" fontFamily="JetBrains Mono Variable, monospace">{c.mark}</text>
+                    <line x1="300" x2="322" y1={y} y2={y} stroke="#cfe3e0" strokeWidth="1.5" />
+                    <text x="338" y={y + 4} fill="#cfe3e0" fontSize="12" fontFamily="JetBrains Mono Variable, monospace">{c.mark}</text>
                   </g>
                 )
               })}
@@ -178,8 +178,8 @@ function Stream({ progress, opacity, level, reduce }: { progress: MotionValue<nu
   }, [opacity, level, progress, reduce])
   return (
     <g filter="url(#goo)">
-      <path ref={pathRef} fill="#ec8fa6" />
-      <g ref={dropsRef} fill="#f9c6d2">
+      <path ref={pathRef} fill="#9cc9c3" />
+      <g ref={dropsRef} fill="#dfeceb">
         {Array.from({ length: 6 }, (_, i) => (
           <circle key={i} r={3 + (i % 3)} cx="200" cy="500" opacity="0" />
         ))}
@@ -221,9 +221,9 @@ function Liquid({ level, reduce }: { level: MotionValue<number>; reduce: boolean
   }, [level, reduce])
   return (
     <>
-      <path ref={back} fill="#b8506c" opacity=".55" />
+      <path ref={back} fill="#4f7f7b" opacity=".55" />
       <path ref={front} fill="url(#serum)" />
-      <g ref={bubbles} fill="none" stroke="#f8d7de" strokeWidth="1.2">
+      <g ref={bubbles} fill="none" stroke="#cfe3e0" strokeWidth="1.2">
         {Array.from({ length: 12 }, (_, i) => (
           <circle key={i} r={2 + (i % 3) * 1.5} cx="200" cy="600" />
         ))}

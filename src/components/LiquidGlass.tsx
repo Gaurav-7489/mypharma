@@ -136,7 +136,7 @@ export function LiquidGlass<T extends ElementType = 'div'>({
   }, [svgOk, size, radius, bezel])
 
   const active = svgOk && map && size
-  const tint = tone === 'dark' ? 'rgb(43 27 32 / 0.28)' : 'rgb(255 255 255 / 0.10)'
+  const tint = tone === 'dark' ? 'rgb(11 15 16 / 0.28)' : 'rgb(255 255 255 / 0.10)'
   const backdrop = active
     ? `url(#${filterId}) blur(${blur}px) saturate(1.6) brightness(${tone === 'dark' ? 0.9 : 1.06})`
     : `blur(18px) saturate(1.6)`

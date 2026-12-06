@@ -8,7 +8,7 @@ const EASE = [0.16, 1, 0.3, 1] as const
    was too heavy for many phones: no sticky pinning, no per-frame work, hover effects are CSS only. */
 export function RangeIndex() {
   return (
-    <section className="relative bg-blush py-24 md:py-36" aria-label="Product ranges">
+    <section className="relative bg-mist py-24 md:py-36" aria-label="Product ranges">
       <div className="container-x">
         <div className="mb-12 flex flex-col gap-4 md:mb-16 md:flex-row md:items-end md:justify-between">
           <h2 className="display text-[clamp(2.2rem,5.6vw,5.5rem)]">
@@ -19,7 +19,7 @@ export function RangeIndex() {
           </p>
         </div>
 
-        <div className="hidden grid-cols-[3rem_1fr_6rem_4rem] gap-4 border-b border-ink pb-3 font-mono text-[0.7rem] uppercase tracking-[0.14em] text-ink/60 md:grid lg:grid-cols-[3rem_minmax(0,1fr)_minmax(0,1.3fr)_6rem_4rem]">
+        <div className="hidden grid-cols-[3rem_1fr_6rem_4rem] gap-4 border-b border-ink pb-3 font-mono text-[0.7rem] uppercase tracking-[0.14em] text-ink/60 md:grid lg:grid-cols-[3.5rem_minmax(0,1fr)_minmax(0,1.3fr)_6rem_4rem]">
           <span>No.</span>
           <span>Range</span>
           <span className="hidden lg:block">For</span>
@@ -43,15 +43,15 @@ export function RangeIndex() {
               >
                 <Link
                   to={`/products/${r.line}?range=${r.slug}`}
-                  className="group relative isolate grid grid-cols-[2.25rem_1fr_auto] items-center gap-3 border-b border-ink/15 py-4 transition-colors duration-300 hover:text-bone active:bg-ink/5 md:grid-cols-[3rem_1fr_6rem_4rem] md:gap-4 md:py-5 lg:grid-cols-[3rem_minmax(0,1fr)_minmax(0,1.3fr)_6rem_4rem]"
+                  className="group relative isolate grid grid-cols-[2.75rem_1fr_auto] items-center gap-3 border-b border-ink/15 py-4 transition-colors duration-300 hover:text-bone active:bg-ink/5 md:grid-cols-[3.5rem_1fr_6rem_4rem] md:gap-4 md:py-5 lg:grid-cols-[3.5rem_minmax(0,1fr)_minmax(0,1.3fr)_6rem_4rem]"
                 >
                   {/* ink wipe on hover */}
                   <span
                     aria-hidden
                     className="absolute inset-0 -z-10 origin-bottom scale-y-0 rounded-sm bg-ink transition-transform duration-500 ease-[cubic-bezier(.16,1,.3,1)] [@media(hover:hover)]:group-hover:scale-y-100"
                   />
-                  <span className="pl-0 font-mono text-xs text-ink/50 transition-[padding,color] duration-500 group-hover:text-pink md:text-sm [@media(hover:hover)]:group-hover:pl-3">
-                    {String(i + 1).padStart(2, '0')}
+                  <span className="pl-0 font-mono text-xs text-ink/50 transition-[padding,color] duration-500 group-hover:text-accent md:text-sm [@media(hover:hover)]:group-hover:pl-3">
+                    / {String(i + 1).padStart(2, '0')}
                   </span>
                   <span className="flex min-w-0 items-center gap-4">
                     <span className="truncate text-xl font-semibold tracking-tight md:text-3xl">{r.label}</span>
@@ -72,11 +72,11 @@ export function RangeIndex() {
                     )}
                   </span>
                   <span className="hidden min-w-0 truncate text-sm text-ink/60 transition-colors duration-300 group-hover:text-bone/70 lg:block">{r.blurb}</span>
-                  <span className="hidden font-mono text-xs uppercase tracking-[0.12em] text-rose transition-colors duration-300 group-hover:text-pink md:block">
+                  <span className="hidden font-mono text-xs uppercase tracking-[0.12em] text-accent-ink transition-colors duration-300 group-hover:text-accent md:block">
                     {lines[r.line].name}
                   </span>
                   <span className="flex items-center justify-end gap-3 text-right">
-                    <span className="font-mono text-[0.65rem] uppercase tracking-[0.12em] text-rose md:hidden">{lines[r.line].name}</span>
+                    <span className="font-mono text-[0.65rem] uppercase tracking-[0.12em] text-accent-ink md:hidden">{lines[r.line].name}</span>
                     <span className="font-mono text-sm tabular-nums md:text-base">{String(r.products.length).padStart(2, '0')}</span>
                   </span>
                 </Link>

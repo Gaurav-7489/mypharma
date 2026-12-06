@@ -19,8 +19,8 @@ export function Nav() {
   const [scrolled, setScrolled] = useState(false)
   const [mega, setMega] = useState(false)
   const [open, setOpen] = useState(false)
-  // only pages that open on a dark block (the Careers hero) use the light nav tone
-  const onDark = pathname === '/careers' && !scrolled
+  // pages that open on a dark block (home and Careers heroes) use the light nav tone
+  const onDark = (pathname === '/careers' || pathname === '/') && !scrolled
 
   // hide as soon as the reader scrolls down; only come back after a deliberate scroll up
   // (smooth scrolling produces tiny reverse steps that used to flash the bar over content)
@@ -102,7 +102,7 @@ export function Nav() {
             <div className="flex items-center gap-2">
               <a
                 href="mailto:admin@mypharma.org.in"
-                className={`hidden rounded-full px-5 py-2.5 text-sm font-semibold transition-colors sm:inline-flex ${onDark ? 'bg-bone text-ink hover:bg-pink' : 'bg-ink text-bone hover:bg-pink hover:text-ink'}`}
+                className={`hidden rounded-full px-5 py-2.5 text-sm font-semibold transition-colors sm:inline-flex ${onDark ? 'bg-bone text-ink hover:bg-accent' : 'bg-ink text-bone hover:bg-accent hover:text-ink'}`}
               >
                 Contact
               </a>
@@ -129,18 +129,18 @@ export function Nav() {
                 transition={{ duration: 0.35, ease: [0.16, 1, 0.3, 1] }}
                 className="mt-2 hidden origin-top lg:block"
               >
-                <LiquidGlass radius={28} strength={30} bezel={24} tone="light" style={{ background: '#fffaf7', backdropFilter: 'none', WebkitBackdropFilter: 'none' }} className="grid grid-cols-[1.3fr_1fr_.9fr] gap-10 p-8 text-ink">
+                <LiquidGlass radius={28} strength={30} bezel={24} tone="light" style={{ background: '#fafaf9', backdropFilter: 'none', WebkitBackdropFilter: 'none' }} className="grid grid-cols-[1.3fr_1fr_.9fr] gap-10 p-8 text-ink">
                   {(['dermis', 'cuteis'] as Line[]).map((line) => (
                     <div key={line}>
-                      <p className="eyebrow mb-1 text-rose">{lines[line].tagline}</p>
-                      <Link to={`/products/${line}`} className="display mb-4 block text-4xl hover:text-rose">
+                      <p className="eyebrow mb-1 text-accent-ink">{lines[line].tagline}</p>
+                      <Link to={`/products/${line}`} className="display mb-4 block text-4xl hover:text-accent-ink">
                         {lines[line].name}
                       </Link>
                       <ul className={`grid gap-x-6 gap-y-1.5 ${line === 'dermis' ? 'grid-cols-2' : ''}`}>
                         {rangesFor(line).map((r) => (
                           <li key={r.slug}>
                             <Link to={`/products/${line}?range=${r.slug}`} className="group flex items-center gap-2 text-sm text-ink/70 hover:text-ink">
-                              <span className="h-px w-3 bg-ink/30 transition-all group-hover:w-5 group-hover:bg-pink" />
+                              <span className="h-px w-3 bg-ink/30 transition-all group-hover:w-5 group-hover:bg-accent" />
                               {r.label}
                               <span className="font-mono text-[10px] text-ink/55">{r.products.length}</span>
                             </Link>
@@ -151,9 +151,9 @@ export function Nav() {
                   ))}
                   <Link to="/products" className="group relative overflow-hidden rounded-2xl bg-ink p-6 text-bone">
                     <img src="/img/products/hairfaire-xl-serum.webp" alt="" className="absolute -right-6 bottom-0 w-40 rotate-6 rounded-lg opacity-90 transition-transform duration-700 group-hover:rotate-0 group-hover:scale-105" />
-                    <p className="eyebrow text-rose-soft/70">Full catalogue</p>
+                    <p className="eyebrow text-accent-soft/70">Full catalogue</p>
                     <p className="display mt-2 max-w-[8ch] text-3xl">See all 60+ products</p>
-                    <span className="mt-6 inline-block text-sm text-pink">Browse →</span>
+                    <span className="mt-6 inline-block text-sm text-accent">Browse →</span>
                   </Link>
                 </LiquidGlass>
               </motion.div>
@@ -180,7 +180,7 @@ export function Nav() {
                   transition={{ delay: 0.08 + i * 0.04, duration: 0.45, ease: [0.16, 1, 0.3, 1] }}
                   className="border-b border-bone/10"
                 >
-                  <NavLink to={l.to} end={l.to === '/'} className={({ isActive }) => `display flex items-baseline justify-between py-4 text-5xl ${isActive ? 'text-pink' : ''}`}>
+                  <NavLink to={l.to} end={l.to === '/'} className={({ isActive }) => `display flex items-baseline justify-between py-4 text-5xl ${isActive ? 'text-accent' : ''}`}>
                     {l.label}
                     <span className="font-mono text-xs text-bone/60">0{i + 1}</span>
                   </NavLink>
@@ -190,7 +190,7 @@ export function Nav() {
             <motion.div initial={{ opacity: 0 }} animate={{ opacity: 1 }} transition={{ delay: 0.25 }} className="mt-8 grid grid-cols-2 gap-6 text-sm">
               {(['dermis', 'cuteis'] as Line[]).map((line) => (
                 <div key={line}>
-                  <p className="eyebrow mb-2 text-rose-soft/60">{lines[line].name}</p>
+                  <p className="eyebrow mb-2 text-accent-soft/60">{lines[line].name}</p>
                   <ul className="space-y-1.5 text-bone/70">
                     {rangesFor(line).map((r) => (
                       <li key={r.slug}>

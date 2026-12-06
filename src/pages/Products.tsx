@@ -83,7 +83,7 @@ export default function Products() {
                 onFocus={() => setFocused(true)}
                 onBlur={() => setFocused(false)}
                 placeholder="Search by name or ingredient (e.g. biotin, ketoconazole)"
-                className="w-full rounded-full bg-white/60 px-5 py-2.5 text-sm outline-none ring-1 ring-ink/10 placeholder:text-ink/60 focus:ring-pink"
+                className="w-full rounded-full bg-white/60 px-5 py-2.5 text-sm outline-none ring-1 ring-ink/10 placeholder:text-ink/60 focus:ring-accent"
               />
             </label>
           </LiquidGlass>
@@ -93,7 +93,7 @@ export default function Products() {
                 <div className="flex gap-2 overflow-x-auto py-3 [scrollbar-width:none]">
                   <button
                     onClick={() => setParams({})}
-                    className={`shrink-0 rounded-full px-3.5 py-1.5 text-xs font-medium ring-1 ring-inset ${!range ? 'bg-pink text-ink ring-pink' : 'bg-bone/80 text-ink/70 ring-ink/10 backdrop-blur'}`}
+                    className={`shrink-0 rounded-full px-3.5 py-1.5 text-xs font-medium ring-1 ring-inset ${!range ? 'bg-accent text-ink ring-accent' : 'bg-bone/80 text-ink/70 ring-ink/10 backdrop-blur'}`}
                   >
                     All ranges
                   </button>
@@ -101,7 +101,7 @@ export default function Products() {
                     <button
                       key={r.slug}
                       onClick={() => setParams({ range: r.slug })}
-                      className={`shrink-0 rounded-full px-3.5 py-1.5 text-xs font-medium ring-1 ring-inset ${range?.slug === r.slug ? 'bg-pink text-ink ring-pink' : 'bg-bone/80 text-ink/70 ring-ink/10 backdrop-blur'}`}
+                      className={`shrink-0 rounded-full px-3.5 py-1.5 text-xs font-medium ring-1 ring-inset ${range?.slug === r.slug ? 'bg-accent text-ink ring-accent' : 'bg-bone/80 text-ink/70 ring-ink/10 backdrop-blur'}`}
                     >
                       {r.label} <span className="font-mono opacity-50">{r.products.length}</span>
                     </button>
@@ -154,7 +154,7 @@ function ProductCard({ p, i }: { p: Product; i: number }) {
       exit={{ opacity: 0, scale: 0.9, transition: { duration: 0.25 } }}
     >
       <Link to={`/product/${p.id}`} className="group relative flex h-full flex-col overflow-hidden rounded-3xl bg-white ring-1 ring-ink/[.08] transition-shadow duration-500 hover:shadow-[0_30px_60px_-30px_rgb(4_22_29/.35)]">
-        <div className="relative aspect-square overflow-hidden bg-[radial-gradient(circle_at_50%_60%,#fff,#fbeff0)]">
+        <div className="relative aspect-square overflow-hidden bg-[radial-gradient(circle_at_50%_60%,#fff,#eef0ef)]">
           {p.image ? (
             <img src={p.image} alt={p.name} className="absolute inset-0 h-full w-full object-contain p-6 transition-transform duration-700 ease-[cubic-bezier(.16,1,.3,1)] group-hover:scale-110" />
           ) : (
@@ -162,7 +162,7 @@ function ProductCard({ p, i }: { p: Product; i: number }) {
               <span className="display text-3xl text-ink/30 md:text-4xl">{p.name}</span>
             </div>
           )}
-          <span className="absolute left-3 top-3 rounded-full bg-white/80 px-2.5 py-1 text-[10px] font-semibold uppercase tracking-wider text-rose backdrop-blur">
+          <span className="absolute left-3 top-3 rounded-full bg-white/80 px-2.5 py-1 text-[10px] font-semibold uppercase tracking-wider text-accent-ink backdrop-blur">
             {rs[0] ? `${lines[rs[0].line].name} · ${rs[0].label}` : ''}
           </span>
         </div>
@@ -171,7 +171,7 @@ function ProductCard({ p, i }: { p: Product; i: number }) {
             <h3 className="truncate font-bold tracking-tight md:text-lg">{p.name}</h3>
             <p className="mt-0.5 line-clamp-1 text-xs text-ink/70">{ingredients(p) || 'Details on request'}</p>
           </div>
-          <span className="grid h-8 w-8 shrink-0 place-items-center rounded-full bg-ink/5 text-sm transition group-hover:rotate-45 group-hover:bg-pink">↗</span>
+          <span className="grid h-8 w-8 shrink-0 place-items-center rounded-full bg-ink/5 text-sm transition group-hover:rotate-45 group-hover:bg-accent">↗</span>
         </div>
       </Link>
     </motion.li>

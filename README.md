@@ -14,12 +14,12 @@ The original site had the right content but little hierarchy, mostly empty range
 | Smooth scroll | [Lenis](https://lenis.darkroom.engineering/) |
 | Routing | React Router 7 (legacy URLs such as `/products/dermis?range=antifungal` and `/aboutus` still work) |
 | Graphics | Raw WebGL fragment shader (hero), SVG filters (liquid glass, gooey pour) |
-| Type | Fraunces (display serif), Instrument Sans (UI), JetBrains Mono (labels), all self-hosted via Fontsource |
-| Palette | Warm white `#fbf6f1`, blush `#f6e7e4`, rose `#a8445d`, pink `#ec8fa6`, plum ink `#2b1b20` (tokens in `src/index.css`) |
+| Type | Inter Tight (display), Inter (UI), JetBrains Mono (labels), all self-hosted via Fontsource |
+| Palette | Graphite ink `#0b0f10`, cool off-white `#f1f1ef`, mist `#e4e7e6`, aqua accent `#a7e3da` / `#3d6b68` (tokens in `src/index.css`) |
 
 ## Highlights
 
-- **Warm clinical hero** (`Hero.tsx`). Serif headline on warm white, with a looping video of slowly moving pink cream playing inside an arch. Floating product cards and a turning “Patients Pocket Friendly” badge sit over it. On phones the video plays behind the headline instead. The video only plays while on screen and never plays for reduced-motion users. It was rendered from a WebGL shader, so it is royalty-free (`public/video/blush-cream.{webm,mp4}`, about 0.5 MB as WebM).
+- **Cinematic hero** (`Hero.tsx`). A full-screen looping video of dark liquid metal, a centred two-tone headline, monospace corner labels, a flagship product strip and a giant fading “Mypharma” wordmark that drifts up as you scroll. Headings across the site are two-tone: the `<em>` half is drawn in a softer grey. The video only plays while on screen and never plays for reduced-motion users. It was rendered from a WebGL shader, so it is royalty-free (`public/video/liquid-graphite.{webm,mp4}`).
 
 - **Refractive liquid-glass hero** (`GlassHero.tsx`). This is not a CSS blur. The headline is laid out by the DOM, so it stays accessible and responsive, and is then redrawn into a WebGL texture. A fragment shader renders a flowing serum backdrop and a lens made of three spring-driven metaballs that follows the cursor. The lens refracts the type with a dome height profile, chromatic dispersion, Fresnel rim light and specular highlights. On touch devices it drifts on its own.
 - **Liquid-glass UI surfaces** (`LiquidGlass.tsx`). The nav, filter bar, captions and buttons use a generated displacement map: an SDF of the rounded rect with a convex squircle profile. The map feeds a per-channel `feDisplacementMap` used as a `backdrop-filter`, so what sits behind the surface is actually bent. It falls back to frosted glass in browsers without SVG backdrop filters (Safari, Firefox).

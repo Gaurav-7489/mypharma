@@ -5,9 +5,9 @@ import { motion } from 'motion/react'
 export function PageHeader({ eyebrow, title, children, aside }: { eyebrow: string; title: ReactNode[]; children?: ReactNode; aside?: ReactNode }) {
   return (
     <header className="relative overflow-hidden bg-bone pb-14 pt-36 md:pb-20 md:pt-48">
-      <div aria-hidden className="pointer-events-none absolute -right-40 -top-40 h-[36rem] w-[36rem] rounded-full bg-pink/20 blur-[120px]" />
+      <div aria-hidden className="pointer-events-none absolute -right-40 -top-40 h-[36rem] w-[36rem] rounded-full bg-accent/20 blur-[120px]" />
       <div className="container-x relative">
-        <motion.p initial={{ opacity: 0 }} animate={{ opacity: 1 }} transition={{ delay: 0.5 }} className="eyebrow mb-6 text-rose">
+        <motion.p initial={{ opacity: 0 }} animate={{ opacity: 1 }} transition={{ delay: 0.5 }} className="eyebrow mb-6 text-accent-ink">
           {eyebrow}
         </motion.p>
         <h1 className="display text-[clamp(3.4rem,9vw,9rem)]">
