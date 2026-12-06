@@ -1,12 +1,12 @@
 import { useRef, type ElementType, type ReactNode } from 'react'
 import { motion, useMotionValue, useSpring, useReducedMotion } from 'motion/react'
 
-type Variant = 'light' | 'dark' | 'ghost' | 'ghost-dark' | 'cyan'
+type Variant = 'light' | 'dark' | 'ghost' | 'ghost-dark' | 'pink'
 
 const styles: Record<Variant, string> = {
   light: 'bg-bone text-ink',
   dark: 'bg-ink text-bone',
-  cyan: 'bg-cyan text-ink',
+  pink: 'bg-pink text-ink',
   ghost: 'text-bone ring-1 ring-inset ring-bone/30 hover:ring-bone/60',
   'ghost-dark': 'text-ink ring-1 ring-inset ring-ink/25 hover:ring-ink/60',
 }
@@ -38,8 +38,8 @@ export function MagneticButton({ as: Tag = 'button', children, variant = 'dark',
     x.set(0)
     y.set(0)
   }
-  const fill = variant === 'light' || variant === 'cyan' ? 'bg-ink' : variant === 'dark' ? 'bg-cyan' : variant === 'ghost' ? 'bg-bone' : 'bg-ink'
-  const hoverText = variant === 'light' || variant === 'cyan' ? 'group-hover:text-bone' : variant === 'dark' ? 'group-hover:text-ink' : variant === 'ghost' ? 'group-hover:text-ink' : 'group-hover:text-bone'
+  const fill = variant === 'light' || variant === 'pink' ? 'bg-ink' : variant === 'dark' ? 'bg-pink' : variant === 'ghost' ? 'bg-bone' : 'bg-ink'
+  const hoverText = variant === 'light' || variant === 'pink' ? 'group-hover:text-bone' : variant === 'dark' ? 'group-hover:text-ink' : variant === 'ghost' ? 'group-hover:text-ink' : 'group-hover:text-bone'
 
   return (
     <motion.span ref={ref} style={{ x: sx, y: sy }} onPointerMove={move} onPointerLeave={leave} className="inline-block">

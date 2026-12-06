@@ -8,7 +8,7 @@ const EASE = [0.16, 1, 0.3, 1] as const
    was too heavy for many phones: no sticky pinning, no per-frame work, hover effects are CSS only. */
 export function RangeIndex() {
   return (
-    <section className="relative bg-mist py-24 md:py-36" aria-label="Product ranges">
+    <section className="relative bg-blush py-24 md:py-36" aria-label="Product ranges">
       <div className="container-x">
         <div className="mb-12 flex flex-col gap-4 md:mb-16 md:flex-row md:items-end md:justify-between">
           <h2 className="display text-[clamp(2.2rem,5.6vw,5.5rem)]">
@@ -50,7 +50,7 @@ export function RangeIndex() {
                     aria-hidden
                     className="absolute inset-0 -z-10 origin-bottom scale-y-0 rounded-sm bg-ink transition-transform duration-500 ease-[cubic-bezier(.16,1,.3,1)] [@media(hover:hover)]:group-hover:scale-y-100"
                   />
-                  <span className="pl-0 font-mono text-xs text-ink/50 transition-[padding,color] duration-500 group-hover:text-cyan md:text-sm [@media(hover:hover)]:group-hover:pl-3">
+                  <span className="pl-0 font-mono text-xs text-ink/50 transition-[padding,color] duration-500 group-hover:text-pink md:text-sm [@media(hover:hover)]:group-hover:pl-3">
                     {String(i + 1).padStart(2, '0')}
                   </span>
                   <span className="flex min-w-0 items-center gap-4">
@@ -72,11 +72,11 @@ export function RangeIndex() {
                     )}
                   </span>
                   <span className="hidden min-w-0 truncate text-sm text-ink/60 transition-colors duration-300 group-hover:text-bone/70 lg:block">{r.blurb}</span>
-                  <span className="hidden font-mono text-xs uppercase tracking-[0.12em] text-cyan-deep transition-colors duration-300 group-hover:text-cyan md:block">
+                  <span className="hidden font-mono text-xs uppercase tracking-[0.12em] text-rose transition-colors duration-300 group-hover:text-pink md:block">
                     {lines[r.line].name}
                   </span>
                   <span className="flex items-center justify-end gap-3 text-right">
-                    <span className="font-mono text-[0.65rem] uppercase tracking-[0.12em] text-cyan-deep md:hidden">{lines[r.line].name}</span>
+                    <span className="font-mono text-[0.65rem] uppercase tracking-[0.12em] text-rose md:hidden">{lines[r.line].name}</span>
                     <span className="font-mono text-sm tabular-nums md:text-base">{String(r.products.length).padStart(2, '0')}</span>
                   </span>
                 </Link>

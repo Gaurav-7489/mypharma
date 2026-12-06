@@ -16,13 +16,13 @@ export function Footer() {
           <Logo className="h-12" dark />
           <p className="mt-6 max-w-xs text-sm text-bone/60">Pharmaceutical and cosmetic products, delivered all over Kerala since 2012.</p>
           <div className="mt-8 space-y-1 text-sm">
-            <a className="block hover:text-cyan" href="mailto:admin@mypharma.org.in">admin@mypharma.org.in</a>
-            <a className="block hover:text-cyan" href="tel:+919072300502">+91 90723 00502</a>
+            <a className="block hover:text-pink" href="mailto:admin@mypharma.org.in">admin@mypharma.org.in</a>
+            <a className="block hover:text-pink" href="tel:+919072300502">+91 90723 00502</a>
           </div>
         </div>
         {(['dermis', 'cuteis'] as Line[]).map((l) => (
           <div key={l}>
-            <p className="eyebrow mb-4 text-cyan-soft/60">{lines[l].name}</p>
+            <p className="eyebrow mb-4 text-rose-soft/60">{lines[l].name}</p>
             <ul className="space-y-1.5 text-sm text-bone/70">
               {rangesFor(l).map((r) => (
                 <li key={r.slug}>
@@ -33,7 +33,7 @@ export function Footer() {
           </div>
         ))}
         <div>
-          <p className="eyebrow mb-4 text-cyan-soft/60">Company</p>
+          <p className="eyebrow mb-4 text-rose-soft/60">Company</p>
           <ul className="space-y-1.5 text-sm text-bone/70">
             {[['/', 'Home'], ['/aboutus', 'About us'], ['/products', 'Products'], ['/gallery', 'Gallery'], ['/careers', 'Careers']].map(([to, l]) => (
               <li key={to}><Link className="hover:text-bone" to={to}>{l}</Link></li>
@@ -44,7 +44,7 @@ export function Footer() {
       <div className="container-x" aria-hidden>
         <motion.div style={{ y }} className="flex select-none justify-between font-extrabold leading-[0.78] tracking-tighter text-transparent [-webkit-text-stroke:1px_rgb(191_234_246/.35)] text-[clamp(2.5rem,15vw,17rem)]">
           {letter.map((c, i) => (
-            <motion.span key={i} whileHover={{ color: '#19b6e0', y: -12 }} transition={{ type: 'spring', stiffness: 300, damping: 15 }}>
+            <motion.span key={i} whileHover={{ color: '#ec8fa6', y: -12 }} transition={{ type: 'spring', stiffness: 300, damping: 15 }}>
               {c}
             </motion.span>
           ))}

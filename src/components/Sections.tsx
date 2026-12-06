@@ -29,7 +29,7 @@ export function Marquee({ dark = false }: { dark?: boolean }) {
       {items.map((t) => (
         <span key={t} className="flex items-center gap-6 whitespace-nowrap md:gap-8">
           <span className="display text-xl md:text-3xl">{t}</span>
-          <svg viewBox="0 0 20 20" className="h-2.5 w-2.5 text-cyan md:h-3 md:w-3" aria-hidden>
+          <svg viewBox="0 0 20 20" className="h-2.5 w-2.5 text-pink md:h-3 md:w-3" aria-hidden>
             <path d="M10 0v20M0 10h20" stroke="currentColor" strokeWidth="5" />
           </svg>
         </span>
@@ -48,11 +48,12 @@ export function Marquee({ dark = false }: { dark?: boolean }) {
 
 /* ---------- Statement ---------- */
 export function Statement() {
-  const em = 'italic text-cyan-deep'
+  const em = 'italic text-pink'
   return (
-    <section className="relative isolate overflow-hidden bg-bone py-24 md:py-36">
+    <section className="relative isolate overflow-hidden bg-ink py-24 text-bone md:py-36">
+      <div aria-hidden className="absolute -right-[10%] top-0 -z-10 aspect-square w-[50%] rounded-full bg-[radial-gradient(circle,rgb(236_143_166/.18),transparent_65%)]" />
       <div className="container-x grid gap-8 md:grid-cols-[220px_1fr] md:gap-10">
-        <p className="eyebrow text-ink/70">(01) Who we are</p>
+        <p className="eyebrow text-rose-soft/80">(01) Who we are</p>
         <div>
           <motion.p
             initial={{ opacity: 0, y: 18 }}
@@ -71,7 +72,7 @@ export function Statement() {
             transition={{ duration: 0.7, delay: 0.15, ease: [0.16, 1, 0.3, 1] }}
             className="mt-10 flex flex-wrap gap-3"
           >
-            <MagneticButton as={Link} to="/aboutus" variant="dark">
+            <MagneticButton as={Link} to="/aboutus" variant="light">
               Read our story
             </MagneticButton>
           </motion.div>
@@ -85,7 +86,7 @@ export function Statement() {
 export function LinesStack() {
   const items: { line: Line; img: string[]; tone: string }[] = [
     { line: 'dermis', img: ['/img/products/myketo-lotion.webp', '/img/products/mycan-tab.webp', '/img/products/mysunguard.webp'], tone: 'bg-ink text-bone' },
-    { line: 'cuteis', img: ['/img/products/gt-mine-1000.webp', '/img/products/hf-xl-serum.webp', '/img/products/cuteis-art.webp'], tone: 'bg-cyan text-ink' },
+    { line: 'cuteis', img: ['/img/products/gt-mine-1000.webp', '/img/products/hf-xl-serum.webp', '/img/products/cuteis-art.webp'], tone: 'bg-rose-soft text-ink' },
   ]
   return (
     <section className="relative bg-bone pb-24" aria-label="Product lines">
@@ -123,7 +124,7 @@ export function LinesStack() {
                 </ul>
               </div>
               <div className="relative hidden min-h-[320px] md:block">
-                <div aria-hidden className={`absolute inset-0 ${it.line === 'dermis' ? 'bg-[radial-gradient(circle_at_60%_50%,rgb(25_182_224/.35),transparent_60%)]' : 'bg-[radial-gradient(circle_at_60%_50%,rgb(255_255_255/.5),transparent_60%)]'}`} />
+                <div aria-hidden className={`absolute inset-0 ${it.line === 'dermis' ? 'bg-[radial-gradient(circle_at_60%_50%,rgb(236_143_166/.35),transparent_60%)]' : 'bg-[radial-gradient(circle_at_60%_50%,rgb(255_255_255/.5),transparent_60%)]'}`} />
                 {it.img.map((src, k) => (
                   <motion.img
                     key={src}
@@ -213,7 +214,7 @@ export function Flagships() {
             >
               <div className="flex items-center justify-between p-5">
                 <span className="font-mono text-xs text-ink/60">{String(i + 1).padStart(2, '0')}</span>
-                <span className="eyebrow rounded-full bg-mist px-2.5 py-1 text-[10px] text-cyan-deep">{rangesOf(p)[0]?.label}</span>
+                <span className="eyebrow rounded-full bg-blush px-2.5 py-1 text-[10px] text-rose">{rangesOf(p)[0]?.label}</span>
               </div>
               <div className="relative flex-1">
                 <img
@@ -290,7 +291,7 @@ export function Stats() {
         <div className="lg:sticky lg:top-32">
           <p className="eyebrow mb-6 text-bone/75">(05) Since 2012</p>
           <h2 className="display text-[clamp(2.8rem,6vw,5.5rem)]">
-            By the <em className="text-cyan">numbers.</em>
+            By the <em className="text-pink">numbers.</em>
           </h2>
           <p className="mt-6 max-w-sm text-bone/65 md:text-lg">
             What goes into Mypharma, listed the way we list what goes into every pack.
@@ -333,7 +334,7 @@ export function Stats() {
                   </span>
                   {f.note && <span className="mt-0.5 block text-xs leading-snug text-ink/60 sm:text-sm">{f.note}</span>}
                 </dt>
-                <dd className="display text-right text-[2.4rem] tabular-nums leading-none text-cyan-deep sm:text-6xl">
+                <dd className="display text-right text-[2.4rem] tabular-nums leading-none text-rose sm:text-6xl">
                   <Counter from={f.from} to={f.to} />
                 </dd>
               </motion.div>
@@ -373,12 +374,12 @@ export function CareersTeaser() {
         <div className="relative aspect-[4/5] overflow-hidden rounded-[2rem]">
           <motion.img style={{ y }} src="/img/site/care.webp" alt="A woman applying moisturiser to her shoulder" className="absolute inset-0 h-[124%] w-full -translate-y-[12%] object-cover" />
           <LiquidGlass tone="dark" radius={22} strength={30} bezel={16} className="absolute bottom-5 left-5 right-5 p-5 text-bone !bg-ink/55">
-            <p className="eyebrow text-cyan-soft">PPF · Patients Pocket Friendly</p>
+            <p className="eyebrow text-rose-soft">PPF · Patients Pocket Friendly</p>
             <p className="mt-1 text-sm text-bone">Quality medicines at affordable prices, our founding concept.</p>
           </LiquidGlass>
         </div>
         <div>
-          <p className="eyebrow mb-5 text-cyan-deep">(06) Careers</p>
+          <p className="eyebrow mb-5 text-rose">(06) Careers</p>
           <h2 className="display text-[clamp(2.2rem,4.6vw,4.6rem)]">
             Crafting beautiful futures through <em>skin & hair</em> pharmaceuticals.
           </h2>
@@ -403,21 +404,21 @@ export function ContactBlock() {
   const topics = ['Product enquiry', 'Distribution', 'Medical rep visit', 'Careers', 'Other']
   const href = `mailto:admin@mypharma.org.in?subject=${encodeURIComponent(`${topic}${name ? ` — ${name}` : ''}`)}&body=${encodeURIComponent(msg)}`
   return (
-    <section id="contact" className="relative isolate overflow-hidden bg-mist py-24 md:py-36" aria-label="Contact">
+    <section id="contact" className="relative isolate overflow-hidden bg-blush py-24 md:py-36" aria-label="Contact">
       <div aria-hidden className="plus-field-light pointer-events-none absolute inset-0 -z-10" />
       <div className="container-x grid gap-14 md:grid-cols-[1fr_1fr]">
         <div>
-          <p className="eyebrow mb-5 text-cyan-deep">Connect with us</p>
+          <p className="eyebrow mb-5 text-rose">Connect with us</p>
           <h2 className="display text-[clamp(2.4rem,7vw,6.5rem)]">
             Building relationships, <em>one email away.</em>
           </h2>
           <div className="mt-10 space-y-4 break-all text-base sm:break-normal sm:text-lg">
             <a href="mailto:admin@mypharma.org.in" className="group flex items-center gap-4">
-              <span className="grid h-11 w-11 place-items-center rounded-full bg-ink text-bone transition group-hover:bg-cyan group-hover:text-ink">@</span>
+              <span className="grid h-11 w-11 place-items-center rounded-full bg-ink text-bone transition group-hover:bg-pink group-hover:text-ink">@</span>
               admin@mypharma.org.in
             </a>
             <a href="tel:+919072300502" className="group flex items-center gap-4">
-              <span className="grid h-11 w-11 place-items-center rounded-full bg-ink text-bone transition group-hover:bg-cyan group-hover:text-ink">☏</span>
+              <span className="grid h-11 w-11 place-items-center rounded-full bg-ink text-bone transition group-hover:bg-pink group-hover:text-ink">☏</span>
               +91 90723 00502
             </a>
           </div>
@@ -448,11 +449,11 @@ export function ContactBlock() {
           </fieldset>
           <label className="mt-8 block">
             <span className="eyebrow text-ink/70">Your name</span>
-            <input value={name} onChange={(e) => setName(e.target.value)} className="mt-2 w-full border-b border-ink/20 bg-transparent py-3 text-xl outline-none transition focus:border-cyan" placeholder="Dr. / Mr. / Ms." />
+            <input value={name} onChange={(e) => setName(e.target.value)} className="mt-2 w-full border-b border-ink/20 bg-transparent py-3 text-xl outline-none transition focus:border-pink" placeholder="Dr. / Mr. / Ms." />
           </label>
           <label className="mt-8 block">
             <span className="eyebrow text-ink/70">Message</span>
-            <textarea value={msg} onChange={(e) => setMsg(e.target.value)} rows={4} className="mt-2 w-full resize-none border-b border-ink/20 bg-transparent py-3 text-lg outline-none transition focus:border-cyan" placeholder="How can we help?" />
+            <textarea value={msg} onChange={(e) => setMsg(e.target.value)} rows={4} className="mt-2 w-full resize-none border-b border-ink/20 bg-transparent py-3 text-lg outline-none transition focus:border-pink" placeholder="How can we help?" />
           </label>
           <div className="mt-10 flex flex-col-reverse items-start gap-4 sm:flex-row sm:items-center sm:justify-between">
             <p className="text-xs text-ink/70">This opens your email app with the message filled in.</p>

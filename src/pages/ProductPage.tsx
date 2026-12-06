@@ -21,7 +21,7 @@ export default function ProductPage() {
   return (
     <>
       <section className="relative overflow-hidden bg-bone pb-20 pt-32 md:pt-40">
-        <div aria-hidden className="pointer-events-none absolute left-1/4 top-20 h-[40rem] w-[40rem] rounded-full bg-cyan/15 blur-[140px]" />
+        <div aria-hidden className="pointer-events-none absolute left-1/4 top-20 h-[40rem] w-[40rem] rounded-full bg-pink/15 blur-[140px]" />
         <div className="container-x relative">
           <nav className="eyebrow mb-10 flex flex-wrap items-center gap-2 text-ink/70" aria-label="Breadcrumb">
             <Link to="/products" className="hover:text-ink">Products</Link>
@@ -39,7 +39,7 @@ export default function ProductPage() {
             <div className="md:sticky md:top-32">
               <div className="flex flex-wrap gap-2">
                 {rs.map((r) => (
-                  <Link key={r.line + r.slug} to={`/products/${r.line}?range=${r.slug}`} className="rounded-full bg-ink/5 px-3 py-1 text-xs font-semibold text-cyan-deep hover:bg-cyan hover:text-ink">
+                  <Link key={r.line + r.slug} to={`/products/${r.line}?range=${r.slug}`} className="rounded-full bg-ink/5 px-3 py-1 text-xs font-semibold text-rose hover:bg-pink hover:text-ink">
                     {lines[r.line].name} · {r.label}
                   </Link>
                 ))}
@@ -79,7 +79,7 @@ export default function ProductPage() {
         </div>
       </section>
       {related.length > 0 && (
-        <section className="bg-mist py-20 md:py-28">
+        <section className="bg-blush py-20 md:py-28">
           <div className="container-x">
             <h2 className="display mb-10 text-5xl md:text-6xl">
               From the same <em>range.</em>
@@ -135,7 +135,7 @@ function TiltImage({ p }: { p: Product }) {
         {p.image ? (
           <img src={p.image} alt={p.name} className="absolute inset-0 h-full w-full object-contain p-10 md:p-14" style={{ transform: 'translateZ(40px)' }} />
         ) : (
-          <div className="absolute inset-0 grid place-items-center bg-mist">
+          <div className="absolute inset-0 grid place-items-center bg-blush">
             <span className="display px-8 text-center text-6xl text-ink/30">{p.name}</span>
           </div>
         )}

@@ -5,7 +5,7 @@ export default function NotFound() {
   return (
     <section className="grid min-h-[90svh] place-items-center bg-bone px-6 pt-24 text-center">
       <div>
-        <p className="eyebrow text-cyan-deep">Error 404</p>
+        <p className="eyebrow text-rose">Error 404</p>
         <h1 className="display mt-4 text-[clamp(5rem,18vw,16rem)]">
           Lost <em>dose.</em>
         </h1>

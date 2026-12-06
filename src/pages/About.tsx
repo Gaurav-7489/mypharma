@@ -36,7 +36,7 @@ function Story() {
       <div className="container-x grid gap-12 md:grid-cols-[220px_1fr_1fr] md:gap-16">
         <p className="eyebrow text-ink/70">(01) Our story</p>
         <Reveal>
-          <p className="text-lg leading-relaxed text-ink/75 first-letter:float-left first-letter:mr-3 first-letter:font-display first-letter:text-[5.5rem] first-letter:leading-[0.8] first-letter:text-cyan-deep">
+          <p className="text-lg leading-relaxed text-ink/75 first-letter:float-left first-letter:mr-3 first-letter:font-display first-letter:text-[5.5rem] first-letter:leading-[0.8] first-letter:text-rose">
             Mypharma Laboratories came into existence with just a few products on 12-12-2012. In a short span of time we crossed several milestones to emerge as a leading pharma company in the
             derma segment. Today <strong>Hairfaire</strong>, the flagship brand of the company, is one of the largest-selling biotin combination ranges in Kerala, a testimony to the confidence the
             medical fraternity places in Mypharma Laboratories. That feat was made possible by a relentless pursuit of new launches.
@@ -47,7 +47,7 @@ function Story() {
             Over the years Mypharma has evolved into a knowledge-driven company with a multi-product portfolio and is fast becoming a market leader. Mega brands like Hairfaire, Mysunguard,
             Myketo lotion and Mydew are already great contributors, and the introduction of Hairfaire XL Serum, Myvermectin and Mydew Soft Lotion has added feathers to the cap.
           </p>
-          <blockquote className="mt-10 border-l-2 border-cyan pl-6">
+          <blockquote className="mt-10 border-l-2 border-pink pl-6">
             <p className="display text-3xl md:text-4xl">“Hairfaire and Myketo feature in the top 10 brands in ORG of their segments.”</p>
           </blockquote>
         </Reveal>
@@ -64,7 +64,7 @@ function Quality() {
     <section ref={ref} className="relative overflow-hidden bg-bone py-24 md:py-36">
       <div className="container-x grid items-center gap-14 md:grid-cols-2">
         <div>
-          <p className="eyebrow mb-5 text-cyan-deep">(02) Quality</p>
+          <p className="eyebrow mb-5 text-rose">(02) Quality</p>
           <h2 className="display text-[clamp(2.8rem,6vw,5.5rem)]">
             Quality at all stages. <em>Priced for patients.</em>
           </h2>
@@ -78,13 +78,13 @@ function Quality() {
               {partners.map((p, i) => (
                 <Reveal as="li" key={p} delay={i * 0.08} className="flex items-center justify-between border-b border-ink/10 py-3 text-lg">
                   {p}
-                  <span className="font-mono text-xs text-cyan-deep">GMP</span>
+                  <span className="font-mono text-xs text-rose">GMP</span>
                 </Reveal>
               ))}
             </ul>
           </div>
         </div>
-        <div className="relative aspect-[4/5] overflow-hidden rounded-[2rem] bg-[linear-gradient(160deg,#dff3f8,#a9dfee)]">
+        <div className="relative aspect-[4/5] overflow-hidden rounded-[2rem] bg-[linear-gradient(160deg,#fbe6ea,#f3bccb)]">
           <motion.img style={{ y }} src="/img/site/doctor.webp" alt="A smiling doctor in a pharmacy" className="absolute inset-0 h-full w-full scale-125 object-contain" />
           <LiquidGlass radius={24} strength={32} bezel={18} className="absolute left-5 top-5 px-5 py-4 text-ink">
             <p className="display text-5xl">PPF</p>
@@ -102,7 +102,7 @@ function Leadership() {
       <div className="container-x">
         <div className="mb-14 flex items-end justify-between">
           <h2 className="display text-[clamp(2.8rem,6vw,5.5rem)]">
-            Our <em className="text-cyan">leadership.</em>
+            Our <em className="text-pink">leadership.</em>
           </h2>
           <p className="eyebrow hidden text-bone/75 md:block">(03) People</p>
         </div>
@@ -120,7 +120,7 @@ function Leadership() {
                 <LiquidGlass tone="dark" radius={20} strength={28} bezel={14} className="absolute inset-x-4 bottom-4 flex items-end justify-between p-4">
                   <div>
                     <p className="text-lg font-bold">{l.name}</p>
-                    <p className="eyebrow text-cyan-soft/80">{l.role}</p>
+                    <p className="eyebrow text-rose-soft/80">{l.role}</p>
                   </div>
                   <span className="font-mono text-xs text-bone/75">0{i + 1}</span>
                 </LiquidGlass>

@@ -162,7 +162,7 @@ export function ImageTrail() {
         </div>
       </div>
       <div ref={cta} className="absolute bottom-10 left-1/2 z-[1000] -translate-x-1/2">
-        <Link to="/products" className="block whitespace-nowrap rounded-full bg-ink px-6 py-3 text-sm font-semibold text-bone transition hover:bg-cyan hover:text-ink">
+        <Link to="/products" className="block whitespace-nowrap rounded-full bg-ink px-6 py-3 text-sm font-semibold text-bone transition hover:bg-pink hover:text-ink">
           Open the full catalogue
         </Link>
       </div>
