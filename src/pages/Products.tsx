@@ -1,4 +1,4 @@
-import { useMemo, useState } from 'react'
+import { useMemo, useRef, useState } from 'react'
 import { Link, useNavigate, useParams, useSearchParams } from 'react-router-dom'
 import { AnimatePresence, motion, useMotionValueEvent, useScroll } from 'motion/react'
 import { allProducts, findRange, lines, rangesFor, rangesOf, type Line, type Product } from '../data/catalog'
@@ -20,10 +20,22 @@ export default function Products() {
   // tuck the filter bar away with the nav on scroll-down; bring it back on scroll-up
   const { scrollY } = useScroll()
   const [barHidden, setBarHidden] = useState(false)
+  const upRun = useRef(0)
+  const sentinel = useRef<HTMLDivElement>(null)
   useMotionValueEvent(scrollY, 'change', (y) => {
-    const prev = scrollY.getPrevious() ?? 0
-    if (Math.abs(y - prev) < 4) return
-    setBarHidden(y > 300 && y > prev)
+    const dy = y - (scrollY.getPrevious() ?? 0)
+    // only tuck the bar away once it is actually pinned under the nav
+    const pinned = (sentinel.current?.getBoundingClientRect().top ?? 1e9) < 120
+    if (!pinned) {
+      upRun.current = 0
+      setBarHidden(false)
+    } else if (dy > 0) {
+      upRun.current = 0
+      setBarHidden(true)
+    } else if (dy < 0) {
+      upRun.current -= dy
+      if (upRun.current > 80) setBarHidden(false)
+    }
   })
   const hideBar = barHidden && !focused
 
@@ -49,6 +61,7 @@ export default function Products() {
         {range ? range.blurb : line !== 'all' ? lines[line].description : 'Browse 60+ dermatology products across Dermis and Cuteis: filter by line and range, or search by name or ingredient.'}
       </PageHeader>
 
+      <div ref={sentinel} aria-hidden />
       <div
         className={`sticky top-[5.25rem] z-30 transition-[transform,opacity] duration-500 ease-[cubic-bezier(.16,1,.3,1)] will-change-transform md:top-[6.5rem] ${hideBar ? 'pointer-events-none -translate-y-[calc(100%+7rem)] opacity-0' : ''}`}
       >

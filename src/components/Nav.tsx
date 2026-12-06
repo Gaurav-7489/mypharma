@@ -1,4 +1,4 @@
-import { useEffect, useState } from 'react'
+import { useEffect, useRef, useState } from 'react'
 import { Link, NavLink, useLocation } from 'react-router-dom'
 import { AnimatePresence, motion, useMotionValueEvent, useScroll } from 'motion/react'
 import { LiquidGlass } from './LiquidGlass'
@@ -22,10 +22,25 @@ export function Nav() {
   // only pages that open on a dark block (the Careers hero) use the light nav tone
   const onDark = pathname === '/careers' && !scrolled
 
+  // hide as soon as the reader scrolls down; only come back after a deliberate scroll up
+  // (smooth scrolling produces tiny reverse steps that used to flash the bar over content)
+  const upRun = useRef(0)
   useMotionValueEvent(scrollY, 'change', (y) => {
     const prev = scrollY.getPrevious() ?? 0
+    const dy = y - prev
     setScrolled(y > window.innerHeight * 0.85)
-    setHidden(y > 300 && y > prev && !open && !mega)
+    if (open || mega || y < 120) {
+      upRun.current = 0
+      setHidden(false)
+      return
+    }
+    if (dy > 0) {
+      upRun.current = 0
+      setHidden(true)
+    } else if (dy < 0) {
+      upRun.current -= dy
+      if (upRun.current > 80) setHidden(false)
+    }
   })
 
   useEffect(() => {
@@ -43,7 +58,7 @@ export function Nav() {
     <>
       <motion.header
         initial={{ y: -40, opacity: 0 }}
-        animate={{ y: hidden ? -110 : 0, opacity: 1 }}
+        animate={{ y: hidden ? -130 : 0, opacity: 1 }}
         transition={{ duration: 0.6, ease: [0.16, 1, 0.3, 1] }}
         className="fixed inset-x-0 top-0 z-50 pt-3 md:pt-5"
         onMouseLeave={() => setMega(false)}

@@ -1,6 +1,6 @@
 import { useEffect, useRef, useState, type ReactNode } from 'react'
 import { Link } from 'react-router-dom'
-import { animate, motion, useInView, useMotionValue, useReducedMotion, useScroll, useSpring, useTransform, type MotionValue } from 'motion/react'
+import { animate, motion, useInView, useMotionValue, useReducedMotion, useScroll, useSpring, useTransform } from 'motion/react'
 import { flagships, lines, rangesFor, ranges, type Line, rangesOf } from '../data/catalog'
 import { MagneticButton } from './MagneticButton'
 import { LiquidGlass } from './LiquidGlass'
@@ -46,44 +46,38 @@ export function Marquee({ dark = false }: { dark?: boolean }) {
   )
 }
 
-/* ---------- Scroll-lit statement ---------- */
+/* ---------- Statement ---------- */
 export function Statement() {
-  const ref = useRef<HTMLParagraphElement>(null)
-  const { scrollYProgress } = useScroll({ target: ref, offset: ['start 85%', 'end 45%'] })
-  const text =
-    'Mypharma has evolved into a knowledge-driven company with a multi-product portfolio, and we keep improving every formulation in step with developments in pharmaceutical science.'
-  const words = text.split(' ')
+  const em = 'italic text-cyan-deep'
   return (
-    <section className="relative isolate overflow-hidden bg-bone py-28 md:py-44">
-      <div className="container-x grid gap-10 md:grid-cols-[220px_1fr]">
+    <section className="relative isolate overflow-hidden bg-bone py-24 md:py-36">
+      <div className="container-x grid gap-8 md:grid-cols-[220px_1fr] md:gap-10">
         <p className="eyebrow text-ink/70">(01) Who we are</p>
         <div>
-          <p ref={ref} className="display text-[clamp(2.2rem,4.8vw,4.6rem)] leading-[1.02]">
-            {words.map((w, i) => (
-              <Word key={i} progress={scrollYProgress} range={[(i / words.length) * 0.88, (i / words.length) * 0.88 + 0.12]}>
-                {w}
-              </Word>
-            ))}
-          </p>
-          <div className="mt-12 flex flex-wrap gap-3">
+          <motion.p
+            initial={{ opacity: 0, y: 18 }}
+            whileInView={{ opacity: 1, y: 0 }}
+            viewport={{ once: true, margin: '0px 0px -12% 0px' }}
+            transition={{ duration: 0.8, ease: [0.16, 1, 0.3, 1] }}
+            className="display max-w-[22ch] text-[clamp(1.85rem,3.6vw,3.5rem)] leading-[1.1] [text-wrap:pretty]"
+          >
+            Mypharma has evolved into a <span className={em}>knowledge-driven</span> company with a <span className={em}>multi-product</span> portfolio, and we keep improving every formulation in step with developments in pharmaceutical{' '}
+            <span className={em}>science.</span>
+          </motion.p>
+          <motion.div
+            initial={{ opacity: 0, y: 12 }}
+            whileInView={{ opacity: 1, y: 0 }}
+            viewport={{ once: true }}
+            transition={{ duration: 0.7, delay: 0.15, ease: [0.16, 1, 0.3, 1] }}
+            className="mt-10 flex flex-wrap gap-3"
+          >
             <MagneticButton as={Link} to="/aboutus" variant="dark">
               Read our story
             </MagneticButton>
-          </div>
+          </motion.div>
         </div>
       </div>
     </section>
-  )
-}
-function Word({ children, progress, range }: { children: string; progress: MotionValue<number>; range: [number, number] }) {
-  const opacity = useTransform(progress, range, [0.14, 1])
-  const em = /knowledge-driven|science\.|multi-product/.test(children)
-  return (
-    <span className="relative mr-[0.22em] inline-block">
-      <motion.span style={{ opacity }} className={em ? 'italic text-cyan-deep' : ''}>
-        {children}
-      </motion.span>
-    </span>
   )
 }
 
@@ -198,7 +192,7 @@ export function Flagships() {
 
   return (
     <section ref={ref} className="relative bg-bone" style={{ height: `calc(100svh + ${dist}px)` }} aria-label="Flagship products">
-      <div className="sticky top-0 flex h-[100svh] flex-col justify-center overflow-hidden">
+      <div className="sticky top-0 flex h-[100svh] flex-col justify-center overflow-hidden pb-6 pt-24 md:pt-28">
         <div className="container-x mb-8 flex items-end justify-between gap-6">
           <h2 className="display text-[clamp(2.8rem,6vw,5.5rem)]">
             Mega brands, <em>trusted daily.</em>
