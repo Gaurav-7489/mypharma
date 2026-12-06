@@ -129,7 +129,7 @@ export function Nav() {
                 transition={{ duration: 0.35, ease: [0.16, 1, 0.3, 1] }}
                 className="mt-2 hidden origin-top lg:block"
               >
-                <LiquidGlass radius={28} strength={30} bezel={24} tone="light" style={{ background: '#fafaf9', backdropFilter: 'none', WebkitBackdropFilter: 'none' }} className="grid grid-cols-[1.3fr_1fr_.9fr] gap-10 p-8 text-ink">
+                <LiquidGlass radius={28} strength={30} bezel={24} tone="light" style={{ background: '#fbfcfe', backdropFilter: 'none', WebkitBackdropFilter: 'none' }} className="grid grid-cols-[1.3fr_1fr_.9fr] gap-10 p-8 text-ink">
                   {(['dermis', 'cuteis'] as Line[]).map((line) => (
                     <div key={line}>
                       <p className="eyebrow mb-1 text-accent-ink">{lines[line].tagline}</p>

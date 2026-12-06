@@ -124,7 +124,7 @@ export function LinesStack() {
                 </ul>
               </div>
               <div className="relative hidden min-h-[320px] md:block">
-                <div aria-hidden className={`absolute inset-0 ${it.line === 'dermis' ? 'bg-[radial-gradient(circle_at_60%_50%,rgb(167_227_218/.35),transparent_60%)]' : 'bg-[radial-gradient(circle_at_60%_50%,rgb(255_255_255/.5),transparent_60%)]'}`} />
+                <div aria-hidden className={`absolute inset-0 ${it.line === 'dermis' ? 'bg-[radial-gradient(circle_at_60%_50%,rgb(124_196_255/.35),transparent_60%)]' : 'bg-[radial-gradient(circle_at_60%_50%,rgb(255_255_255/.5),transparent_60%)]'}`} />
                 {it.img.map((src, k) => (
                   <motion.img
                     key={src}

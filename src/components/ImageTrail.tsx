@@ -142,7 +142,7 @@ export function ImageTrail() {
           ref={(n) => {
             imgs.current[i] = n
           }}
-          className="pointer-events-none absolute left-0 top-0 -ml-[calc(var(--tw)/2)] -mt-[calc(var(--tw)*0.625)] w-[var(--tw)] overflow-hidden rounded-xl bg-white opacity-0 shadow-[0_30px_60px_-20px_rgb(4_22_29/.45)] ring-1 ring-ink/10"
+          className="pointer-events-none absolute left-0 top-0 -ml-[calc(var(--tw)/2)] -mt-[calc(var(--tw)*0.625)] w-[var(--tw)] overflow-hidden rounded-xl bg-white opacity-0 shadow-[0_30px_60px_-20px_rgb(7_26_51/.45)] ring-1 ring-ink/10"
           aria-hidden
         >
           <img className="aspect-[4/5] w-full object-contain p-3" alt="" decoding="async" />

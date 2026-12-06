@@ -84,7 +84,7 @@ function Quality() {
             </ul>
           </div>
         </div>
-        <div className="relative aspect-[4/5] overflow-hidden rounded-[2rem] bg-[linear-gradient(160deg,#eef1f0,#c9d6d4)]">
+        <div className="relative aspect-[4/5] overflow-hidden rounded-[2rem] bg-[linear-gradient(160deg,#e9f1fa,#b9d3f0)]">
           <motion.img style={{ y }} src="/img/site/doctor.webp" alt="A smiling doctor in a pharmacy" className="absolute inset-0 h-full w-full scale-125 object-contain" />
           <LiquidGlass radius={24} strength={32} bezel={18} className="absolute left-5 top-5 px-5 py-4 text-ink">
             <p className="display text-5xl">PPF</p>

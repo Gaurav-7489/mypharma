@@ -15,11 +15,11 @@ The original site had the right content but little hierarchy, mostly empty range
 | Routing | React Router 7 (legacy URLs such as `/products/dermis?range=antifungal` and `/aboutus` still work) |
 | Graphics | Raw WebGL fragment shader (hero), SVG filters (liquid glass, gooey pour) |
 | Type | Inter Tight (display), Inter (UI), JetBrains Mono (labels), all self-hosted via Fontsource |
-| Palette | Graphite ink `#0b0f10`, cool off-white `#f1f1ef`, mist `#e4e7e6`, aqua accent `#a7e3da` / `#3d6b68` (tokens in `src/index.css`) |
+| Palette | Navy ink `#071a33`, clinical white `#f4f7fb`, mist `#e2eaf4`, medical blue `#7cc4ff` / `#1d5fa8` (tokens in `src/index.css`) |
 
 ## Highlights
 
-- **Cinematic hero** (`Hero.tsx`). A full-screen looping video of dark liquid metal, a centred two-tone headline, monospace corner labels, a flagship product strip and a giant fading “Mypharma” wordmark that drifts up as you scroll. Headings across the site are two-tone: the `<em>` half is drawn in a softer grey. The video only plays while on screen and never plays for reduced-motion users. It was rendered from a WebGL shader, so it is royalty-free (`public/video/liquid-graphite.{webm,mp4}`).
+- **Cinematic hero** (`Hero.tsx`). A full-screen looping video of deep blue liquid, a centred two-tone headline, monospace corner labels, a flagship product strip and a giant fading “Mypharma” wordmark that drifts up as you scroll. Headings across the site are two-tone: the `<em>` half is drawn in a softer grey. The video only plays while on screen and never plays for reduced-motion users. It was rendered from a WebGL shader, so it is royalty-free (`public/video/liquid-blue.{webm,mp4}`).
 
 - **Refractive liquid-glass hero** (`GlassHero.tsx`). This is not a CSS blur. The headline is laid out by the DOM, so it stays accessible and responsive, and is then redrawn into a WebGL texture. A fragment shader renders a flowing serum backdrop and a lens made of three spring-driven metaballs that follows the cursor. The lens refracts the type with a dome height profile, chromatic dispersion, Fresnel rim light and specular highlights. On touch devices it drifts on its own.
 - **Liquid-glass UI surfaces** (`LiquidGlass.tsx`). The nav, filter bar, captions and buttons use a generated displacement map: an SDF of the rounded rect with a convex squircle profile. The map feeds a per-channel `feDisplacementMap` used as a `backdrop-filter`, so what sits behind the surface is actually bent. It falls back to frosted glass in browsers without SVG backdrop filters (Safari, Firefox).

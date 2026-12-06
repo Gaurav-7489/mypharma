@@ -12,7 +12,7 @@ const rise = (delay: number, reduce: boolean | null) => ({
 })
 
 /** Looping background video that only plays while on screen, and never for reduced-motion users. */
-export function AmbientVideo({ name = 'liquid-graphite', className = '' }: { name?: string; className?: string }) {
+export function AmbientVideo({ name = 'liquid-blue', className = '' }: { name?: string; className?: string }) {
   const ref = useRef<HTMLVideoElement>(null)
   const reduce = useReducedMotion()
   useEffect(() => {
@@ -55,7 +55,7 @@ export function Hero() {
       <motion.div aria-hidden style={{ scale: reduce ? 1 : videoScale }} className="absolute inset-0 -z-20">
         <AmbientVideo className="h-full w-full object-cover" />
       </motion.div>
-      <div aria-hidden className="absolute inset-0 -z-10 bg-[linear-gradient(180deg,rgb(11_15_16/.7)_0%,rgb(11_15_16/.15)_30%,rgb(11_15_16/.2)_60%,rgb(11_15_16/.85)_100%)]" />
+      <div aria-hidden className="absolute inset-0 -z-10 bg-[linear-gradient(180deg,rgb(7_26_51/.7)_0%,rgb(7_26_51/.15)_30%,rgb(7_26_51/.2)_60%,rgb(7_26_51/.85)_100%)]" />
       <div aria-hidden className="hairline-grid absolute inset-0 -z-10 opacity-60" />
 
       {/* corner labels */}
