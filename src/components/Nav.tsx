@@ -19,8 +19,8 @@ export function Nav() {
   const [scrolled, setScrolled] = useState(false)
   const [mega, setMega] = useState(false)
   const [open, setOpen] = useState(false)
-  // pages that open on a dark block (home and Careers heroes) use the light nav tone
-  const onDark = (pathname === '/careers' || pathname === '/') && !scrolled
+  // pages that open on a dark block (the Careers hero) use the light nav tone
+  const onDark = pathname === '/careers' && !scrolled
 
   // hide as soon as the reader scrolls down; only come back after a deliberate scroll up
   // (smooth scrolling produces tiny reverse steps that used to flash the bar over content)
