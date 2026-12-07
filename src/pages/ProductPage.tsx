@@ -1,4 +1,4 @@
-import { Link, useParams } from 'react-router-dom'
+import { Link, useLocation, useNavigate, useParams } from 'react-router-dom'
 import { motion, useMotionValue, useSpring, useTransform } from 'motion/react'
 import { lines, productById, rangesOf, type Product } from '../data/catalog'
 import NotFound from './NotFound'
@@ -7,6 +7,8 @@ import { MagneticButton } from '../components/MagneticButton'
 
 export default function ProductPage() {
   const { id = '' } = useParams()
+  const navigate = useNavigate()
+  const location = useLocation()
   const p = productById.get(id)
   if (!p) return <NotFound />
   const rs = rangesOf(p)
@@ -23,6 +25,18 @@ export default function ProductPage() {
       <section className="relative overflow-hidden bg-bone pb-20 pt-32 md:pt-40">
         <div aria-hidden className="pointer-events-none absolute left-1/4 top-20 h-[40rem] w-[40rem] rounded-full bg-accent/15 blur-[140px]" />
         <div className="container-x relative">
+          <button
+            type="button"
+            onClick={() => {
+              // go back to the exact list the visitor came from; if they landed here directly, open the catalogue
+              if (location.key !== 'default' && window.history.length > 1) navigate(-1)
+              else navigate('/products')
+            }}
+            className="group mb-6 inline-flex items-center gap-2 rounded-full bg-ink/5 px-4 py-2 text-sm font-semibold text-ink ring-1 ring-inset ring-ink/10 transition-colors hover:bg-ink hover:text-bone"
+          >
+            <span className="transition-transform duration-300 group-hover:-translate-x-1">←</span>
+            Back to products
+          </button>
           <nav className="eyebrow mb-10 flex flex-wrap items-center gap-2 text-ink/70" aria-label="Breadcrumb">
             <Link to="/products" className="hover:text-ink">Products</Link>
             {rs[0] && (

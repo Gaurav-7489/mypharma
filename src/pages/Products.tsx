@@ -1,5 +1,5 @@
 import { useMemo, useRef, useState } from 'react'
-import { Link, useNavigate, useParams, useSearchParams } from 'react-router-dom'
+import { Link, useNavigate, useNavigationType, useParams, useSearchParams } from 'react-router-dom'
 import { AnimatePresence, motion, useMotionValueEvent, useScroll } from 'motion/react'
 import { allProducts, findRange, lines, rangesFor, rangesOf, type Line, type Product } from '../data/catalog'
 import { PageHeader } from '../components/PageHeader'
@@ -12,6 +12,8 @@ export default function Products() {
   const { line: lineParam } = useParams()
   const [params, setParams] = useSearchParams()
   const navigate = useNavigate()
+  // coming back from a product: show the list as it was, without replaying the entry animation
+  const returning = useNavigationType() === 'POP'
   const line: Filter = lineParam === 'dermis' || lineParam === 'cuteis' ? lineParam : 'all'
   const rangeSlug = params.get('range') ?? ''
   const range = line !== 'all' ? findRange(line, rangeSlug) : undefined
@@ -116,7 +118,7 @@ export default function Products() {
       <section className="bg-bone pb-28 pt-8">
         <div className="container-x">
           <motion.ul layout className="grid grid-cols-2 gap-3 md:grid-cols-3 md:gap-4 xl:grid-cols-4">
-            <AnimatePresence mode="popLayout">
+            <AnimatePresence mode="popLayout" initial={!returning}>
               {list.map((p, i) => (
                 <ProductCard key={p.id} p={p} i={i} />
               ))}

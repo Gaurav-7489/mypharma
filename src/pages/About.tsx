@@ -112,9 +112,8 @@ function Leadership() {
                 <img
                   src={l.img}
                   alt={l.name}
-                 
                   style={{ objectPosition: l.pos }}
-                  className="absolute inset-0 h-full w-full object-cover grayscale transition duration-[1.2s] ease-[cubic-bezier(.16,1,.3,1)] group-hover:scale-105 group-hover:grayscale-0"
+                  className="absolute inset-0 h-full w-full object-cover transition [@media(hover:hover)]:grayscale duration-[1.2s] ease-[cubic-bezier(.16,1,.3,1)] group-hover:scale-105 group-hover:grayscale-0"
                 />
                 <div className="absolute inset-0 bg-gradient-to-t from-ink via-ink/10 to-transparent" />
                 <LiquidGlass tone="dark" radius={20} strength={28} bezel={14} className="absolute inset-x-4 bottom-4 flex items-end justify-between p-4">

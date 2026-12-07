@@ -51,7 +51,6 @@ export default function Gallery() {
                           layoutId={`g-${g.src}`}
                           src={g.src}
                           alt={g.alt}
-                         
                           style={{ aspectRatio: `${g.w} / ${g.h}` }}
                           className="w-full object-cover transition-transform duration-700 group-hover:scale-105"
                         />

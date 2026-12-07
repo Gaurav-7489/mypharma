@@ -62,7 +62,6 @@ export function RangeIndex() {
                             key={p.id}
                             src={p.image!}
                             alt=""
-                            loading="lazy"
                             decoding="async"
                             className="h-11 w-11 translate-y-2 rounded-lg bg-white object-contain p-1 opacity-0 shadow-md ring-1 ring-black/5 transition duration-500 ease-[cubic-bezier(.16,1,.3,1)] group-hover:translate-y-0 group-hover:opacity-100"
                             style={{ transitionDelay: `${k * 50}ms`, rotate: `${[-6, 3, -2][k]}deg` }}
