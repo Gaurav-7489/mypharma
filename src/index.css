@@ -47,7 +47,8 @@
   /* phones: a straight rounded card; desktop: the diagonal cut */
   @media (min-width: 1024px) { .hero-media { clip-path: polygon(30% 0, 100% 0, 100% 100%, 0 100%); } }
   /* the navy liquid footage, re-toned to a clinical silver-blue until a hero photo is supplied */
-  .hero-liquid { filter: invert(1) hue-rotate(180deg) saturate(.55) brightness(1.04) contrast(.92); }
+  .hero-liquid { filter: invert(1) hue-rotate(180deg) saturate(.6) brightness(1.03) contrast(1.05);
+    transform-origin: 60% 40%; animation: liquid-flow 16s ease-in-out infinite alternate; }
   .plus-field-light {
     background-image: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='120' height='120'><path d='M60 50v20M50 60h20' stroke='%23071a33' stroke-width='5' stroke-linecap='round' opacity='.05'/></svg>");
     background-size: 120px 120px;
@@ -92,5 +93,11 @@
   *, *::before, *::after { animation-duration: .001ms !important; animation-iteration-count: 1 !important; transition-duration: .001ms !important; }
 }
 
+/* a slow current under the hero liquid, so it flows even where a phone holds the video back */
+@keyframes liquid-flow {
+  0%   { transform: scale(1.08) translate3d(-2%, 1.5%, 0) rotate(-1deg); }
+  50%  { transform: scale(1.16) translate3d(1.5%, -1%, 0) rotate(.6deg); }
+  100% { transform: scale(1.1) translate3d(2.5%, 2%, 0) rotate(1.2deg); }
+}
 @keyframes marquee { from { transform: translate3d(0,0,0) } to { transform: translate3d(-50%,0,0) } }
 

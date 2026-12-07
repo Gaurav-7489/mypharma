@@ -20,21 +20,45 @@ const rise = (delay: number, reduce: boolean | null) => ({
 })
 
 /** Looping background video that only plays while on screen, and never for reduced-motion users. */
-export function AmbientVideo({ name = 'liquid-blue', className = '' }: { name?: string; className?: string }) {
+export function AmbientVideo({ name = 'liquid-blue', className = '', speed = 1 }: { name?: string; className?: string; speed?: number }) {
   const ref = useRef<HTMLVideoElement>(null)
   const reduce = useReducedMotion()
   useEffect(() => {
     const v = ref.current
     if (!v || reduce) return
+    // mobile browsers only autoplay when the video is muted as an attribute, not just a property
+    v.muted = true
+    v.defaultMuted = true
+    v.setAttribute('muted', '')
+    let visible = false
+    const play = () => {
+      if (!visible) return
+      v.playbackRate = speed
+      v.play().catch(() => {})
+    }
+    // some phones (battery saver, data saver) refuse autoplay until the first touch or scroll
+    const kick = () => play()
+    const opts = { passive: true } as const
+    window.addEventListener('touchstart', kick, opts)
+    window.addEventListener('pointerdown', kick, opts)
+    window.addEventListener('scroll', kick, opts)
+    v.addEventListener('canplay', play)
     const io = new IntersectionObserver(([e]) => {
-      if (e.isIntersecting) v.play().catch(() => {})
+      visible = e.isIntersecting
+      if (visible) play()
       else v.pause()
     })
     io.observe(v)
-    return () => io.disconnect()
-  }, [reduce])
+    return () => {
+      io.disconnect()
+      v.removeEventListener('canplay', play)
+      window.removeEventListener('touchstart', kick)
+      window.removeEventListener('pointerdown', kick)
+      window.removeEventListener('scroll', kick)
+    }
+  }, [reduce, speed])
   return (
-    <video ref={ref} className={className} poster={`/video/${name}-poster.jpg`} muted loop playsInline preload={reduce ? 'none' : 'auto'} aria-hidden>
+    <video ref={ref} className={className} poster={`/video/${name}-poster.jpg`} muted autoPlay={!reduce} loop playsInline preload={reduce ? 'none' : 'auto'} aria-hidden>
       <source src={`/video/${name}.webm`} type="video/webm" />
       <source src={`/video/${name}.mp4`} type="video/mp4" />
     </video>
@@ -135,7 +159,7 @@ export function Hero() {
             {HERO_PHOTO ? (
               <img src={HERO_PHOTO} alt={HERO_PHOTO_ALT} className="h-full w-full object-cover" fetchPriority="high" decoding="async" />
             ) : (
-              <AmbientVideo className="hero-liquid h-full w-full object-cover" />
+              <AmbientVideo className="hero-liquid h-full w-full object-cover" speed={1.35} />
             )}
           </motion.div>
           {/* soften the edge where the media meets the page */}
